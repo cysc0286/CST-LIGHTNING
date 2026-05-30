@@ -126,21 +126,130 @@ cst_codex_project/
 └── PROJECT_STRUCTURE.md               # 工程地图
 ```
 
-## 怎么复现核心流程
+## 从零开始跑通这个项目
 
-如果你有一台装了 CST Studio Suite 2024 的 Windows 电脑：
+如果你想把整个流程在自己的电脑上跑一遍，按照下面的步骤来。每一步都有具体的命令，不需要提前知道任何东西。
 
-1. 确认 Python 环境是 `\.venv\Scripts\python.exe`（Python 3.10）
-2. 打开 `cst_projects/active/digital_enclosure_front_vent.cst`，确认频域求解已经完成
-3. 运行 `python scripts/convolve_digital_enclosure_lightning.py` → 生成时域波形 CSV
-4. 运行 `python scripts/visualize_lightning_logic_effects.py` → 生成逻辑判据图
-5. 运行 `python scripts/visualize_digital_enclosure_report.py` → 生成报告图表
-6. 打开 `reports/核心报告.md` 看完整分析
+### 准备：你需要安装什么
 
-如果要换一种雷电波形（比如改用 Heidler 模型），只需要改 `config/pycubed_digital_modules.json` 里的波形参数，重新跑步骤 3-5。不需要重跑 CST——这是频域方法的一个重要优势。
+**必须装的：**
 
-## 已知限制
+1. **CST Studio Suite 2024**（安装在 `D:\Program Files (x86)\CST Studio Suite 2024`）。这是电磁仿真软件，本项目的三维模型和 S 参数数据都由它产生。
+2. **Python 3.10**（64 位）。项目自带了一个虚拟环境 `.venv`，里面已经配好了需要的库。如果你的 Python 路径不同，激活虚拟环境后再运行脚本就行。
 
-- **频域仿真最低只到 1 MHz**：雷电的大部分能量在更低的频率（kHz 级）。1 MHz 以下做了"准静态近似"——在这个频率下，机箱尺寸（200 mm）远小于波长（300 m），电磁波在机箱内部几乎同时变化，低频段的传递函数近似为常数。误差量级在十万分之一，有量化计算支撑。
-- **激励源模型不全**：主模型用的是小偶极子天线，不是完整的雷电通道。线源圆柱通道模型已经补充了，平面波模型做了一部分但还没有覆盖所有方向。
-- **TVS 管等非线性器件未验证**：当前分析框架假设系统是线性的（LTI），TVS 管的钳位等非线性效果需要在 Design Studio 电路仿真器里另行验证。
+**如何验证环境 OK：**
+
+打开命令提示符（cmd）或 PowerShell，输入：
+
+```
+D:\ADProjects\cst_codex_project\.venv\Scripts\python.exe --version
+```
+
+应该显示 `Python 3.10.x`。再输入：
+
+```
+D:\ADProjects\cst_codex_project\.venv\Scripts\python.exe -c "import cst.interface; print('ok')"
+```
+
+应该显示 `ok`。如果这一步报错，说明 CST 的 Python 接口没配好，检查 CST 是否安装完整。
+
+### 运行整个流程（三步）
+
+本项目的数据处理流程是：**CST 频域求解（已完成）→ Python FFT 卷积 → Python 可视化 → 生成图表**。第一步的 CST 求解结果已经保存在 `cst_projects/active/` 目录里了，你不需要重新跑 CST。直接从第二步开始。
+
+---
+
+#### 第一步：生成时域波形
+
+打开命令提示符，输入：
+
+```
+D:\ADProjects\cst_codex_project\.venv\Scripts\python.exe D:\ADProjects\cst_codex_project\scripts\convolve_digital_enclosure_lightning.py
+```
+
+**这行命令做了什么：** 读取 CST 已经算好的 S 参数文件（在 `results/digital_enclosure_field_sweep/` 目录下，每个文件叫 `*_S*_17_*.csv`），和配置文件里定义的双指数雷电波形做 FFT 卷积，算出 16 个 PCB 端口上的电压随时间的变化曲线。
+
+**运行后你会看到：** 屏幕上打印 `Wrote lightning convolution summary:` 后面跟着一个文件路径。同时在以下位置生成了新文件：
+
+- `results/digital_enclosure_field_sweep/lightning_time_domain_summary.csv` — 所有 16 个端口的电压峰值、风险比、越阈时间汇总表
+- `results/digital_enclosure_field_sweep/lightning_waveforms/` — 每个端口的完整 V(t) 波形 CSV
+
+**需要多久：** 几秒到十几秒。
+
+---
+
+#### 第二步：生成逻辑判据图表
+
+```
+D:\ADProjects\cst_codex_project\.venv\Scripts\python.exe D:\ADProjects\cst_codex_project\scripts\visualize_lightning_logic_effects.py
+```
+
+**这行命令做了什么：** 读取上一步生成的时域波形，按照每个端口的逻辑方向（active-low 看负向拉低、active-high 看正向抬高）重新计算风险，生成两组 SVG 图。
+
+**运行后你会看到：** `Wrote lightning logic visualizations`。
+
+**生成的文件：**
+
+- `reports/figures/digital_enclosure_field_sweep/lightning_logic_threshold_waveforms.svg` — 最危险的 4 个端口的错误方向电压波形和逻辑阈值对比
+- `reports/figures/digital_enclosure_field_sweep/lightning_logic_risk_ratio.svg` — 16 个端口的风险比排序条形图
+
+---
+
+#### 第三步：生成报告图表
+
+```
+D:\ADProjects\cst_codex_project\.venv\Scripts\python.exe D:\ADProjects\cst_codex_project\scripts\visualize_digital_enclosure_report.py
+```
+
+**这行命令做了什么：** 综合频域 S 参数和时域卷积结果，生成模块级波形图、方向性响应对比图、风险矩阵等图表。
+
+**运行后你会看到：** 屏幕上依次打印 `Wrote` 开头的文件路径。
+
+**生成的文件（在 `reports/figures/digital_enclosure_field_sweep/` 下）：**
+
+- `module_lightning_waveforms.svg` — 六个模块的端口时域波形，标注了逻辑阈值
+- `directional_response_comparison.svg` — 正负向峰值对比（橙色=正向，蓝色=负向）
+- `risk_summary_matrix.svg` — 风险汇总矩阵
+- `s_parameter_overlay.svg` — 关键端口的 S 参数频域叠加对比
+
+---
+
+### 完事：查看报告
+
+打开 `reports/核心报告.md`，这是一份完整的 Markdown 格式报告，包含问题分析、方法论证、全部仿真结果和结论。可以用 VS Code、Typora 或任何 Markdown 阅读器打开。
+
+如果你用 VS Code，按 `Ctrl+Shift+V` 可以预览渲染后的效果（带图片和表格）。
+
+---
+
+### 如果想修改参数
+
+所有的仿真参数都在一个文件里：`config/pycubed_digital_modules.json`。
+
+打开它，你会看到这些关键参数：
+
+```json
+"lightning": {
+    "front_factor": 1.04,
+    "peak_current_a": 600000.0,
+    "alpha_decay": 50000.0,
+    "beta_rise": 1000000.0
+}
+```
+
+- `peak_current_a`：雷电流峰值（单位安培），当前是 600000（即 624 kA）。改成别的值之后再从"第一步"重新跑，端口电压会等比例变化
+- `alpha_decay` 和 `beta_rise`：控制波形的衰减和上升速度，值越大越快
+
+**改完参数后不需要重跑 CST。** 只需要重新执行上面的第一步到第三步。因为 CST 求解的是 S 参数（传递函数），和激励波形无关。换波形只影响卷积这一步。
+
+**模型尺寸和材料参数**也在同一个 JSON 文件的前半部分。但如果你改了机箱尺寸、PCB 尺寸或孔缝参数，那就需要重新跑 CST 频域求解——那部分需要在 CST 软件里操作，不在这个 Python 流程里。
+
+### 遇到问题怎么办
+
+| 现象 | 可能原因 | 解决办法 |
+|---|---|---|
+| `import cst.interface` 报错 | CST Python 接口未安装 | 检查 CST 2024 安装路径下 `Library/Python/repo/simple` 是否存在 |
+| `ModuleNotFoundError: numpy` | 虚拟环境缺库 | 运行 `\.venv\Scripts\python.exe -m pip install numpy scipy` |
+| 卷积脚本跑完但波形全是零 | S 参数 CSV 文件缺失 | 检查 `results/digital_enclosure_field_sweep/` 下是否有 `*_S*_17_*.csv` 文件 |
+| 生成的 SVG 图片打不开 | 文件路径被移动了 | SVG 是纯文本，用记事本打开看看是否有报错信息 |
+
