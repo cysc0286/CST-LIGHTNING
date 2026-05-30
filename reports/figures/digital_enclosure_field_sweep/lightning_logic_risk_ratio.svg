@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="676" viewBox="0 0 980 676">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="30" font-size="20" font-weight="bold">端口逻辑误判风险比排序</text>
+<line x1="760" y1="70" x2="760" y2="646" stroke="#5F5A54" stroke-dasharray="5 4"/>
+<text x="742" y="66" font-size="11">1.0</text>
+<text x="28" y="97" font-size="12">front_vent/I2C_SDA</text>
+<rect x="280" y="82" width="650.0" height="20" fill="#A65F5B"/>
+<text x="938.0" y="97" font-size="12">1.86</text>
+<text x="28" y="133" font-size="12">front_vent/SPI_MOSI</text>
+<rect x="280" y="118" width="322.4" height="20" fill="#6F86A6"/>
+<text x="610.4" y="133" font-size="12">0.924</text>
+<text x="28" y="169" font-size="12">front_vent/SPI_SCK</text>
+<rect x="280" y="154" width="85.3" height="20" fill="#6F86A6"/>
+<text x="373.3" y="169" font-size="12">0.244</text>
+<text x="28" y="205" font-size="12">front_vent/SPI_MISO</text>
+<rect x="280" y="190" width="67.8" height="20" fill="#6F86A6"/>
+<text x="355.8" y="205" font-size="12">0.194</text>
+<text x="28" y="241" font-size="12">front_vent/SPI_CS</text>
+<rect x="280" y="226" width="32.7" height="20" fill="#6F86A6"/>
+<text x="320.7" y="241" font-size="12">0.0936</text>
+<text x="28" y="277" font-size="12">front_vent/ACTUATOR_OUT</text>
+<rect x="280" y="262" width="17.3" height="20" fill="#6F86A6"/>
+<text x="305.3" y="277" font-size="12">0.0495</text>
+<text x="28" y="313" font-size="12">front_vent/RESET_IN</text>
+<rect x="280" y="298" width="17.1" height="20" fill="#6F86A6"/>
+<text x="305.1" y="313" font-size="12">0.0489</text>
+<text x="28" y="349" font-size="12">front_vent/POWER_3V3_BUS</text>
+<rect x="280" y="334" width="12.7" height="20" fill="#6F86A6"/>
+<text x="300.7" y="349" font-size="12">0.0363</text>
+<text x="28" y="385" font-size="12">front_vent/BUS_PROTECTED_1</text>
+<rect x="280" y="370" width="6.3" height="20" fill="#6F86A6"/>
+<text x="294.3" y="385" font-size="12">0.018</text>
+<text x="28" y="421" font-size="12">front_vent/BUS_RAW_1</text>
+<rect x="280" y="406" width="4.3" height="20" fill="#6F86A6"/>
+<text x="292.3" y="421" font-size="12">0.0124</text>
+<text x="28" y="457" font-size="12">front_vent/BUS_PROTECTED_2</text>
+<rect x="280" y="442" width="3.4" height="20" fill="#6F86A6"/>
+<text x="291.4" y="457" font-size="12">0.00973</text>
+<text x="28" y="493" font-size="12">front_vent/GPIO_CMOS_INPUT</text>
+<rect x="280" y="478" width="3.3" height="20" fill="#6F86A6"/>
+<text x="291.3" y="493" font-size="12">0.00956</text>
+<text x="28" y="529" font-size="12">left_side/SPI_MOSI</text>
+<rect x="280" y="514" width="0.0" height="20" fill="#6F86A6"/>
+<text x="288.0" y="529" font-size="12">5.76e-05</text>
+<text x="28" y="565" font-size="12">left_side/I2C_SDA</text>
+<rect x="280" y="550" width="0.0" height="20" fill="#6F86A6"/>
+<text x="288.0" y="565" font-size="12">5.56e-05</text>
+<text x="28" y="601" font-size="12">left_side/SPI_CS</text>
+<rect x="280" y="586" width="0.0" height="20" fill="#6F86A6"/>
+<text x="288.0" y="601" font-size="12">3.26e-05</text>
+<text x="28" y="637" font-size="12">left_side/SPI_SCK</text>
+<rect x="280" y="622" width="0.0" height="20" fill="#6F86A6"/>
+<text x="288.0" y="637" font-size="12">2.43e-05</text>
+</svg>

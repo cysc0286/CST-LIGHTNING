@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="572" viewBox="0 0 1100 572">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="28" font-size="20" font-weight="bold">双指数端口源卷积后的端口峰值</text>
+<text x="28" y="94" font-size="12">front_vent / I2C_SDA</text>
+<rect x="260" y="78" width="430.0" height="22" fill="#A65F5B"/>
+<text x="700.0" y="94" font-size="12">4.302e+00 V</text>
+<text x="880" y="94" font-size="12" fill="#374151">ratio 1.862e+00</text>
+<text x="28" y="134" font-size="12">front_vent / SPI_MOSI</text>
+<rect x="260" y="118" width="213.3" height="22" fill="#A65F5B"/>
+<text x="483.3" y="134" font-size="12">2.134e+00 V</text>
+<text x="880" y="134" font-size="12" fill="#374151">ratio 9.237e-01</text>
+<text x="28" y="174" font-size="12">front_vent / SPI_SCK</text>
+<rect x="260" y="158" width="56.4" height="22" fill="#A65F5B"/>
+<text x="326.4" y="174" font-size="12">5.647e-01 V</text>
+<text x="880" y="174" font-size="12" fill="#374151">ratio 2.445e-01</text>
+<text x="28" y="214" font-size="12">front_vent / SPI_MISO</text>
+<rect x="260" y="198" width="44.9" height="22" fill="#A65F5B"/>
+<text x="314.9" y="214" font-size="12">4.489e-01 V</text>
+<text x="880" y="214" font-size="12" fill="#374151">ratio 1.943e-01</text>
+<text x="28" y="254" font-size="12">front_vent / SPI_CS</text>
+<rect x="260" y="238" width="21.6" height="22" fill="#A65F5B"/>
+<text x="291.6" y="254" font-size="12">2.163e-01 V</text>
+<text x="880" y="254" font-size="12" fill="#374151">ratio 9.364e-02</text>
+<text x="28" y="294" font-size="12">front_vent / ACTUATOR_OUT</text>
+<rect x="260" y="278" width="11.4" height="22" fill="#A65F5B"/>
+<text x="281.4" y="294" font-size="12">1.144e-01 V</text>
+<text x="880" y="294" font-size="12" fill="#374151">ratio 4.951e-02</text>
+<text x="28" y="334" font-size="12">front_vent / RESET_IN</text>
+<rect x="260" y="318" width="11.3" height="22" fill="#A65F5B"/>
+<text x="281.3" y="334" font-size="12">1.129e-01 V</text>
+<text x="880" y="334" font-size="12" fill="#374151">ratio 4.887e-02</text>
+<text x="28" y="374" font-size="12">front_vent / POWER_3V3_BUS</text>
+<rect x="260" y="358" width="1.1" height="22" fill="#A65F5B"/>
+<text x="271.1" y="374" font-size="12">1.090e-02 V</text>
+<text x="880" y="374" font-size="12" fill="#374151">ratio 3.633e-02</text>
+<text x="28" y="414" font-size="12">front_vent / BUS_PROTECTED_1</text>
+<rect x="260" y="398" width="4.2" height="22" fill="#A65F5B"/>
+<text x="274.2" y="414" font-size="12">4.161e-02 V</text>
+<text x="880" y="414" font-size="12" fill="#374151">ratio 1.801e-02</text>
+<text x="28" y="454" font-size="12">front_vent / BUS_RAW_1</text>
+<rect x="260" y="438" width="2.9" height="22" fill="#A65F5B"/>
+<text x="272.9" y="454" font-size="12">2.854e-02 V</text>
+<text x="880" y="454" font-size="12" fill="#374151">ratio 1.235e-02</text>
+<text x="28" y="494" font-size="12">front_vent / BUS_PROTECTED_2</text>
+<rect x="260" y="478" width="2.2" height="22" fill="#A65F5B"/>
+<text x="272.2" y="494" font-size="12">2.247e-02 V</text>
+<text x="880" y="494" font-size="12" fill="#374151">ratio 9.728e-03</text>
+<text x="28" y="534" font-size="12">front_vent / GPIO_CMOS_INPUT</text>
+<rect x="260" y="518" width="2.2" height="22" fill="#A65F5B"/>
+<text x="272.2" y="534" font-size="12">2.209e-02 V</text>
+<text x="880" y="534" font-size="12" fill="#374151">ratio 9.562e-03</text>
+</svg>

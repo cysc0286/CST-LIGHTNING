@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="762" viewBox="0 0 1040 762">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="28" font-size="20" font-weight="bold">前面板平面波入射下端口区域 Ez 响应</text>
+<text x="28" y="94" font-size="12">SPI_MISO_z</text>
+<rect x="245" y="78" width="430.0" height="22" fill="#A65F5B"/>
+<text x="685.0" y="94" font-size="12">9.906e-06</text>
+<text x="840" y="94" font-size="12" fill="#374151">max 1.425e-05</text>
+<text x="28" y="136" font-size="12">I2C_SCL_z</text>
+<rect x="245" y="120" width="326.6" height="22" fill="#AD7370"/>
+<text x="581.6" y="136" font-size="12">7.523e-06</text>
+<text x="840" y="136" font-size="12" fill="#374151">max 2.678e-05</text>
+<text x="28" y="178" font-size="12">I2C_SDA_z</text>
+<rect x="245" y="162" width="324.0" height="22" fill="#AD7370"/>
+<text x="579.0" y="178" font-size="12">7.464e-06</text>
+<text x="840" y="178" font-size="12" fill="#374151">max 2.554e-05</text>
+<text x="28" y="220" font-size="12">SPI_MOSI_z</text>
+<rect x="245" y="204" width="270.0" height="22" fill="#B9827D"/>
+<text x="525.0" y="220" font-size="12">6.220e-06</text>
+<text x="840" y="220" font-size="12" fill="#374151">max 1.533e-05</text>
+<text x="28" y="262" font-size="12">SPI_SCK_z</text>
+<rect x="245" y="246" width="136.4" height="22" fill="#C6A7AE"/>
+<text x="391.4" y="262" font-size="12">3.143e-06</text>
+<text x="840" y="262" font-size="12" fill="#374151">max 1.052e-05</text>
+<text x="28" y="304" font-size="12">POWER_3V3_BUS_z</text>
+<rect x="245" y="288" width="132.0" height="22" fill="#C6A7AE"/>
+<text x="387.0" y="304" font-size="12">3.041e-06</text>
+<text x="840" y="304" font-size="12" fill="#374151">max 4.028e-06</text>
+<text x="28" y="346" font-size="12">ACTUATOR_OUT_z</text>
+<rect x="245" y="330" width="113.5" height="22" fill="#CAB7BD"/>
+<text x="368.5" y="346" font-size="12">2.615e-06</text>
+<text x="840" y="346" font-size="12" fill="#374151">max 8.109e-06</text>
+<text x="28" y="388" font-size="12">SPI_CS_z</text>
+<rect x="245" y="372" width="108.9" height="22" fill="#CAB7BD"/>
+<text x="363.9" y="388" font-size="12">2.509e-06</text>
+<text x="840" y="388" font-size="12" fill="#374151">max 8.958e-06</text>
+<text x="28" y="430" font-size="12">ENABLE_LATCH_IN_z</text>
+<rect x="245" y="414" width="12.4" height="22" fill="#D8DAD3"/>
+<text x="267.4" y="430" font-size="12">2.857e-07</text>
+<text x="840" y="430" font-size="12" fill="#374151">max 6.236e-07</text>
+<text x="28" y="472" font-size="12">BUS_PROTECTED_1_z</text>
+<rect x="245" y="456" width="4.6" height="22" fill="#D8DAD3"/>
+<text x="259.6" y="472" font-size="12">1.064e-07</text>
+<text x="840" y="472" font-size="12" fill="#374151">max 4.766e-07</text>
+<text x="28" y="514" font-size="12">BUS_RAW_2_z</text>
+<rect x="245" y="498" width="3.1" height="22" fill="#D8DAD3"/>
+<text x="258.1" y="514" font-size="12">7.253e-08</text>
+<text x="840" y="514" font-size="12" fill="#374151">max 1.312e-07</text>
+<text x="28" y="556" font-size="12">GPIO_TTL_INPUT_z</text>
+<rect x="245" y="540" width="3.1" height="22" fill="#D8DAD3"/>
+<text x="258.1" y="556" font-size="12">7.125e-08</text>
+<text x="840" y="556" font-size="12" fill="#374151">max 1.801e-07</text>
+<text x="28" y="598" font-size="12">BUS_RAW_1_z</text>
+<rect x="245" y="582" width="2.7" height="22" fill="#D8DAD3"/>
+<text x="257.7" y="598" font-size="12">6.151e-08</text>
+<text x="840" y="598" font-size="12" fill="#374151">max 1.684e-07</text>
+<text x="28" y="640" font-size="12">RESET_IN_z</text>
+<rect x="245" y="624" width="1.7" height="22" fill="#D8DAD3"/>
+<text x="256.7" y="640" font-size="12">3.854e-08</text>
+<text x="840" y="640" font-size="12" fill="#374151">max 2.034e-07</text>
+<text x="28" y="682" font-size="12">BUS_PROTECTED_2_z</text>
+<rect x="245" y="666" width="1.6" height="22" fill="#D8DAD3"/>
+<text x="256.6" y="682" font-size="12">3.702e-08</text>
+<text x="840" y="682" font-size="12" fill="#374151">max 4.422e-07</text>
+<text x="28" y="724" font-size="12">GPIO_CMOS_INPUT_z</text>
+<rect x="245" y="708" width="1.4" height="22" fill="#D8DAD3"/>
+<text x="256.4" y="724" font-size="12">3.136e-08</text>
+<text x="840" y="724" font-size="12" fill="#374151">max 1.762e-07</text>
+</svg>

@@ -1,0 +1,7 @@
+module,status,evidence,notes
+gpio_input,completed,"cst_projects/digital_submodules/gpio_input/Result/Model.log: Finished the general purpose interpolative broadband frequency sweep; Postprocessing finished","CST frequency-domain S-parameter solve completed."
+spi_bus,completed,"cst_projects/digital_submodules/spi_bus/Result/Model.log: Finished the general purpose interpolative broadband frequency sweep; Postprocessing finished","CST frequency-domain S-parameter solve completed."
+i2c_bus,failed_memory,"cst_projects/digital_submodules/i2c_bus/Result/Model.log: Error during construction of pre-conditioner. Not enough memory; Could not compute matrix factorization","Geometry was built, but CST frequency-domain solve failed because matrix factorization could not be computed with available memory."
+reset_watchdog,not_run_after_i2c_failure,"CST batch stopped at i2c_bus","Geometry was built. Equivalent transient logic-risk analysis was completed."
+enable_actuator,not_run_after_i2c_failure,"CST batch stopped at i2c_bus","Geometry was built. Equivalent transient logic-risk analysis was completed."
+bus_protection,not_run_after_i2c_failure,"CST batch stopped at i2c_bus","Geometry was built. Equivalent transient logic-risk analysis was completed."

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="25" font-size="18" font-weight="bold">I2C 开漏总线模块：不同源位置下的峰值扰动</text>
+<line x1="80" y1="265" x2="500" y2="265" stroke="#222"/>
+<line x1="80" y1="45" x2="80" y2="265" stroke="#222"/>
+<rect x="122" y="45.00" width="60" height="220.00" fill="#d62728"/>
+<text x="152" y="283" font-size="11" fill="#111827" text-anchor="middle"><tspan x="152" dy="0">开孔侧</tspan></text>
+<text x="120" y="37.00" font-size="12">3.64V</text>
+<rect x="252" y="225.40" width="60" height="39.60" fill="#4b5563"/>
+<text x="282" y="283" font-size="11" fill="#111827" text-anchor="middle"><tspan x="282" dy="0">完整侧壁</tspan></text>
+<text x="250" y="217.40" font-size="12">0.66V</text>
+<rect x="382" y="203.40" width="60" height="61.60" fill="#4b5563"/>
+<text x="412" y="283" font-size="11" fill="#111827" text-anchor="middle"><tspan x="412" dy="0">上盖方向</tspan></text>
+<text x="380" y="195.40" font-size="12">1.02V</text>
+<text x="96" y="318" font-size="12" fill="#d62728">红色表示本模块出现逻辑阈值越界或误动作条件。</text>
+</svg>

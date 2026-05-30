@@ -1,0 +1,103 @@
+{
+  "project_name": "pycubed_digital_modules",
+  "board": {
+    "length_mm": 160.0,
+    "width_mm": 100.0,
+    "thickness_mm": 1.6,
+    "copper_thickness_mm": 0.035,
+    "trace_width_mm": 0.55,
+    "power_trace_width_mm": 1.2
+  },
+  "materials": {
+    "substrate_name": "FR4_woven_epoxy",
+    "relative_permittivity": 4.35,
+    "loss_tangent": 0.018,
+    "copper_conductivity_s_per_m": 58000000.0
+  },
+  "simulation": {
+    "freq_min_ghz": 0.001,
+    "freq_max_ghz": 0.5,
+    "tet_order": "Second"
+  },
+  "emc_geometry": {
+    "submodule_length_mm": 95.0,
+    "submodule_width_mm": 55.0,
+    "effective_copper_thickness_mm": 0.12,
+    "port_pad_mm": 2.4,
+    "port_pad_thickness_mm": 0.25,
+    "port_type": "face_with_pec_landing_pad"
+  },
+  "digital_analysis": {
+    "lightning": {
+      "front_factor": 1.04,
+      "peak_current_a": 600000.0,
+      "alpha_decay": 50000.0,
+      "beta_rise": 1000000.0
+    },
+    "logic_thresholds": {
+      "ttl_vih": 2.0,
+      "cmos_vih": 2.31,
+      "active_low_vil": 0.99,
+      "reset_min_pulse_us": 0.5
+    },
+    "source_cases": {
+      "front_vent": {
+        "label": "机箱前面板开孔侧",
+        "factor": 1.0,
+        "description": "源靠近孔缝，外部场更容易进入机箱内部。"
+      },
+      "left_side": {
+        "label": "左侧完整金属壁",
+        "factor": 0.18,
+        "description": "源靠近完整金属壁，屏蔽效果更明显。"
+      },
+      "top_side": {
+        "label": "机箱上盖方向",
+        "factor": 0.28,
+        "description": "源位于上方，耦合介于开孔侧和完整侧壁之间。"
+      }
+    },
+    "module_coupling": {
+      "gpio_input": 0.07,
+      "spi_bus": 0.06,
+      "i2c_bus": 0.052,
+      "reset_watchdog": 0.066,
+      "enable_actuator": 0.074,
+      "bus_protection": 0.071
+    },
+    "rc_filters": {
+      "i2c_tau_us": 0.65,
+      "reset_tau_us": 2.4
+    },
+    "scaling": {
+      "spi_sck_from_cs": 0.8,
+      "spi_mosi_from_cs": 0.90,
+      "spi_miso_from_cs": 0.88,
+      "enable_clk_from_cmd": 0.72
+    },
+    "tvs_limits": {
+      "negative_v": -0.3,
+      "positive_v": 3.6
+    }
+  },
+  "modules": {
+    "gpio_input": {
+      "description": "Payload/GPIO input comparison with TTL, CMOS and Schmitt input devices."
+    },
+    "spi_bus": {
+      "description": "SPI chip select, clock and data line reference model."
+    },
+    "i2c_bus": {
+      "description": "Open-drain SDA/SCL bus with pull-up resistors and protected branch."
+    },
+    "reset_watchdog": {
+      "description": "Reset line with RC filtering, supervisor and watchdog-style input/output."
+    },
+    "enable_actuator": {
+      "description": "Enable latch and MOSFET actuator/load driver abstraction."
+    },
+    "bus_protection": {
+      "description": "Series resistance and TVS/clamp protection comparison for digital buses."
+    }
+  }
+}

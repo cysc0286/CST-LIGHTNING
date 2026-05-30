@@ -1,0 +1,3 @@
+item,status,evidence,notes
+full_pycubed_board_cst_solve,connection_timeout,"Could not connect to DE with PID: 31792","Attempted to create cst_projects/pycubed_digital_modules_board_level_solve.cst for a full-board CST frequency-domain solve, but CST automation timed out before the solver started. No full-board CST field result should be claimed from this attempt."
+board_level_equivalent_transient,completed,"results/digital_submodules/board_level_digital_risk_summary.csv","Six modules were evaluated together under the same source cases and double-exponential equivalent coupling model."

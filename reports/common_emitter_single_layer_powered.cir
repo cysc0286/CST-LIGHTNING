@@ -1,0 +1,28 @@
+* Common-emitter amplifier companion netlist for CST/Design Studio setup
+* Node names match the intended PCB nodes in common_emitter_single_layer_powered.cst.
+* This file documents the powered circuit to connect to the 3D terminal ports.
+
+VCC vcc 0 DC 12.0
+VIN vin_src 0 SIN(0 0.01 100k)
+RS vin_src vin 50
+CIN vin base 1e-07
+RB1 vcc base 47000.0
+RB2 base 0 10000.0
+RC vcc collector 4700.0
+RE emitter 0 1000.0
+COUT collector vout 1e-07
+RL vout 0 10000
+Q1 collector base emitter Q2N3904
+
+* Optional lightning-like injected disturbance for later transient testing.
+* Start disabled; enable only when the ordinary powered circuit has been checked.
+* VLIGHT vin 0 PULSE(0 100 1u 1u 50u 100u 1m)
+
+.MODEL Q2N3904 NPN(IS=6.734E-15 BF=255.9 NF=1.0 VAF=74.03 IKF=0.2847 ISE=6.734E-15
++ NE=1.5 BR=6.092 NR=1.0 VAR=12.5 IKR=0.03 ISC=0 NC=2 RB=10 RC=1 RE=0.1
++ CJE=4.493E-12 VJE=0.75 MJE=0.2593 CJC=3.638E-12 VJC=0.75 MJC=0.3085
++ TF=3.01E-10 TR=2.39E-7)
+
+.TRAN 0.05u 200u
+.PROBE V(base) V(collector) V(emitter) V(vout) I(VCC)
+.END

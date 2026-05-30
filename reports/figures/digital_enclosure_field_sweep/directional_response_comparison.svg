@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="772" height="524" viewBox="0 0 772 524">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="24" font-size="18" font-weight="bold">前板开孔侧端口方向性响应对比</text>
+<text x="297" y="68" font-size="10" fill="#B8846B" text-anchor="middle">正向 / V</text>
+<text x="547" y="68" font-size="10" fill="#6F86A6" text-anchor="middle">负向 / V</text>
+<line x1="422" x2="422" y1="56" y2="474" stroke="#C9C7BD"/>
+<text x="164" y="95.0" font-size="11" fill="#8C7AA9" text-anchor="end">I2C/I2C_SDA</text>
+<rect x="422.0" y="78.0" width="8.8" height="26" fill="#C9A29C" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="434.8" y="95" font-size="9" fill="#374151">1.511e-01</text>
+<rect x="172.0" y="78.0" width="250.0" height="26" fill="#6F86A6" opacity="0.85"/>
+<text x="164.0" y="95" font-size="9" fill="#374151" text-anchor="end">-4.302e+00</text>
+<text x="684" y="95" font-size="9" fill="#6b7280">越阈 1.9e+00</text>
+<text x="164" y="129.0" font-size="11" fill="#6F86A6" text-anchor="end">SPI/SPI_MOSI</text>
+<rect x="422.0" y="112.0" width="124.0" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="550.0" y="129" font-size="9" fill="#374151">2.134e+00</text>
+<rect x="421.1" y="112.0" width="0.9" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="413.1" y="129" font-size="9" fill="#374151" text-anchor="end">-1.492e-02</text>
+<text x="684" y="129" font-size="9" fill="#6b7280">风险 9.2e-01</text>
+<text x="164" y="163.0" font-size="11" fill="#6F86A6" text-anchor="end">SPI/SPI_SCK</text>
+<rect x="422.0" y="146.0" width="32.8" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="458.8" y="163" font-size="9" fill="#374151">5.647e-01</text>
+<rect x="418.1" y="146.0" width="3.9" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="410.1" y="163" font-size="9" fill="#374151" text-anchor="end">-6.790e-02</text>
+<text x="684" y="163" font-size="9" fill="#6b7280">风险 2.4e-01</text>
+<text x="164" y="197.0" font-size="11" fill="#6F86A6" text-anchor="end">SPI/SPI_MISO</text>
+<rect x="422.0" y="180.0" width="26.1" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="452.1" y="197" font-size="9" fill="#374151">4.489e-01</text>
+<rect x="419.4" y="180.0" width="2.6" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="411.4" y="197" font-size="9" fill="#374151" text-anchor="end">-4.512e-02</text>
+<text x="684" y="197" font-size="9" fill="#6b7280">风险 1.9e-01</text>
+<text x="164" y="231.0" font-size="11" fill="#6F86A6" text-anchor="end">SPI/SPI_CS</text>
+<rect x="422.0" y="214.0" width="0.2" height="26" fill="#C9A29C" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="426.2" y="231" font-size="9" fill="#374151">3.570e-03</text>
+<rect x="409.4" y="214.0" width="12.6" height="26" fill="#6F86A6" opacity="0.85"/>
+<text x="401.4" y="231" font-size="9" fill="#374151" text-anchor="end">-2.163e-01</text>
+<text x="684" y="231" font-size="9" fill="#6b7280">风险 9.4e-02</text>
+<text x="164" y="265.0" font-size="11" fill="#B8846B" text-anchor="end">ACTUATOR/ACTUATOR_OUT</text>
+<rect x="422.0" y="248.0" width="6.6" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="432.6" y="265" font-size="9" fill="#374151">1.144e-01</text>
+<rect x="186.2" y="248.0" width="235.8" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="178.2" y="265" font-size="9" fill="#374151" text-anchor="end">-4.058e+00</text>
+<text x="684" y="265" font-size="9" fill="#6b7280">风险 5.0e-02</text>
+<text x="164" y="299.0" font-size="11" fill="#A65F5B" text-anchor="end">RESET/RESET_IN</text>
+<rect x="422.0" y="282.0" width="1.4" height="26" fill="#C9A29C" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="427.4" y="299" font-size="9" fill="#374151">2.415e-02</text>
+<rect x="415.4" y="282.0" width="6.6" height="26" fill="#6F86A6" opacity="0.85"/>
+<text x="407.4" y="299" font-size="9" fill="#374151" text-anchor="end">-1.129e-01</text>
+<text x="684" y="299" font-size="9" fill="#6b7280">风险 4.9e-02</text>
+<text x="164" y="333.0" font-size="11" fill="#d97706" text-anchor="end">POWER/POWER_3V3_BUS</text>
+<rect x="422.0" y="316.0" width="0.2" height="26" fill="#C9A29C" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="426.2" y="333" font-size="9" fill="#374151">3.457e-03</text>
+<rect x="421.4" y="316.0" width="0.6" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="413.4" y="333" font-size="9" fill="#374151" text-anchor="end">-1.090e-02</text>
+<text x="684" y="333" font-size="9" fill="#6b7280">风险 3.6e-02</text>
+<text x="164" y="367.0" font-size="11" fill="#059669" text-anchor="end">BUS/BUS_PROTECTED_1</text>
+<rect x="422.0" y="350.0" width="2.4" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="428.4" y="367" font-size="9" fill="#374151">4.161e-02</text>
+<rect x="401.4" y="350.0" width="20.6" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="393.4" y="367" font-size="9" fill="#374151" text-anchor="end">-3.550e-01</text>
+<text x="684" y="367" font-size="9" fill="#6b7280">风险 1.8e-02</text>
+<text x="164" y="401.0" font-size="11" fill="#059669" text-anchor="end">BUS/BUS_RAW_1</text>
+<rect x="422.0" y="384.0" width="1.7" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="427.7" y="401" font-size="9" fill="#374151">2.854e-02</text>
+<rect x="416.4" y="384.0" width="5.6" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="408.4" y="401" font-size="9" fill="#374151" text-anchor="end">-9.701e-02</text>
+<text x="684" y="401" font-size="9" fill="#6b7280">风险 1.2e-02</text>
+<text x="164" y="435.0" font-size="11" fill="#059669" text-anchor="end">BUS/BUS_PROTECTED_2</text>
+<rect x="422.0" y="418.0" width="1.3" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="427.3" y="435" font-size="9" fill="#374151">2.247e-02</text>
+<rect x="387.0" y="418.0" width="35.0" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="379.0" y="435" font-size="9" fill="#374151" text-anchor="end">-6.026e-01</text>
+<text x="684" y="435" font-size="9" fill="#6b7280">风险 9.7e-03</text>
+<text x="164" y="469.0" font-size="11" fill="#6b7280" text-anchor="end">GPIO/GPIO_CMOS_INPUT</text>
+<rect x="422.0" y="452.0" width="1.3" height="26" fill="#B8846B" opacity="0.85"/>
+<text x="427.3" y="469" font-size="9" fill="#374151">2.209e-02</text>
+<rect x="415.2" y="452.0" width="6.8" height="26" fill="#93c5fd" opacity="0.85" stroke-dasharray="3,3"/>
+<text x="407.2" y="469" font-size="9" fill="#374151" text-anchor="end">-1.164e-01</text>
+<text x="684" y="469" font-size="9" fill="#6b7280">风险 9.6e-03</text>
+</svg>

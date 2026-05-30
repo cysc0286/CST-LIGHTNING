@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="324" viewBox="0 0 920 324">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Microsoft YaHei,sans-serif;fill:#111827}.small{font-size:13px}.label{font-size:14px;font-weight:600}.title{font-size:20px;font-weight:700}.note{font-size:12px;fill:#4b5563}.chip{fill:#111827;stroke:#111827}.chipText{fill:#ffffff;font-size:13px;font-weight:600}.trace{stroke:#d97706;stroke-width:5;fill:none;stroke-linecap:round}.bus{stroke:#2563eb;stroke-width:4;fill:none;stroke-linecap:round}.weak{stroke:#9ca3af;stroke-width:3;fill:none;stroke-linecap:round}</style>
+<text x="34" y="34" class="title">SPI 片选、时钟与数据线 闭环求解结果可视化</text>
+<text x="34" y="56" class="note">每一行对应一个观测端口；三列分别表示频域最大耦合、雷电频谱加权耦合和时域逻辑风险比。</text>
+<text x="150" y="78" class="label">观测端口</text>
+<text x="320" y="78" class="label">max |S(i,17)|</text>
+<text x="574" y="78" class="label">雷电加权 |S|</text>
+<text x="828" y="78" class="label">时域风险比</text>
+<rect x="28" y="66" width="864" height="38" fill="#f9fafb" stroke="#eef2f7"/>
+<text x="150" y="90" class="small">SPI_CS</text>
+<rect x="320" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="320" y="77" width="78.8" height="13" fill="#2563eb" opacity="0.85"/>
+<text x="440" y="88" class="note">3.84e-07</text>
+<rect x="574" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="574" y="77" width="66.5" height="13" fill="#7c3aed" opacity="0.85"/>
+<text x="694" y="88" class="note">5.77e-09</text>
+<rect x="828" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="828" y="77" width="11.4" height="13" fill="#dc2626" opacity="0.85"/>
+<text x="948" y="88" class="note">0.0936</text>
+<text x="828" y="104" class="note">错误方向：负向拉低，峰值 0.216 V</text>
+<rect x="28" y="108" width="864" height="38" fill="#ffffff" stroke="#eef2f7"/>
+<text x="150" y="132" class="small">SPI_SCK</text>
+<rect x="320" y="119" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="320" y="119" width="103.7" height="13" fill="#2563eb" opacity="0.85"/>
+<text x="440" y="130" class="note">5.05e-07</text>
+<rect x="574" y="119" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="574" y="119" width="96.7" height="13" fill="#7c3aed" opacity="0.85"/>
+<text x="694" y="130" class="note">8.4e-09</text>
+<rect x="828" y="119" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="828" y="119" width="29.6" height="13" fill="#dc2626" opacity="0.85"/>
+<text x="948" y="130" class="note">0.244</text>
+<text x="828" y="146" class="note">错误方向：正向抬高，峰值 0.565 V</text>
+<rect x="28" y="150" width="864" height="38" fill="#f9fafb" stroke="#eef2f7"/>
+<text x="150" y="174" class="small">SPI_MOSI</text>
+<rect x="320" y="161" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="320" y="161" width="82.7" height="13" fill="#2563eb" opacity="0.85"/>
+<text x="440" y="172" class="note">4.03e-07</text>
+<rect x="574" y="161" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="574" y="161" width="112.0" height="13" fill="#7c3aed" opacity="0.85"/>
+<text x="694" y="172" class="note">9.73e-09</text>
+<rect x="828" y="161" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="828" y="161" width="112.0" height="13" fill="#dc2626" opacity="0.85"/>
+<text x="948" y="172" class="note">0.924</text>
+<text x="828" y="188" class="note">错误方向：正向抬高，峰值 2.13 V</text>
+<rect x="28" y="192" width="864" height="38" fill="#ffffff" stroke="#eef2f7"/>
+<text x="150" y="216" class="small">SPI_MISO</text>
+<rect x="320" y="203" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="320" y="203" width="112.0" height="13" fill="#2563eb" opacity="0.85"/>
+<text x="440" y="214" class="note">5.45e-07</text>
+<rect x="574" y="203" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="574" y="203" width="101.9" height="13" fill="#7c3aed" opacity="0.85"/>
+<text x="694" y="214" class="note">8.85e-09</text>
+<rect x="828" y="203" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="828" y="203" width="23.6" height="13" fill="#dc2626" opacity="0.85"/>
+<text x="948" y="214" class="note">0.194</text>
+<text x="828" y="230" class="note">错误方向：正向抬高，峰值 0.449 V</text>
+<text x="34" y="296" class="note">说明：柱长在本模块内部归一化，用于比较同一模块内各端口的相对强弱；具体数值标在柱右侧。</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="28" font-size="20" font-weight="bold">越阈持续时间排序：哪些错误最容易被后级采样到</text>
+<text x="30" y="48" font-size="13" fill="#374151">持续时间越长，越不像孤立尖峰，越可能被输入缓冲、锁存器或软件轮询捕获。</text>
+<text x="30" y="68" font-size="12" fill="#111827"><tspan x="30" dy="0">Enable/驱动</tspan></text>
+<rect x="190" y="60" width="460.0" height="22" fill="#dc2626"/>
+<text x="658.0" y="76" font-size="13">24.5 us</text>
+<text x="30" y="110" font-size="12" fill="#111827"><tspan x="30" dy="0">RESET/Watch</tspan><tspan x="30" dy="14">dog</tspan></text>
+<rect x="190" y="102" width="374.0" height="22" fill="#dc2626"/>
+<text x="572.0" y="118" font-size="13">20.0 us</text>
+<text x="30" y="152" font-size="12" fill="#111827"><tspan x="30" dy="0">GPIO 输入</tspan></text>
+<rect x="190" y="144" width="359.2" height="22" fill="#dc2626"/>
+<text x="557.2" y="160" font-size="13">19.2 us</text>
+<text x="30" y="194" font-size="12" fill="#111827"><tspan x="30" dy="0">SPI 片选/时钟</tspan></text>
+<rect x="190" y="186" width="352.0" height="22" fill="#dc2626"/>
+<text x="550.0" y="202" font-size="13">18.8 us</text>
+<text x="30" y="236" font-size="12" fill="#111827"><tspan x="30" dy="0">总线保护</tspan></text>
+<rect x="190" y="228" width="327.1" height="22" fill="#dc2626"/>
+<text x="525.1" y="244" font-size="13">17.5 us</text>
+<text x="30" y="278" font-size="12" fill="#111827"><tspan x="30" dy="0">I2C 总线</tspan></text>
+<rect x="190" y="270" width="232.3" height="22" fill="#dc2626"/>
+<text x="430.3" y="286" font-size="13">12.4 us</text>
+<text x="30" y="335" font-size="12" fill="#374151">发现：Enable、RESET、GPIO 的持续时间靠前，说明它们不仅会越阈，而且更容易被系统当作有效事件。</text>
+</svg>

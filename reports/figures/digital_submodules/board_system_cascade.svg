@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#dc2626"/></marker></defs>
+<text x="30" y="30" font-size="20" font-weight="bold">系统级传播路径：一个尖峰如何变成板级故障</text>
+<text x="30" y="52" font-size="13" fill="#374151">红色路径表示本轮结果中已经出现越阈或误动作条件的链路。</text>
+<line x1="145" y1="175" x2="205" y2="105" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="145" y1="175" x2="205" y2="245" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="315" y1="105" x2="390" y2="95" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="315" y1="245" x2="390" y2="260" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="500" y1="260" x2="610" y2="260" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="675" y1="250" x2="705" y2="190" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="500" y1="95" x2="705" y2="145" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="40" y="150" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="52" y="173" font-size="13" fill="#111827" font-weight="bold"><tspan x="52" dy="0">GPIO 输入</tspan></text>
+<text x="52" y="195" font-size="12" fill="#111827"><tspan x="52" dy="0">假命令</tspan></text>
+<rect x="205" y="80" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="217" y="103" font-size="13" fill="#111827" font-weight="bold"><tspan x="217" dy="0">SPI 片选/时钟</tspan></text>
+<text x="217" y="125" font-size="12" fill="#111827"><tspan x="217" dy="0">误通信</tspan></text>
+<rect x="205" y="220" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="217" y="243" font-size="13" fill="#111827" font-weight="bold"><tspan x="217" dy="0">I2C 总线</tspan></text>
+<text x="217" y="265" font-size="12" fill="#111827"><tspan x="217" dy="0">错误状态</tspan></text>
+<rect x="390" y="70" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="402" y="93" font-size="13" fill="#111827" font-weight="bold"><tspan x="402" dy="0">RESET/Wat</tspan><tspan x="402" dy="14">chdog</tspan></text>
+<text x="402" y="115" font-size="12" fill="#111827"><tspan x="402" dy="0">系统重启</tspan></text>
+<rect x="390" y="235" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="402" y="258" font-size="13" fill="#111827" font-weight="bold"><tspan x="402" dy="0">Enable 锁存</tspan></text>
+<text x="402" y="280" font-size="12" fill="#111827"><tspan x="402" dy="0">持续使能</tspan></text>
+<rect x="610" y="235" width="120" height="62" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="622" y="258" font-size="13" fill="#111827" font-weight="bold"><tspan x="622" dy="0">输出驱动</tspan></text>
+<text x="622" y="280" font-size="12" fill="#111827"><tspan x="622" dy="0">负载误动作</tspan></text>
+<rect x="705" y="110" width="120" height="62" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="717" y="133" font-size="13" fill="#111827" font-weight="bold"><tspan x="717" dy="0">系统级后果</tspan></text>
+<text x="717" y="155" font-size="12" fill="#111827"><tspan x="717" dy="0">中断/误响应/状态</tspan><tspan x="717" dy="13">错误</tspan></text>
+<text x="40" y="370" font-size="13" fill="#374151">发现：RESET 是最容易造成全局中断的链路，Enable 是最容易把短脉冲变成持续后果的链路。</text>
+</svg>

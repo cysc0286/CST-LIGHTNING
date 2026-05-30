@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="410" viewBox="0 0 690 410">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="28" font-size="20" font-weight="bold">修正后绝对风险热图</text>
+<text x="30" y="50" font-size="13" fill="#374151">颜色按固定阈值比例分级：绿色低于0.5，黄色接近阈值，橙/红表示越阈。</text>
+<text x="158" y="54" font-size="12" fill="#111827" font-weight="bold"><tspan x="158" dy="0">开孔侧</tspan></text>
+<text x="308" y="54" font-size="12" fill="#111827" font-weight="bold"><tspan x="308" dy="0">完整侧壁</tspan></text>
+<text x="458" y="54" font-size="12" fill="#111827" font-weight="bold"><tspan x="458" dy="0">上盖方向</tspan></text>
+<text x="26" y="100" font-size="12" fill="#111827"><tspan x="26" dy="0">GPIO 输入</tspan></text>
+<rect x="150" y="82" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="192" y="107" font-size="13">0.00</text>
+<rect x="300" y="82" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="107" font-size="13">0.00</text>
+<rect x="450" y="82" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="492" y="107" font-size="13">0.00</text>
+<text x="26" y="146" font-size="12" fill="#111827"><tspan x="26" dy="0">SPI 片选/时钟</tspan></text>
+<rect x="150" y="128" width="145" height="41" fill="#fecaca" stroke="#fff"/>
+<text x="192" y="153" font-size="13">2.13</text>
+<rect x="300" y="128" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="153" font-size="13">0.38</text>
+<rect x="450" y="128" width="145" height="41" fill="#fef3c7" stroke="#fff"/>
+<text x="492" y="153" font-size="13">0.60</text>
+<text x="26" y="192" font-size="12" fill="#111827"><tspan x="26" dy="0">I2C 总线</tspan></text>
+<rect x="150" y="174" width="145" height="41" fill="#fecaca" stroke="#fff"/>
+<text x="192" y="199" font-size="13">1.55</text>
+<rect x="300" y="174" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="199" font-size="13">0.28</text>
+<rect x="450" y="174" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="492" y="199" font-size="13">0.43</text>
+<text x="26" y="238" font-size="12" fill="#111827"><tspan x="26" dy="0">RESET/Watc</tspan><tspan x="26" dy="14">hdog</tspan></text>
+<rect x="150" y="220" width="145" height="41" fill="#fecaca" stroke="#fff"/>
+<text x="192" y="245" font-size="13">1.87</text>
+<rect x="300" y="220" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="245" font-size="13">0.34</text>
+<rect x="450" y="220" width="145" height="41" fill="#fef3c7" stroke="#fff"/>
+<text x="492" y="245" font-size="13">0.52</text>
+<text x="26" y="284" font-size="12" fill="#111827"><tspan x="26" dy="0">Enable/驱动</tspan></text>
+<rect x="150" y="266" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="192" y="291" font-size="13">0.00</text>
+<rect x="300" y="266" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="291" font-size="13">0.00</text>
+<rect x="450" y="266" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="492" y="291" font-size="13">0.00</text>
+<text x="26" y="330" font-size="12" fill="#111827"><tspan x="26" dy="0">总线保护</tspan></text>
+<rect x="150" y="312" width="145" height="41" fill="#fecaca" stroke="#fff"/>
+<text x="192" y="337" font-size="13">2.00</text>
+<rect x="300" y="312" width="145" height="41" fill="#d1fae5" stroke="#fff"/>
+<text x="342" y="337" font-size="13">0.36</text>
+<rect x="450" y="312" width="145" height="41" fill="#fef3c7" stroke="#fff"/>
+<text x="492" y="337" font-size="13">0.56</text>
+</svg>

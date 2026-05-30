@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- CST projects ---
+# Only upload .cst (model geometry) and .vba (build history).
+# Everything else (Model/, Result/, ModelCache/, Temp/, SP/, Export/) is
+# binary mesh data or solver output that CST regenerates on demand.
+cst_projects/**/Model/
+cst_projects/**/Result/
+cst_projects/**/ModelCache/
+cst_projects/**/Temp/
+cst_projects/**/SP/
+cst_projects/**/Export/
+
+# Failed / legacy / incomplete — no reuse value
+cst_projects/failed/
+cst_projects/legacy/
+cst_projects/supplementary/design_studio/
+
+# TD garbage result data
+results/failed/
+results/plane_wave_critical_field/
+
+# CST temp files
+*.cst.bak/
+Model.lok
+
+# Claude internal (not for sharing)
+.claude/
+AGENTS.md
+
+# Build logs (not needed)
+logs/
+
+# Legacy root files
+simple_chassis.cst
+cst_projects/common_emitter_single_layer/
+cst_projects/common_emitter_single_layer_detailed/
+cst_projects/pycubed_digital_modules/
