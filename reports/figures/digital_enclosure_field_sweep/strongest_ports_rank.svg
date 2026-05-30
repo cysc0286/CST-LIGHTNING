@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="604" viewBox="0 0 980 604">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="28" font-size="20" font-weight="bold">最敏感端口排序</text>
+<text x="28" y="99" font-size="12">front_vent / ACTUATOR_OUT</text>
+<rect x="245" y="82" width="430.0" height="22" fill="#A65F5B"/>
+<text x="685.0" y="98" font-size="12">1.638e-06</text>
+<text x="760" y="98" font-size="12" fill="#374151">越阈源幅度 1.41e+06 V</text>
+<text x="28" y="141" font-size="12">front_vent / I2C_SDA</text>
+<rect x="245" y="124" width="201.0" height="22" fill="#A65F5B"/>
+<text x="456.0" y="140" font-size="12">7.659e-07</text>
+<text x="760" y="140" font-size="12" fill="#374151">越阈源幅度 3.02e+06 V</text>
+<text x="28" y="183" font-size="12">front_vent / I2C_SCL</text>
+<rect x="245" y="166" width="174.0" height="22" fill="#A65F5B"/>
+<text x="429.0" y="182" font-size="12">6.629e-07</text>
+<text x="760" y="182" font-size="12" fill="#374151">越阈源幅度 3.48e+06 V</text>
+<text x="28" y="225" font-size="12">front_vent / SPI_MISO</text>
+<rect x="245" y="208" width="143.1" height="22" fill="#A65F5B"/>
+<text x="398.1" y="224" font-size="12">5.453e-07</text>
+<text x="760" y="224" font-size="12" fill="#374151">越阈源幅度 4.24e+06 V</text>
+<text x="28" y="267" font-size="12">front_vent / SPI_SCK</text>
+<rect x="245" y="250" width="132.5" height="22" fill="#A65F5B"/>
+<text x="387.5" y="266" font-size="12">5.047e-07</text>
+<text x="760" y="266" font-size="12" fill="#374151">越阈源幅度 4.58e+06 V</text>
+<text x="28" y="309" font-size="12">front_vent / SPI_MOSI</text>
+<rect x="245" y="292" width="105.7" height="22" fill="#A65F5B"/>
+<text x="360.7" y="308" font-size="12">4.028e-07</text>
+<text x="760" y="308" font-size="12" fill="#374151">越阈源幅度 5.74e+06 V</text>
+<text x="28" y="351" font-size="12">front_vent / SPI_CS</text>
+<rect x="245" y="334" width="100.7" height="22" fill="#A65F5B"/>
+<text x="355.7" y="350" font-size="12">3.835e-07</text>
+<text x="760" y="350" font-size="12" fill="#374151">越阈源幅度 6.02e+06 V</text>
+<text x="28" y="393" font-size="12">front_vent / ENABLE_LATCH_IN</text>
+<rect x="245" y="376" width="34.1" height="22" fill="#A65F5B"/>
+<text x="289.1" y="392" font-size="12">1.300e-07</text>
+<text x="760" y="392" font-size="12" fill="#374151">越阈源幅度 1.78e+07 V</text>
+<text x="28" y="435" font-size="12">front_vent / BUS_PROTECTED_1</text>
+<rect x="245" y="418" width="10.5" height="22" fill="#A65F5B"/>
+<text x="265.5" y="434" font-size="12">3.995e-08</text>
+<text x="760" y="434" font-size="12" fill="#374151">越阈源幅度 5.78e+07 V</text>
+<text x="28" y="477" font-size="12">front_vent / BUS_PROTECTED_2</text>
+<rect x="245" y="460" width="10.1" height="22" fill="#A65F5B"/>
+<text x="265.1" y="476" font-size="12">3.861e-08</text>
+<text x="760" y="476" font-size="12" fill="#374151">越阈源幅度 5.98e+07 V</text>
+<text x="28" y="519" font-size="12">front_vent / POWER_3V3_BUS</text>
+<rect x="245" y="502" width="2.7" height="22" fill="#A65F5B"/>
+<text x="257.7" y="518" font-size="12">1.011e-08</text>
+<text x="760" y="518" font-size="12" fill="#374151">越阈源幅度 2.97e+07 V</text>
+<text x="28" y="561" font-size="12">front_vent / RESET_IN</text>
+<rect x="245" y="544" width="1.7" height="22" fill="#A65F5B"/>
+<text x="256.7" y="560" font-size="12">6.656e-09</text>
+<text x="760" y="560" font-size="12" fill="#374151">越阈源幅度 3.47e+08 V</text>
+</svg>

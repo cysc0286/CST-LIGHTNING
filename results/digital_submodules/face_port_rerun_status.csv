@@ -1,0 +1,12 @@
+time,module,port_type,tet_order,freq_max_ghz,solver_status,scope,evidence,next_action
+2026-05-20 11:42,gpio_input,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."
+2026-05-20 13:29,i2c_bus,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."
+2026-05-20 13:30,spi_bus,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."
+2026-05-20 13:23,i2c_bus,DiscreteFacePort,Second,0.5,failed_memory,diagnostic,"Initial formal run failed: Not enough memory.","Superseded by later successful formal run."
+2026-05-20 13:28,i2c_bus,DiscreteFacePort,First,0.1,completed,reduced_validation,"Reduced-order/frequency validation converged.","Superseded by later successful formal run."
+2026-05-20 13:32,reset_watchdog,DiscreteFacePort,Second,0.5,failed_cst_connection_timeout,diagnostic,"CST DesignEnvironment.new timed out before model build or solver start.","Superseded by later successful formal run."
+2026-05-20 13:34,enable_actuator,DiscreteFacePort,Second,0.5,not_attempted_after_cst_connection_timeout,diagnostic,"Skipped because CST automation session could not be started reliably after reset_watchdog timeouts.","Superseded by later successful formal run."
+2026-05-20 13:34,bus_protection,DiscreteFacePort,Second,0.5,not_attempted_after_cst_connection_timeout,diagnostic,"Skipped because CST automation session could not be started reliably after reset_watchdog timeouts.","Superseded by later successful formal run."
+2026-05-20 14:09,reset_watchdog,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged after clearing stuck CST DesignEnvironment PID and using fallback startup; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."
+2026-05-20 14:12,enable_actuator,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."
+2026-05-20 14:15,bus_protection,DiscreteFacePort,Second,0.5,completed,formal,"Broadband sweep converged; SolCoef files generated; S-parameter CSV refreshed.","Use as current formal face-port result."

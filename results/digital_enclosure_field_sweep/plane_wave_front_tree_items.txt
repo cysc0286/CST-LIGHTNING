@@ -1,0 +1,49 @@
+1D Results\Convergence\Equation System Solver\Number of Iterations\[pw]
+1D Results\Convergence\Equation System Solver\Relative Residual\[pw]
+1D Results\Convergence\Probes\All Probes
+1D Results\Materials\Connector_plastic\Dispersive\Eps TangD
+1D Results\Materials\Connector_plastic\Dispersive\Eps'
+1D Results\Materials\Connector_plastic\Dispersive\Eps''
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps TangD
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps'
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps''
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps TangD
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps'
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps''
+1D Results\Materials\Ferrite_body\Dispersive\Eps TangD
+1D Results\Materials\Ferrite_body\Dispersive\Eps'
+1D Results\Materials\Ferrite_body\Dispersive\Eps''
+1D Results\Materials\LED_lens\Dispersive\Eps TangD
+1D Results\Materials\LED_lens\Dispersive\Eps'
+1D Results\Materials\LED_lens\Dispersive\Eps''
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps TangD
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps'
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps''
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps TangD
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps'
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps''
+1D Results\Materials\Silicon_die\Dispersive\Eps TangD
+1D Results\Materials\Silicon_die\Dispersive\Eps'
+1D Results\Materials\Silicon_die\Dispersive\Eps''
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps TangD
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps'
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps''
+1D Results\Power\Excitation [pw]\Loss in Dielectrics
+1D Results\Power\Excitation [pw]\Loss in Metals
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in Connector_plastic
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in Epoxy_IC_black
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in Ferrite_body
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in MLCC_ceramic
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [pw]\Loss per Material\Volume loss in TVS_mold_compound
+1D Results\Probes\E-Field\GPIO_CMOS_INPUT_Ez [pw]
+1D Results\Probes\E-Field\GPIO_TTL_INPUT_Ez [pw]
+1D Results\Probes\E-Field\I2C_SCL_Ez [pw]
+1D Results\Probes\E-Field\I2C_SDA_Ez [pw]
+1D Results\Probes\E-Field\SPI_CS_Ez [pw]
+1D Results\Probes\E-Field\SPI_MISO_Ez [pw]
+1D Results\Probes\E-Field\SPI_MOSI_Ez [pw]
+1D Results\Probes\E-Field\SPI_SCK_Ez [pw]
+Excitation Signals\default

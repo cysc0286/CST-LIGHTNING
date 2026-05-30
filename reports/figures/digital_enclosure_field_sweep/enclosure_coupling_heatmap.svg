@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="686" viewBox="0 0 600 686">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="28" font-size="20" font-weight="bold">机箱级外部源到数字端口耦合热图</text>
+<text x="178" y="58" font-size="13" font-weight="bold">front_vent</text>
+<text x="308" y="58" font-size="13" font-weight="bold">left_side</text>
+<text x="438" y="58" font-size="13" font-weight="bold">top_side</text>
+<text x="28" y="92" font-size="12">GPIO_TTL_INPUT</text>
+<rect x="170" y="70" width="122" height="29" fill="#c9818b" stroke="#ffffff"/>
+<text x="178" y="90" font-size="11" fill="#111827">5.8e-09</text>
+<rect x="300" y="70" width="122" height="29" fill="#d8d9eb" stroke="#ffffff"/>
+<text x="308" y="90" font-size="11" fill="#111827">4.5e-11</text>
+<rect x="430" y="70" width="122" height="29" fill="#D8DAD3" stroke="#ffffff"/>
+<text x="438" y="90" font-size="11" fill="#111827">2.4e-11</text>
+<text x="28" y="126" font-size="12">GPIO_CMOS_INPUT</text>
+<rect x="170" y="104" width="122" height="29" fill="#ca838d" stroke="#ffffff"/>
+<text x="178" y="124" font-size="11" fill="#111827">5.1e-09</text>
+<rect x="300" y="104" width="122" height="29" fill="#d8daec" stroke="#ffffff"/>
+<text x="308" y="124" font-size="11" fill="#111827">4.2e-11</text>
+<rect x="430" y="104" width="122" height="29" fill="#d9e2f5" stroke="#ffffff"/>
+<text x="438" y="124" font-size="11" fill="#111827">2.6e-11</text>
+<text x="28" y="160" font-size="12">SPI_CS</text>
+<rect x="170" y="138" width="122" height="29" fill="#bd3638" stroke="#ffffff"/>
+<text x="178" y="158" font-size="11" fill="#111827">3.8e-07</text>
+<rect x="300" y="138" width="122" height="29" fill="#ce9eab" stroke="#ffffff"/>
+<text x="308" y="158" font-size="11" fill="#111827">1.1e-09</text>
+<rect x="430" y="138" width="122" height="29" fill="#d2b4c3" stroke="#ffffff"/>
+<text x="438" y="158" font-size="11" fill="#111827">3.4e-10</text>
+<text x="28" y="194" font-size="12">SPI_SCK</text>
+<rect x="170" y="172" width="122" height="29" fill="#bc3133" stroke="#ffffff"/>
+<text x="178" y="192" font-size="11" fill="#111827">5.0e-07</text>
+<rect x="300" y="172" width="122" height="29" fill="#cfa7b4" stroke="#ffffff"/>
+<text x="308" y="192" font-size="11" fill="#111827">7.1e-10</text>
+<rect x="430" y="172" width="122" height="29" fill="#d1b2c1" stroke="#ffffff"/>
+<text x="438" y="192" font-size="11" fill="#111827">3.8e-10</text>
+<text x="28" y="228" font-size="12">SPI_MOSI</text>
+<rect x="170" y="206" width="122" height="29" fill="#bd3537" stroke="#ffffff"/>
+<text x="178" y="226" font-size="11" fill="#111827">4.0e-07</text>
+<rect x="300" y="206" width="122" height="29" fill="#d3bac9" stroke="#ffffff"/>
+<text x="308" y="226" font-size="11" fill="#111827">2.5e-10</text>
+<rect x="430" y="206" width="122" height="29" fill="#d1b1c0" stroke="#ffffff"/>
+<text x="438" y="226" font-size="11" fill="#111827">4.0e-10</text>
+<text x="28" y="262" font-size="12">SPI_MISO</text>
+<rect x="170" y="240" width="122" height="29" fill="#bc2f31" stroke="#ffffff"/>
+<text x="178" y="260" font-size="11" fill="#111827">5.5e-07</text>
+<rect x="300" y="240" width="122" height="29" fill="#d2b6c5" stroke="#ffffff"/>
+<text x="308" y="260" font-size="11" fill="#111827">3.1e-10</text>
+<rect x="430" y="240" width="122" height="29" fill="#d2b4c3" stroke="#ffffff"/>
+<text x="438" y="260" font-size="11" fill="#111827">3.5e-10</text>
+<text x="28" y="296" font-size="12">I2C_SDA</text>
+<rect x="170" y="274" width="122" height="29" fill="#bb292b" stroke="#ffffff"/>
+<text x="178" y="294" font-size="11" fill="#111827">7.7e-07</text>
+<rect x="300" y="274" width="122" height="29" fill="#ce9eab" stroke="#ffffff"/>
+<text x="308" y="294" font-size="11" fill="#111827">1.1e-09</text>
+<rect x="430" y="274" width="122" height="29" fill="#d2b7c6" stroke="#ffffff"/>
+<text x="438" y="294" font-size="11" fill="#111827">2.8e-10</text>
+<text x="28" y="330" font-size="12">I2C_SCL</text>
+<rect x="170" y="308" width="122" height="29" fill="#bb2c2d" stroke="#ffffff"/>
+<text x="178" y="328" font-size="11" fill="#111827">6.6e-07</text>
+<rect x="300" y="308" width="122" height="29" fill="#d6ccdd" stroke="#ffffff"/>
+<text x="308" y="328" font-size="11" fill="#111827">8.9e-11</text>
+<rect x="430" y="308" width="122" height="29" fill="#d1afbe" stroke="#ffffff"/>
+<text x="438" y="328" font-size="11" fill="#111827">4.4e-10</text>
+<text x="28" y="364" font-size="12">RESET_IN</text>
+<rect x="170" y="342" width="122" height="29" fill="#c97f88" stroke="#ffffff"/>
+<text x="178" y="362" font-size="11" fill="#111827">6.7e-09</text>
+<rect x="300" y="342" width="122" height="29" fill="#d7d7e9" stroke="#ffffff"/>
+<text x="308" y="362" font-size="11" fill="#111827">5.0e-11</text>
+<rect x="430" y="342" width="122" height="29" fill="#d9dff2" stroke="#ffffff"/>
+<text x="438" y="362" font-size="11" fill="#111827">3.1e-11</text>
+<text x="28" y="398" font-size="12">ENABLE_LATCH_IN</text>
+<rect x="170" y="376" width="122" height="29" fill="#c0494e" stroke="#ffffff"/>
+<text x="178" y="396" font-size="11" fill="#111827">1.3e-07</text>
+<rect x="300" y="376" width="122" height="29" fill="#d4c1d1" stroke="#ffffff"/>
+<text x="308" y="396" font-size="11" fill="#111827">1.6e-10</text>
+<rect x="430" y="376" width="122" height="29" fill="#d5c6d7" stroke="#ffffff"/>
+<text x="438" y="396" font-size="11" fill="#111827">1.2e-10</text>
+<text x="28" y="432" font-size="12">ACTUATOR_OUT</text>
+<rect x="170" y="410" width="122" height="29" fill="#A65F5B" stroke="#ffffff"/>
+<text x="178" y="430" font-size="11" fill="#111827">1.6e-06</text>
+<rect x="300" y="410" width="122" height="29" fill="#d2b4c3" stroke="#ffffff"/>
+<text x="308" y="430" font-size="11" fill="#111827">3.4e-10</text>
+<rect x="430" y="410" width="122" height="29" fill="#d2b9c8" stroke="#ffffff"/>
+<text x="438" y="430" font-size="11" fill="#111827">2.6e-10</text>
+<text x="28" y="466" font-size="12">BUS_RAW_1</text>
+<rect x="170" y="444" width="122" height="29" fill="#c9828c" stroke="#ffffff"/>
+<text x="178" y="464" font-size="11" fill="#111827">5.4e-09</text>
+<rect x="300" y="444" width="122" height="29" fill="#d8daed" stroke="#ffffff"/>
+<text x="308" y="464" font-size="11" fill="#111827">4.1e-11</text>
+<rect x="430" y="444" width="122" height="29" fill="#D8DAD3" stroke="#ffffff"/>
+<text x="438" y="464" font-size="11" fill="#111827">2.4e-11</text>
+<text x="28" y="500" font-size="12">BUS_RAW_2</text>
+<rect x="170" y="478" width="122" height="29" fill="#ca848e" stroke="#ffffff"/>
+<text x="178" y="498" font-size="11" fill="#111827">4.9e-09</text>
+<rect x="300" y="478" width="122" height="29" fill="#d9e2f5" stroke="#ffffff"/>
+<text x="308" y="498" font-size="11" fill="#111827">2.7e-11</text>
+<rect x="430" y="478" width="122" height="29" fill="#dae6fa" stroke="#ffffff"/>
+<text x="438" y="498" font-size="11" fill="#111827">2.1e-11</text>
+<text x="28" y="534" font-size="12">BUS_PROTECTED_1</text>
+<rect x="170" y="512" width="122" height="29" fill="#c45e65" stroke="#ffffff"/>
+<text x="178" y="532" font-size="11" fill="#111827">4.0e-08</text>
+<rect x="300" y="512" width="122" height="29" fill="#d5c7d8" stroke="#ffffff"/>
+<text x="308" y="532" font-size="11" fill="#111827">1.2e-10</text>
+<rect x="430" y="512" width="122" height="29" fill="#d7d1e3" stroke="#ffffff"/>
+<text x="438" y="532" font-size="11" fill="#111827">6.7e-11</text>
+<text x="28" y="568" font-size="12">BUS_PROTECTED_2</text>
+<rect x="170" y="546" width="122" height="29" fill="#c45f65" stroke="#ffffff"/>
+<text x="178" y="566" font-size="11" fill="#111827">3.9e-08</text>
+<rect x="300" y="546" width="122" height="29" fill="#d7d7e9" stroke="#ffffff"/>
+<text x="308" y="566" font-size="11" fill="#111827">4.8e-11</text>
+<rect x="430" y="546" width="122" height="29" fill="#d7d3e5" stroke="#ffffff"/>
+<text x="438" y="566" font-size="11" fill="#111827">6.0e-11</text>
+<text x="28" y="602" font-size="12">POWER_3V3_BUS</text>
+<rect x="170" y="580" width="122" height="29" fill="#c87780" stroke="#ffffff"/>
+<text x="178" y="600" font-size="11" fill="#111827">1.0e-08</text>
+<rect x="300" y="580" width="122" height="29" fill="#d8dcef" stroke="#ffffff"/>
+<text x="308" y="600" font-size="11" fill="#111827">3.7e-11</text>
+<rect x="430" y="580" width="122" height="29" fill="#dbeafe" stroke="#ffffff"/>
+<text x="438" y="600" font-size="11" fill="#111827">1.7e-11</text>
+</svg>

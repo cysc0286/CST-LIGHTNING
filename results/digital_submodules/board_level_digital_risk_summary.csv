@@ -1,0 +1,4 @@
+﻿source_case,source_label,affected_module_count,affected_modules,max_peak_noise_v,max_threshold_duration_us,max_risk_ratio,method_scope,board_level_consequence
+front_vent,机箱前面板开孔侧,4,I2C 开漏总线模块；RESET 与 Watchdog 模块；SPI 片选与时钟模块；总线保护模块,5.016,19.952565497977872,2.12987012987013,精化混合判读：CST FFT卷积 + 等效线路参数 + RC/TVS模型,多个模块同时越阈，可能出现误通信、误复位和保护后逻辑误判的组合故障。
+left_side,左侧完整金属壁,0,无,0.90288,0.0,0.38337662337662354,精化混合判读：CST FFT卷积 + 等效线路参数 + RC/TVS模型,未形成明确板级误动作链，但仍存在低幅耦合。
+top_side,机箱上盖方向,0,无,1.4044800000000002,0.0,0.5963636363636365,精化混合判读：CST FFT卷积 + 等效线路参数 + RC/TVS模型,未形成明确板级误动作链，但仍存在低幅耦合。

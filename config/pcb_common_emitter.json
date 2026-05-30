@@ -1,0 +1,42 @@
+{
+  "project_name": "common_emitter_single_layer",
+  "board": {
+    "length_mm": 80.0,
+    "width_mm": 50.0,
+    "thickness_mm": 1.6,
+    "copper_thickness_mm": 0.035,
+    "trace_width_mm": 1.0,
+    "ground_clearance_mm": 0.5
+  },
+  "materials": {
+    "substrate_name": "FR4_woven_epoxy",
+    "relative_permittivity": 4.35,
+    "loss_tangent": 0.018,
+    "copper_conductivity_s_per_m": 58000000.0
+  },
+  "simulation": {
+    "freq_min_ghz": 0.001,
+    "freq_max_ghz": 1.0
+  },
+  "circuit": {
+    "description": "Single-layer PCB layout for a 2N3904-like common-emitter amplifier with visible SMD passives and SOT-23 transistor package.",
+    "values": {
+      "rb1_ohm": 47000.0,
+      "rb2_ohm": 10000.0,
+      "rc_ohm": 4700.0,
+      "re_ohm": 1000.0,
+      "cin_f": 0.0000001,
+      "cout_f": 0.0000001,
+      "vcc_v": 12.0
+    },
+    "nodes": {
+      "vin": [-34.0, 0.0],
+      "base": [-7.0, 0.0],
+      "collector": [7.0, 7.0],
+      "emitter": [7.0, -7.0],
+      "vcc": [34.0, 18.0],
+      "vout": [34.0, 7.0],
+      "gnd": [34.0, -18.0]
+    }
+  }
+}

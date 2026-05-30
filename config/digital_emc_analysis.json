@@ -1,0 +1,166 @@
+{
+  "logic_thresholds": {
+    "vdd": 3.3,
+    "ttl_vil": 0.8,
+    "ttl_vih": 2.0,
+    "cmos_vil_ratio": 0.3,
+    "cmos_vih_ratio": 0.7,
+    "reset_assert_threshold": 0.99,
+    "minimum_reset_pulse_us": 0.5
+  },
+  "lightning_source": {
+    "peak_current_a": 30000.0,
+    "alpha_decay": 50000.0,
+    "beta_rise": 1000000.0,
+    "front_factor": 1.04,
+    "dt_us": 0.05,
+    "duration_us": 80.0
+  },
+  "source_cases": {
+    "front_vent": {
+      "label": "机箱前面板开孔侧",
+      "external_factor": 1.0,
+      "description": "源靠近孔缝，外部场更容易进入机箱内部。"
+    },
+    "left_side": {
+      "label": "左侧完整金属壁",
+      "external_factor": 0.18,
+      "description": "源靠近完整金属壁，屏蔽效果更明显。"
+    },
+    "top_side": {
+      "label": "机箱上盖方向",
+      "external_factor": 0.28,
+      "description": "源位于上方，耦合介于开孔侧和完整侧壁之间。"
+    }
+  },
+  "equivalent_connector_pulse": {
+    "front_vent_peak_v": 6.0,
+    "note": "This value is the residual enclosure-to-connector equivalent source amplitude. It is still an engineering assumption until a full enclosure-to-board CST field solve is completed."
+  },
+  "rc_values": {
+    "i2c_pullup_ohm": 4700.0,
+    "i2c_bus_cap_pf": 140.0,
+    "reset_filter_res_ohm": 10000.0,
+    "reset_filter_cap_pf": 240.0
+  },
+  "tvs_model": {
+    "positive_clamp_v": 3.6,
+    "negative_clamp_v": -0.3,
+    "dynamic_resistance_ohm": 1.5,
+    "series_resistance_ohm": 47.0,
+    "load_resistance_ohm": 1000.0
+  },
+  "module_lines": {
+    "gpio_input": {
+      "title": "GPIO 输入接口模块",
+      "idle_v": 0.0,
+      "fallback_coupling_gain": 0.07,
+      "trace_length_mm": 62.0,
+      "polarity": 1,
+      "cst_project": "cst_projects/digital_submodules/gpio_input.cst",
+      "input_port": 1,
+      "observed_ports": {
+        "TTL 输入节点": 2,
+        "CMOS 输入节点": 3
+      }
+    },
+    "spi_bus": {
+      "title": "SPI 片选与时钟模块",
+      "fallback_coupling_gain": 0.06,
+      "cst_project": "cst_projects/digital_submodules/spi_bus.cst",
+      "lines": {
+        "CS 片选线": {
+          "idle_v": 3.3,
+          "polarity": -1,
+          "trace_length_mm": 82.0,
+          "input_port": 1,
+          "observed_port": 1,
+          "active_low": true
+        },
+        "SCK 时钟线": {
+          "idle_v": 0.0,
+          "polarity": 1,
+          "trace_length_mm": 78.0,
+          "input_port": 2,
+          "observed_port": 2
+        },
+        "MOSI 数据线": {
+          "idle_v": 0.0,
+          "polarity": 1,
+          "trace_length_mm": 74.0,
+          "input_port": 3,
+          "observed_port": 3
+        },
+        "MISO 数据线": {
+          "idle_v": 0.0,
+          "polarity": 1,
+          "trace_length_mm": 72.0,
+          "input_port": 3,
+          "observed_port": 3,
+          "note": "Current CST geometry has no separate MISO port, so this is a bounded proxy until geometry is extended."
+        }
+      }
+    },
+    "i2c_bus": {
+      "title": "I2C 开漏总线模块",
+      "idle_v": 3.3,
+      "fallback_coupling_gain": 0.052,
+      "trace_length_mm": 70.0,
+      "polarity": -1,
+      "cst_project": "cst_projects/digital_submodules/i2c_bus.cst",
+      "input_port": 1,
+      "observed_ports": {
+        "SCL 线对 SDA 激励的串扰": 2,
+        "3V3 总线对 SDA 激励的响应": 3
+      }
+    },
+    "reset_watchdog": {
+      "title": "RESET 与 Watchdog 模块",
+      "idle_v": 3.3,
+      "fallback_coupling_gain": 0.066,
+      "trace_length_mm": 76.0,
+      "polarity": -1,
+      "cst_project": "cst_projects/digital_submodules/reset_watchdog.cst",
+      "input_port": 1,
+      "observed_ports": {
+        "RESET 输出链路 CST 节点": 2,
+        "3V3 总线对 RESET 激励的响应": 3
+      }
+    },
+    "enable_actuator": {
+      "title": "Enable 与输出驱动模块",
+      "fallback_coupling_gain": 0.074,
+      "cst_project": "cst_projects/digital_submodules/enable_actuator.cst",
+      "lines": {
+        "CMD 命令线": {
+          "idle_v": 0.0,
+          "polarity": 1,
+          "trace_length_mm": 88.0,
+          "input_port": 2,
+          "observed_port": 3
+        },
+        "CLK 锁存时钟": {
+          "idle_v": 0.0,
+          "polarity": 1,
+          "trace_length_mm": 72.0,
+          "fallback_coupling_gain": 0.058,
+          "input_port": 1,
+          "observed_port": 3
+        }
+      }
+    },
+    "bus_protection": {
+      "title": "总线保护模块",
+      "idle_v": 0.0,
+      "fallback_coupling_gain": 0.071,
+      "trace_length_mm": 65.0,
+      "polarity": 1,
+      "cst_project": "cst_projects/digital_submodules/bus_protection.cst",
+      "input_port": 1,
+      "observed_ports": {
+        "保护后 CST 节点": 2,
+        "3V3 总线对 RAW 激励的响应": 3
+      }
+    }
+  }
+}

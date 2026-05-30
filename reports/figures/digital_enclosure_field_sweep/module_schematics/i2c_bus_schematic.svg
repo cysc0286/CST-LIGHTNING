@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Microsoft YaHei,sans-serif;fill:#111827}.small{font-size:13px}.label{font-size:14px;font-weight:600}.title{font-size:20px;font-weight:700}.note{font-size:12px;fill:#4b5563}.chip{fill:#111827;stroke:#111827}.chipText{fill:#ffffff;font-size:13px;font-weight:600}.trace{stroke:#d97706;stroke-width:5;fill:none;stroke-linecap:round}.bus{stroke:#2563eb;stroke-width:4;fill:none;stroke-linecap:round}.weak{stroke:#9ca3af;stroke-width:3;fill:none;stroke-linecap:round}</style>
+<text x="35" y="34" class="title">I2C 开漏总线建模示意</text>
+<rect x="35" y="58" width="690" height="245" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<line x1="70" y1="88" x2="690" y2="88" stroke="#94a3b8" stroke-width="5"/>
+<text x="75" y="78" class="note">3.3 V / reference bus</text>
+<line x1="70" y1="278" x2="690" y2="278" stroke="#111827" stroke-width="5"/>
+<text x="75" y="268" class="note">ground reference</text>
+<rect x="95" y="150" width="100" height="80" rx="6" fill="#111827" stroke="#111827"/><text x="145" y="195" text-anchor="middle" class="chipText">MCU</text>
+<rect x="565" y="150" width="100" height="80" rx="6" fill="#111827" stroke="#111827"/><text x="615" y="195" text-anchor="middle" class="chipText">Sensor</text>
+<path d="M195 165 L565 165" class="trace"/><text x="360" y="155" class="label">SDA</text>
+<path d="M195 215 L565 215" class="bus"/><text x="360" y="207" class="label">SCL</text>
+<path d="M310 88 L310 165" class="weak"/><path d="M450 88 L450 215" class="weak"/>
+<text x="296" y="108" class="note">pull-up</text><text x="436" y="108" class="note">pull-up</text>
+<circle cx="360" cy="165" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="360" y="199" text-anchor="middle" class="note">I2C_SDA</text>
+<circle cx="450" cy="215" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="450" y="249" text-anchor="middle" class="note">I2C_SCL</text>
+<text x="80" y="325" class="note">SDA/SCL 空闲为高，电磁扰动的主要风险是误拉低形成起始、停止或错误位。</text>
+</svg>

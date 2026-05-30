@@ -1,0 +1,19 @@
+﻿case,port,treepath,max_abs_s,freq_at_max_ghz
+front_vent,Vin,"1D Results\S-Parameters\S1,7",2.313949641150626e-10,0.001
+front_vent,Vout,"1D Results\S-Parameters\S2,7",2.6782642297695256e-08,0.089157
+front_vent,Vcc,"1D Results\S-Parameters\S3,7",3.2184219635171796e-09,0.2
+front_vent,Base,"1D Results\S-Parameters\S4,7",5.205788644708143e-09,0.035029000000000005
+front_vent,Collector,"1D Results\S-Parameters\S5,7",7.178592730311423e-09,0.041994000000000004
+front_vent,Emitter,"1D Results\S-Parameters\S6,7",2.6961820368325258e-09,0.2
+left_side,Vin,"1D Results\S-Parameters\S1,7",3.531837376723384e-14,0.2
+left_side,Vout,"1D Results\S-Parameters\S2,7",1.459533709749997e-12,0.2
+left_side,Vcc,"1D Results\S-Parameters\S3,7",1.2153338211708662e-13,0.2
+left_side,Base,"1D Results\S-Parameters\S4,7",2.8651563972952744e-13,0.2
+left_side,Collector,"1D Results\S-Parameters\S5,7",4.3313078240199293e-13,0.2
+left_side,Emitter,"1D Results\S-Parameters\S6,7",2.4323392941304144e-13,0.2
+top_side,Vin,"1D Results\S-Parameters\S1,7",1.5697011706643e-14,0.2
+top_side,Vout,"1D Results\S-Parameters\S2,7",3.96602379807728e-13,0.2
+top_side,Vcc,"1D Results\S-Parameters\S3,7",3.312150151929296e-14,0.2
+top_side,Base,"1D Results\S-Parameters\S4,7",9.872584497163579e-14,0.2
+top_side,Collector,"1D Results\S-Parameters\S5,7",1.398409583745596e-13,0.2
+top_side,Emitter,"1D Results\S-Parameters\S6,7",7.854956174887341e-14,0.2

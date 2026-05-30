@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="604" height="415" viewBox="0 0 604 415">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="28" font-size="20" font-weight="bold">板级风险热图：哪些模块在同一源位置下最先越过阈值</text>
+<text x="30" y="50" font-size="13" fill="#374151">数字越大表示离逻辑误判越近；带 * 的格子表示已经出现逻辑翻转条件。</text>
+<text x="158" y="44" font-size="12" fill="#111827" font-weight="bold"><tspan x="158" dy="0">开孔侧</tspan></text>
+<text x="286" y="44" font-size="12" fill="#111827" font-weight="bold"><tspan x="286" dy="0">完整侧壁</tspan></text>
+<text x="414" y="44" font-size="12" fill="#111827" font-weight="bold"><tspan x="414" dy="0">上盖方向</tspan></text>
+<text x="28" y="85" font-size="12" fill="#111827"><tspan x="28" dy="0">GPIO 输入</tspan></text>
+<rect x="150" y="68" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="93" font-size="13" fill="#111827">2.17*</text>
+<rect x="278" y="68" width="124" height="38" fill="rgb(245,178,170)" stroke="#ffffff"/>
+<text x="313" y="93" font-size="13" fill="#111827">0.39</text>
+<rect x="406" y="68" width="124" height="38" fill="rgb(245,141,129)" stroke="#ffffff"/>
+<text x="441" y="93" font-size="13" fill="#111827">0.61</text>
+<text x="28" y="127" font-size="12" fill="#111827"><tspan x="28" dy="0">SPI 片选/时钟</tspan></text>
+<rect x="150" y="110" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="135" font-size="13" fill="#111827">2.13*</text>
+<rect x="278" y="110" width="124" height="38" fill="rgb(245,179,172)" stroke="#ffffff"/>
+<text x="313" y="135" font-size="13" fill="#111827">0.38</text>
+<rect x="406" y="110" width="124" height="38" fill="rgb(245,143,131)" stroke="#ffffff"/>
+<text x="441" y="135" font-size="13" fill="#111827">0.60</text>
+<text x="28" y="169" font-size="12" fill="#111827"><tspan x="28" dy="0">I2C 总线</tspan></text>
+<rect x="150" y="152" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="177" font-size="13" fill="#111827">1.55*</text>
+<rect x="278" y="152" width="124" height="38" fill="rgb(245,197,192)" stroke="#ffffff"/>
+<text x="313" y="177" font-size="13" fill="#111827">0.28</text>
+<rect x="406" y="152" width="124" height="38" fill="rgb(245,171,162)" stroke="#ffffff"/>
+<text x="441" y="177" font-size="13" fill="#111827">0.43</text>
+<text x="28" y="211" font-size="12" fill="#111827"><tspan x="28" dy="0">RESET/Watc</tspan><tspan x="28" dy="14">hdog</tspan></text>
+<rect x="150" y="194" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="219" font-size="13" fill="#111827">1.87*</text>
+<rect x="278" y="194" width="124" height="38" fill="rgb(245,187,180)" stroke="#ffffff"/>
+<text x="313" y="219" font-size="13" fill="#111827">0.34</text>
+<rect x="406" y="194" width="124" height="38" fill="rgb(245,155,145)" stroke="#ffffff"/>
+<text x="441" y="219" font-size="13" fill="#111827">0.52</text>
+<text x="28" y="253" font-size="12" fill="#111827"><tspan x="28" dy="0">Enable/驱动</tspan></text>
+<rect x="150" y="236" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="261" font-size="13" fill="#111827">2.82*</text>
+<rect x="278" y="236" width="124" height="38" fill="rgb(245,158,148)" stroke="#ffffff"/>
+<text x="313" y="261" font-size="13" fill="#111827">0.51</text>
+<rect x="406" y="236" width="124" height="38" fill="rgb(245,110,95)" stroke="#ffffff"/>
+<text x="441" y="261" font-size="13" fill="#111827">0.79</text>
+<text x="28" y="295" font-size="12" fill="#111827"><tspan x="28" dy="0">总线保护</tspan></text>
+<rect x="150" y="278" width="124" height="38" fill="rgb(245,75,55)" stroke="#ffffff"/>
+<text x="185" y="303" font-size="13" fill="#111827">2.00*</text>
+<rect x="278" y="278" width="124" height="38" fill="rgb(245,183,176)" stroke="#ffffff"/>
+<text x="313" y="303" font-size="13" fill="#111827">0.36</text>
+<rect x="406" y="278" width="124" height="38" fill="rgb(245,149,138)" stroke="#ffffff"/>
+<text x="441" y="303" font-size="13" fill="#111827">0.56</text>
+<text x="150" y="387" font-size="12" fill="#374151">判读：开孔侧几乎同时触发多个模块，是系统级最危险的源位置。</text>
+</svg>

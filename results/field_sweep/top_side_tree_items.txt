@@ -1,0 +1,213 @@
+1D Results\Balance\Balance [1]
+1D Results\Balance\Balance [2]
+1D Results\Balance\Balance [3]
+1D Results\Balance\Balance [4]
+1D Results\Balance\Balance [5]
+1D Results\Balance\Balance [6]
+1D Results\Balance\Balance [7]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[1]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[2]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[3]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[4]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[5]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[6]
+1D Results\Convergence\Equation System Solver\Number of Iterations\[7]
+1D Results\Convergence\Equation System Solver\Relative Residual\[1]
+1D Results\Convergence\Equation System Solver\Relative Residual\[2]
+1D Results\Convergence\Equation System Solver\Relative Residual\[3]
+1D Results\Convergence\Equation System Solver\Relative Residual\[4]
+1D Results\Convergence\Equation System Solver\Relative Residual\[5]
+1D Results\Convergence\Equation System Solver\Relative Residual\[6]
+1D Results\Convergence\Equation System Solver\Relative Residual\[7]
+1D Results\Convergence\S-Parameters\All S-Parameters
+1D Results\Materials\Epoxy_mold_compound\Dispersive\Eps TangD
+1D Results\Materials\Epoxy_mold_compound\Dispersive\Eps'
+1D Results\Materials\Epoxy_mold_compound\Dispersive\Eps''
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps TangD
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps'
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps''
+1D Results\Materials\MLCC_high_k_ceramic\Dispersive\Eps TangD
+1D Results\Materials\MLCC_high_k_ceramic\Dispersive\Eps'
+1D Results\Materials\MLCC_high_k_ceramic\Dispersive\Eps''
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps TangD
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps'
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps''
+1D Results\Materials\Silicon_die\Dispersive\Eps TangD
+1D Results\Materials\Silicon_die\Dispersive\Eps'
+1D Results\Materials\Silicon_die\Dispersive\Eps''
+1D Results\Power\Excitation [1]\Loss in Dielectrics
+1D Results\Power\Excitation [1]\Loss in Metals
+1D Results\Power\Excitation [1]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [1]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [1]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [1]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [1]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [1]\Power Accepted
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [1]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [1]\Power Outgoing all Ports
+1D Results\Power\Excitation [1]\Power Stimulated
+1D Results\Power\Excitation [2]\Loss in Dielectrics
+1D Results\Power\Excitation [2]\Loss in Metals
+1D Results\Power\Excitation [2]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [2]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [2]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [2]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [2]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [2]\Power Accepted
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [2]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [2]\Power Outgoing all Ports
+1D Results\Power\Excitation [2]\Power Stimulated
+1D Results\Power\Excitation [3]\Loss in Dielectrics
+1D Results\Power\Excitation [3]\Loss in Metals
+1D Results\Power\Excitation [3]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [3]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [3]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [3]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [3]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [3]\Power Accepted
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [3]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [3]\Power Outgoing all Ports
+1D Results\Power\Excitation [3]\Power Stimulated
+1D Results\Power\Excitation [4]\Loss in Dielectrics
+1D Results\Power\Excitation [4]\Loss in Metals
+1D Results\Power\Excitation [4]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [4]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [4]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [4]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [4]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [4]\Power Accepted
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [4]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [4]\Power Outgoing all Ports
+1D Results\Power\Excitation [4]\Power Stimulated
+1D Results\Power\Excitation [5]\Loss in Dielectrics
+1D Results\Power\Excitation [5]\Loss in Metals
+1D Results\Power\Excitation [5]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [5]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [5]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [5]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [5]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [5]\Power Accepted
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [5]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [5]\Power Outgoing all Ports
+1D Results\Power\Excitation [5]\Power Stimulated
+1D Results\Power\Excitation [6]\Loss in Dielectrics
+1D Results\Power\Excitation [6]\Loss in Metals
+1D Results\Power\Excitation [6]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [6]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [6]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [6]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [6]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [6]\Power Accepted
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [6]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [6]\Power Outgoing all Ports
+1D Results\Power\Excitation [6]\Power Stimulated
+1D Results\Power\Excitation [7]\Loss in Dielectrics
+1D Results\Power\Excitation [7]\Loss in Metals
+1D Results\Power\Excitation [7]\Loss per Material\Volume loss in Epoxy_mold_compound
+1D Results\Power\Excitation [7]\Loss per Material\Volume loss in FR4_woven_epoxy
+1D Results\Power\Excitation [7]\Loss per Material\Volume loss in MLCC_high_k_ceramic
+1D Results\Power\Excitation [7]\Loss per Material\Volume loss in SMD_alumina_body
+1D Results\Power\Excitation [7]\Loss per Material\Volume loss in Silicon_die
+1D Results\Power\Excitation [7]\Power Accepted
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 1
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 2
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 3
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 4
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 5
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 6
+1D Results\Power\Excitation [7]\Power Accepted per Port\Port 7
+1D Results\Power\Excitation [7]\Power Outgoing all Ports
+1D Results\Power\Excitation [7]\Power Stimulated
+1D Results\Reference Impedance\ZRef 1(1)
+1D Results\Reference Impedance\ZRef 2(1)
+1D Results\Reference Impedance\ZRef 3(1)
+1D Results\Reference Impedance\ZRef 4(1)
+1D Results\Reference Impedance\ZRef 5(1)
+1D Results\Reference Impedance\ZRef 6(1)
+1D Results\Reference Impedance\ZRef 7(1)
+1D Results\S-Parameters\S1,1
+1D Results\S-Parameters\S1,2
+1D Results\S-Parameters\S1,3
+1D Results\S-Parameters\S1,4
+1D Results\S-Parameters\S1,5
+1D Results\S-Parameters\S1,6
+1D Results\S-Parameters\S1,7
+1D Results\S-Parameters\S2,1
+1D Results\S-Parameters\S2,2
+1D Results\S-Parameters\S2,3
+1D Results\S-Parameters\S2,4
+1D Results\S-Parameters\S2,5
+1D Results\S-Parameters\S2,6
+1D Results\S-Parameters\S2,7
+1D Results\S-Parameters\S3,1
+1D Results\S-Parameters\S3,2
+1D Results\S-Parameters\S3,3
+1D Results\S-Parameters\S3,4
+1D Results\S-Parameters\S3,5
+1D Results\S-Parameters\S3,6
+1D Results\S-Parameters\S3,7
+1D Results\S-Parameters\S4,1
+1D Results\S-Parameters\S4,2
+1D Results\S-Parameters\S4,3
+1D Results\S-Parameters\S4,4
+1D Results\S-Parameters\S4,5
+1D Results\S-Parameters\S4,6
+1D Results\S-Parameters\S4,7
+1D Results\S-Parameters\S5,1
+1D Results\S-Parameters\S5,2
+1D Results\S-Parameters\S5,3
+1D Results\S-Parameters\S5,4
+1D Results\S-Parameters\S5,5
+1D Results\S-Parameters\S5,6
+1D Results\S-Parameters\S5,7
+1D Results\S-Parameters\S6,1
+1D Results\S-Parameters\S6,2
+1D Results\S-Parameters\S6,3
+1D Results\S-Parameters\S6,4
+1D Results\S-Parameters\S6,5
+1D Results\S-Parameters\S6,6
+1D Results\S-Parameters\S6,7
+1D Results\S-Parameters\S7,1
+1D Results\S-Parameters\S7,2
+1D Results\S-Parameters\S7,3
+1D Results\S-Parameters\S7,4
+1D Results\S-Parameters\S7,5
+1D Results\S-Parameters\S7,6
+1D Results\S-Parameters\S7,7
+Excitation Signals\default

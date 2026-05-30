@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="366" height="326" viewBox="0 0 366 326">
+<rect width="100%" height="100%" fill="white"/>
+<text x="32" y="28" font-family="Arial" font-size="18" fill="#111827">I2C_SDA RC peak reduction</text>
+<text x="125" y="68" font-family="Arial" font-size="13" fill="#374151">47 pF</text>
+<text x="197" y="68" font-family="Arial" font-size="13" fill="#374151">100 pF</text>
+<text x="269" y="68" font-family="Arial" font-size="13" fill="#374151">470 pF</text>
+<text x="38" y="105" font-family="Arial" font-size="13" fill="#374151">47 ohm</text>
+<rect x="120" y="82" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="133" y="121" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="192" y="82" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="205" y="121" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="264" y="82" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="277" y="121" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<text x="38" y="177" font-family="Arial" font-size="13" fill="#374151">100 ohm</text>
+<rect x="120" y="154" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="133" y="193" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="192" y="154" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="205" y="193" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="264" y="154" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="277" y="193" font-family="Arial" font-size="14" fill="#111827">0.1%</text>
+<text x="38" y="249" font-family="Arial" font-size="13" fill="#374151">220 ohm</text>
+<rect x="120" y="226" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="133" y="265" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="192" y="226" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="205" y="265" font-family="Arial" font-size="14" fill="#111827">0.0%</text>
+<rect x="264" y="226" width="68" height="68" fill="rgb(244,244,245)" stroke="#d1d5db"/>
+<text x="277" y="265" font-family="Arial" font-size="14" fill="#111827">0.2%</text>
+</svg>

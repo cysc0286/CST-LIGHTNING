@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="288" viewBox="0 0 868 288">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#111827">
+<text x="434.0" y="26" text-anchor="middle" font-size="18">Max coupling heatmap: abs(S(i,7))</text>
+<text x="199.0" y="70" text-anchor="middle" font-size="13">Vin</text>
+<text x="317.0" y="70" text-anchor="middle" font-size="13">Vout</text>
+<text x="435.0" y="70" text-anchor="middle" font-size="13">Vcc</text>
+<text x="553.0" y="70" text-anchor="middle" font-size="13">Base</text>
+<text x="671.0" y="70" text-anchor="middle" font-size="13">Collector</text>
+<text x="789.0" y="70" text-anchor="middle" font-size="13">Emitter</text>
+<text x="128" y="122.0" text-anchor="end" font-size="13">front_vent</text>
+<rect x="140" y="90" width="114" height="52" fill="#9e3860" stroke="#ffffff"/>
+<text x="197.0" y="114" text-anchor="middle" font-size="12" fill="white">2.31e-10</text>
+<text x="197.0" y="132" text-anchor="middle" font-size="11" fill="white">0.001 GHz</text>
+<rect x="258" y="90" width="114" height="52" fill="#ea3814" stroke="#ffffff"/>
+<text x="315.0" y="114" text-anchor="middle" font-size="12" fill="white">2.68e-08</text>
+<text x="315.0" y="132" text-anchor="middle" font-size="11" fill="white">0.0892 GHz</text>
+<rect x="376" y="90" width="114" height="52" fill="#c83836" stroke="#ffffff"/>
+<text x="433.0" y="114" text-anchor="middle" font-size="12" fill="white">3.22e-09</text>
+<text x="433.0" y="132" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="494" y="90" width="114" height="52" fill="#d0382e" stroke="#ffffff"/>
+<text x="551.0" y="114" text-anchor="middle" font-size="12" fill="white">5.21e-09</text>
+<text x="551.0" y="132" text-anchor="middle" font-size="11" fill="white">0.035 GHz</text>
+<rect x="612" y="90" width="114" height="52" fill="#d53829" stroke="#ffffff"/>
+<text x="669.0" y="114" text-anchor="middle" font-size="12" fill="white">7.18e-09</text>
+<text x="669.0" y="132" text-anchor="middle" font-size="11" fill="white">0.042 GHz</text>
+<rect x="730" y="90" width="114" height="52" fill="#c53839" stroke="#ffffff"/>
+<text x="787.0" y="114" text-anchor="middle" font-size="12" fill="white">2.70e-09</text>
+<text x="787.0" y="132" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<text x="128" y="178.0" text-anchor="end" font-size="13">left_side</text>
+<rect x="140" y="146" width="114" height="52" fill="#1338eb" stroke="#ffffff"/>
+<text x="197.0" y="170" text-anchor="middle" font-size="12" fill="white">3.53e-14</text>
+<text x="197.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="258" y="146" width="114" height="52" fill="#4e38b0" stroke="#ffffff"/>
+<text x="315.0" y="170" text-anchor="middle" font-size="12" fill="white">1.46e-12</text>
+<text x="315.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="376" y="146" width="114" height="52" fill="#2738d7" stroke="#ffffff"/>
+<text x="433.0" y="170" text-anchor="middle" font-size="12" fill="white">1.22e-13</text>
+<text x="433.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="494" y="146" width="114" height="52" fill="#3538c9" stroke="#ffffff"/>
+<text x="551.0" y="170" text-anchor="middle" font-size="12" fill="white">2.87e-13</text>
+<text x="551.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="612" y="146" width="114" height="52" fill="#3b38c3" stroke="#ffffff"/>
+<text x="669.0" y="170" text-anchor="middle" font-size="12" fill="white">4.33e-13</text>
+<text x="669.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="730" y="146" width="114" height="52" fill="#3238cc" stroke="#ffffff"/>
+<text x="787.0" y="170" text-anchor="middle" font-size="12" fill="white">2.43e-13</text>
+<text x="787.0" y="188" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<text x="128" y="234.0" text-anchor="end" font-size="13">top_side</text>
+<rect x="140" y="202" width="114" height="52" fill="#0738f7" stroke="#ffffff"/>
+<text x="197.0" y="226" text-anchor="middle" font-size="12" fill="white">1.57e-14</text>
+<text x="197.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="258" y="202" width="114" height="52" fill="#3a38c4" stroke="#ffffff"/>
+<text x="315.0" y="226" text-anchor="middle" font-size="12" fill="white">3.97e-13</text>
+<text x="315.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="376" y="202" width="114" height="52" fill="#1238ec" stroke="#ffffff"/>
+<text x="433.0" y="226" text-anchor="middle" font-size="12" fill="white">3.31e-14</text>
+<text x="433.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="494" y="202" width="114" height="52" fill="#2438da" stroke="#ffffff"/>
+<text x="551.0" y="226" text-anchor="middle" font-size="12" fill="white">9.87e-14</text>
+<text x="551.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="612" y="202" width="114" height="52" fill="#2938d5" stroke="#ffffff"/>
+<text x="669.0" y="226" text-anchor="middle" font-size="12" fill="white">1.40e-13</text>
+<text x="669.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<rect x="730" y="202" width="114" height="52" fill="#2038de" stroke="#ffffff"/>
+<text x="787.0" y="226" text-anchor="middle" font-size="12" fill="white">7.85e-14</text>
+<text x="787.0" y="244" text-anchor="middle" font-size="11" fill="white">0.2 GHz</text>
+<text x="434.0" y="270" text-anchor="middle" font-size="12">Color scale is logarithmic; red means stronger coupling.</text>
+</g>
+</svg>

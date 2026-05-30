@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="198" viewBox="0 0 920 198">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Microsoft YaHei,sans-serif;fill:#111827}.small{font-size:13px}.label{font-size:14px;font-weight:600}.title{font-size:20px;font-weight:700}.note{font-size:12px;fill:#4b5563}.chip{fill:#111827;stroke:#111827}.chipText{fill:#ffffff;font-size:13px;font-weight:600}.trace{stroke:#d97706;stroke-width:5;fill:none;stroke-linecap:round}.bus{stroke:#2563eb;stroke-width:4;fill:none;stroke-linecap:round}.weak{stroke:#9ca3af;stroke-width:3;fill:none;stroke-linecap:round}</style>
+<text x="34" y="34" class="title">RESET / Watchdog 闭环求解结果可视化</text>
+<text x="34" y="56" class="note">每一行对应一个观测端口；三列分别表示频域最大耦合、雷电频谱加权耦合和时域逻辑风险比。</text>
+<text x="150" y="78" class="label">观测端口</text>
+<text x="320" y="78" class="label">max |S(i,17)|</text>
+<text x="574" y="78" class="label">雷电加权 |S|</text>
+<text x="828" y="78" class="label">时域风险比</text>
+<rect x="28" y="66" width="864" height="38" fill="#f9fafb" stroke="#eef2f7"/>
+<text x="150" y="90" class="small">RESET_IN</text>
+<rect x="320" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="320" y="77" width="112.0" height="13" fill="#2563eb" opacity="0.85"/>
+<text x="440" y="88" class="note">6.66e-09</text>
+<rect x="574" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="574" y="77" width="112.0" height="13" fill="#7c3aed" opacity="0.85"/>
+<text x="694" y="88" class="note">4.42e-10</text>
+<rect x="828" y="77" width="112" height="13" fill="#eef2ff" stroke="#d1d5db"/>
+<rect x="828" y="77" width="112.0" height="13" fill="#dc2626" opacity="0.85"/>
+<text x="948" y="88" class="note">0.0489</text>
+<text x="828" y="104" class="note">错误方向：负向拉低，峰值 0.113 V</text>
+<text x="34" y="170" class="note">说明：柱长在本模块内部归一化，用于比较同一模块内各端口的相对强弱；具体数值标在柱右侧。</text>
+</svg>

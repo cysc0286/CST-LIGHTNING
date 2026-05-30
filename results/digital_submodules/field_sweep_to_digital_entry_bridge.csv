@@ -1,0 +1,4 @@
+﻿source_case,source_label,digital_external_factor,current_equivalent_entry_v,field_strongest_port,field_strongest_max_abs_s,field_strongest_ratio_to_front,field_scaled_equivalent_entry_v,field_vout_max_abs_s,field_vout_ratio_to_front,ratio_field_scaled_to_current,status
+front_vent,机箱前面板开孔侧,1.0,6.0,Vout,2.6782642297695256e-08,1.0,6.0,2.6782642297695256e-08,1.0,1.0,front reference
+left_side,左侧完整金属壁,0.18,1.08,Vout,1.459533709749997e-12,5.44955084538315e-05,0.000326973050722989,1.459533709749997e-12,5.44955084538315e-05,0.00030275282474350834,analog-board ratio only; not a digital calibration
+top_side,机箱上盖方向,0.28,1.6800000000000002,Vout,3.96602379807728e-13,1.4808187160900742e-05,8.884912296540445e-05,3.96602379807728e-13,1.4808187160900742e-05,5.288638271750264e-05,analog-board ratio only; not a digital calibration

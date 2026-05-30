@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="40" y="60" width="520" height="300" rx="4" fill="#1c7f47" stroke="#0b4d2a" stroke-width="2"/>
+<rect x="50" y="70" width="500" height="280" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="80" y1="95" x2="520" y2="95" stroke="#d1d5db" stroke-width="6"/>
+<text x="82" y="88" font-size="13" fill="#111827">3.3 V 电源母线</text>
+<line x1="80" y1="325" x2="520" y2="325" stroke="#111827" stroke-width="6"/>
+<text x="82" y="318" font-size="13" fill="#111827">地参考面</text>
+<text x="40" y="35" font-size="20" font-weight="bold" fill="#111827">Enable 与输出驱动模块 CST 建模布局示意</text>
+<text x="40" y="386" font-size="13" fill="#374151"><tspan x="40" dy="0">功能：将有效命令锁存为持续使能，并驱动后级负载</tspan></text>
+<rect x="75" y="155" width="78" height="95" rx="4" fill="#111827"/><text x="88" y="205" font-size="12" fill="white">Decode</text>
+<rect x="205" y="155" width="78" height="95" rx="4" fill="#111827"/><text x="226" y="205" font-size="12" fill="white">Latch</text>
+<rect x="335" y="155" width="78" height="95" rx="4" fill="#111827"/><text x="350" y="205" font-size="12" fill="white">Driver</text>
+<rect x="470" y="175" width="55" height="55" fill="#4b5563"/><text x="481" y="207" font-size="12" fill="white">Load</text>
+<line x1="153" y1="202" x2="205" y2="202" stroke="#f59e0b" stroke-width="5"/><line x1="283" y1="202" x2="335" y2="202" stroke="#f59e0b" stroke-width="5"/><line x1="413" y1="202" x2="470" y2="202" stroke="#f59e0b" stroke-width="5"/>
+</svg>
