@@ -4,116 +4,116 @@
 <text x="246" y="62" font-size="12" font-weight="bold" text-anchor="middle">front_vent</text>
 <text x="394" y="62" font-size="12" font-weight="bold" text-anchor="middle">left_side</text>
 <text x="542" y="62" font-size="12" font-weight="bold" text-anchor="middle">top_side</text>
-<text x="164" y="91" font-size="11" fill="#8C7AA9" text-anchor="end">I2C_SDA</text>
+<text x="164" y="91" font-size="11" fill="#7c3aed" text-anchor="end">I2C_SDA</text>
 <rect x="172" y="72" width="142" height="26" fill="#ff424f" rx="3"/>
-<text x="243" y="91" font-size="10" fill="#111827" text-anchor="middle">1.9e+00</text>
+<text x="243" y="91" font-size="10" fill="#111827" text-anchor="middle">2.4e+00</text>
 <rect x="320" y="72" width="142" height="26" fill="#f69fa1" rx="3"/>
-<text x="391" y="91" font-size="10" fill="#111827" text-anchor="middle">5.6e-05</text>
+<text x="391" y="91" font-size="10" fill="#111827" text-anchor="middle">7.2e-05</text>
 <rect x="468" y="72" width="142" height="26" fill="#f2ccca" rx="3"/>
-<text x="539" y="91" font-size="10" fill="#111827" text-anchor="middle">3.5e-07</text>
-<text x="164" y="121" font-size="11" fill="#6F86A6" text-anchor="end">SPI_MOSI</text>
+<text x="539" y="91" font-size="10" fill="#111827" text-anchor="middle">4.6e-07</text>
+<text x="164" y="121" font-size="11" fill="#2563eb" text-anchor="end">SPI_MOSI</text>
 <rect x="172" y="102" width="142" height="26" fill="#fe4854" rx="3"/>
-<text x="243" y="121" font-size="10" fill="#111827" text-anchor="middle">9.2e-01</text>
+<text x="243" y="121" font-size="10" fill="#111827" text-anchor="middle">1.2e+00</text>
 <rect x="320" y="102" width="142" height="26" fill="#f69fa1" rx="3"/>
-<text x="391" y="121" font-size="10" fill="#111827" text-anchor="middle">5.8e-05</text>
+<text x="391" y="121" font-size="10" fill="#111827" text-anchor="middle">7.5e-05</text>
 <rect x="468" y="102" width="142" height="26" fill="#f1d9d6" rx="3"/>
-<text x="539" y="121" font-size="10" fill="#111827" text-anchor="middle">8.0e-08</text>
-<text x="164" y="151" font-size="11" fill="#6F86A6" text-anchor="end">SPI_SCK</text>
+<text x="539" y="121" font-size="10" fill="#111827" text-anchor="middle">1.0e-07</text>
+<text x="164" y="151" font-size="11" fill="#2563eb" text-anchor="end">SPI_SCK</text>
 <rect x="172" y="132" width="142" height="26" fill="#fd545f" rx="3"/>
-<text x="243" y="151" font-size="10" fill="#111827" text-anchor="middle">2.4e-01</text>
+<text x="243" y="151" font-size="10" fill="#111827" text-anchor="middle">3.2e-01</text>
 <rect x="320" y="132" width="142" height="26" fill="#f6a6a8" rx="3"/>
-<text x="391" y="151" font-size="10" fill="#111827" text-anchor="middle">2.4e-05</text>
+<text x="391" y="151" font-size="10" fill="#111827" text-anchor="middle">3.2e-05</text>
 <rect x="468" y="132" width="142" height="26" fill="#f1dad6" rx="3"/>
-<text x="539" y="151" font-size="10" fill="#111827" text-anchor="middle">7.7e-08</text>
-<text x="164" y="181" font-size="11" fill="#6F86A6" text-anchor="end">SPI_MISO</text>
+<text x="539" y="151" font-size="10" fill="#111827" text-anchor="middle">1.0e-07</text>
+<text x="164" y="181" font-size="11" fill="#2563eb" text-anchor="end">SPI_MISO</text>
 <rect x="172" y="162" width="142" height="26" fill="#fd5660" rx="3"/>
-<text x="243" y="181" font-size="10" fill="#111827" text-anchor="middle">1.9e-01</text>
+<text x="243" y="181" font-size="10" fill="#111827" text-anchor="middle">2.5e-01</text>
 <rect x="320" y="162" width="142" height="26" fill="#f5aeaf" rx="3"/>
-<text x="391" y="181" font-size="10" fill="#111827" text-anchor="middle">1.0e-05</text>
+<text x="391" y="181" font-size="10" fill="#111827" text-anchor="middle">1.3e-05</text>
 <rect x="468" y="162" width="142" height="26" fill="#f1dad6" rx="3"/>
-<text x="539" y="181" font-size="10" fill="#111827" text-anchor="middle">7.3e-08</text>
-<text x="164" y="211" font-size="11" fill="#6F86A6" text-anchor="end">SPI_CS</text>
+<text x="539" y="181" font-size="10" fill="#111827" text-anchor="middle">9.5e-08</text>
+<text x="164" y="211" font-size="11" fill="#2563eb" text-anchor="end">SPI_CS</text>
 <rect x="172" y="192" width="142" height="26" fill="#fc5c66" rx="3"/>
-<text x="243" y="211" font-size="10" fill="#111827" text-anchor="middle">9.4e-02</text>
+<text x="243" y="211" font-size="10" fill="#111827" text-anchor="middle">1.2e-01</text>
 <rect x="320" y="192" width="142" height="26" fill="#f6a4a6" rx="3"/>
-<text x="391" y="211" font-size="10" fill="#111827" text-anchor="middle">3.3e-05</text>
+<text x="391" y="211" font-size="10" fill="#111827" text-anchor="middle">4.2e-05</text>
 <rect x="468" y="192" width="142" height="26" fill="#f2cbc9" rx="3"/>
-<text x="539" y="211" font-size="10" fill="#111827" text-anchor="middle">3.8e-07</text>
-<text x="164" y="241" font-size="11" fill="#B8846B" text-anchor="end">ACTUATOR_OUT</text>
+<text x="539" y="211" font-size="10" fill="#111827" text-anchor="middle">5.0e-07</text>
+<text x="164" y="241" font-size="11" fill="#ea580c" text-anchor="end">ACTUATOR_OUT</text>
 <rect x="172" y="222" width="142" height="26" fill="#fc626b" rx="3"/>
-<text x="243" y="241" font-size="10" fill="#111827" text-anchor="middle">5.0e-02</text>
+<text x="243" y="241" font-size="10" fill="#111827" text-anchor="middle">6.4e-02</text>
 <rect x="320" y="222" width="142" height="26" fill="#f4b5b5" rx="3"/>
-<text x="391" y="241" font-size="10" fill="#111827" text-anchor="middle">4.6e-06</text>
+<text x="391" y="241" font-size="10" fill="#111827" text-anchor="middle">5.9e-06</text>
 <rect x="468" y="222" width="142" height="26" fill="#f0e0db" rx="3"/>
-<text x="539" y="241" font-size="10" fill="#111827" text-anchor="middle">3.8e-08</text>
-<text x="164" y="271" font-size="11" fill="#A65F5B" text-anchor="end">RESET_IN</text>
+<text x="539" y="241" font-size="10" fill="#111827" text-anchor="middle">5.0e-08</text>
+<text x="164" y="271" font-size="11" fill="#dc2626" text-anchor="end">RESET_IN</text>
 <rect x="172" y="252" width="142" height="26" fill="#fc626b" rx="3"/>
-<text x="243" y="271" font-size="10" fill="#111827" text-anchor="middle">4.9e-02</text>
+<text x="243" y="271" font-size="10" fill="#111827" text-anchor="middle">6.4e-02</text>
 <rect x="320" y="252" width="142" height="26" fill="#f4b6b6" rx="3"/>
-<text x="391" y="271" font-size="10" fill="#111827" text-anchor="middle">4.0e-06</text>
+<text x="391" y="271" font-size="10" fill="#111827" text-anchor="middle">5.3e-06</text>
 <rect x="468" y="252" width="142" height="26" fill="#f0e3de" rx="3"/>
-<text x="539" y="271" font-size="10" fill="#111827" text-anchor="middle">2.8e-08</text>
-<text x="164" y="301" font-size="11" fill="#B8846B" text-anchor="end">ENABLE_LATCH_IN</text>
+<text x="539" y="271" font-size="10" fill="#111827" text-anchor="middle">3.6e-08</text>
+<text x="164" y="301" font-size="11" fill="#ea580c" text-anchor="end">ENABLE_LATCH_IN</text>
 <rect x="172" y="282" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="243" y="301" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="320" y="282" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="391" y="301" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="468" y="282" width="142" height="26" fill="#f0e4df" rx="3"/>
-<text x="539" y="301" font-size="10" fill="#111827" text-anchor="middle">2.4e-08</text>
+<text x="539" y="301" font-size="10" fill="#111827" text-anchor="middle">3.1e-08</text>
 <text x="164" y="331" font-size="11" fill="#059669" text-anchor="end">BUS_PROTECTED_1</text>
 <rect x="172" y="312" width="142" height="26" fill="#fb6b73" rx="3"/>
-<text x="243" y="331" font-size="10" fill="#111827" text-anchor="middle">1.8e-02</text>
+<text x="243" y="331" font-size="10" fill="#111827" text-anchor="middle">2.3e-02</text>
 <rect x="320" y="312" width="142" height="26" fill="#f4b8b8" rx="3"/>
-<text x="391" y="331" font-size="10" fill="#111827" text-anchor="middle">3.4e-06</text>
+<text x="391" y="331" font-size="10" fill="#111827" text-anchor="middle">4.5e-06</text>
 <rect x="468" y="312" width="142" height="26" fill="#efeae5" rx="3"/>
-<text x="539" y="331" font-size="10" fill="#111827" text-anchor="middle">1.2e-08</text>
+<text x="539" y="331" font-size="10" fill="#111827" text-anchor="middle">1.6e-08</text>
 <text x="164" y="361" font-size="11" fill="#059669" text-anchor="end">BUS_PROTECTED_2</text>
 <rect x="172" y="342" width="142" height="26" fill="#fa7178" rx="3"/>
-<text x="243" y="361" font-size="10" fill="#111827" text-anchor="middle">9.7e-03</text>
+<text x="243" y="361" font-size="10" fill="#111827" text-anchor="middle">1.3e-02</text>
 <rect x="320" y="342" width="142" height="26" fill="#f3c4c3" rx="3"/>
-<text x="391" y="361" font-size="10" fill="#111827" text-anchor="middle">8.6e-07</text>
+<text x="391" y="361" font-size="10" fill="#111827" text-anchor="middle">1.1e-06</text>
 <rect x="468" y="342" width="142" height="26" fill="#efebe5" rx="3"/>
-<text x="539" y="361" font-size="10" fill="#111827" text-anchor="middle">1.1e-08</text>
+<text x="539" y="361" font-size="10" fill="#111827" text-anchor="middle">1.4e-08</text>
 <text x="164" y="391" font-size="11" fill="#059669" text-anchor="end">BUS_RAW_1</text>
 <rect x="172" y="372" width="142" height="26" fill="#fb6e76" rx="3"/>
-<text x="243" y="391" font-size="10" fill="#111827" text-anchor="middle">1.2e-02</text>
+<text x="243" y="391" font-size="10" fill="#111827" text-anchor="middle">1.6e-02</text>
 <rect x="320" y="372" width="142" height="26" fill="#f3c3c1" rx="3"/>
-<text x="391" y="391" font-size="10" fill="#111827" text-anchor="middle">1.0e-06</text>
+<text x="391" y="391" font-size="10" fill="#111827" text-anchor="middle">1.3e-06</text>
 <rect x="468" y="372" width="142" height="26" fill="#eff5ee" rx="3"/>
-<text x="539" y="391" font-size="10" fill="#111827" text-anchor="middle">3.8e-09</text>
+<text x="539" y="391" font-size="10" fill="#111827" text-anchor="middle">5.0e-09</text>
 <text x="164" y="421" font-size="11" fill="#059669" text-anchor="end">BUS_RAW_2</text>
 <rect x="172" y="402" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="243" y="421" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="320" y="402" width="142" height="26" fill="#f2d3d0" rx="3"/>
-<text x="391" y="421" font-size="10" fill="#111827" text-anchor="middle">1.7e-07</text>
+<text x="391" y="421" font-size="10" fill="#111827" text-anchor="middle">2.2e-07</text>
 <rect x="468" y="402" width="142" height="26" fill="#eff6ef" rx="3"/>
-<text x="539" y="421" font-size="10" fill="#111827" text-anchor="middle">3.5e-09</text>
+<text x="539" y="421" font-size="10" fill="#111827" text-anchor="middle">4.6e-09</text>
 <text x="164" y="451" font-size="11" fill="#6b7280" text-anchor="end">GPIO_CMOS_INPUT</text>
 <rect x="172" y="432" width="142" height="26" fill="#fa7178" rx="3"/>
-<text x="243" y="451" font-size="10" fill="#111827" text-anchor="middle">9.6e-03</text>
+<text x="243" y="451" font-size="10" fill="#111827" text-anchor="middle">1.2e-02</text>
 <rect x="320" y="432" width="142" height="26" fill="#f3c7c5" rx="3"/>
-<text x="391" y="451" font-size="10" fill="#111827" text-anchor="middle">6.5e-07</text>
+<text x="391" y="451" font-size="10" fill="#111827" text-anchor="middle">8.4e-07</text>
 <rect x="468" y="432" width="142" height="26" fill="#eff4ed" rx="3"/>
-<text x="539" y="451" font-size="10" fill="#111827" text-anchor="middle">4.1e-09</text>
+<text x="539" y="451" font-size="10" fill="#111827" text-anchor="middle">5.4e-09</text>
 <text x="164" y="481" font-size="11" fill="#6b7280" text-anchor="end">GPIO_TTL_INPUT</text>
 <rect x="172" y="462" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="243" y="481" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="320" y="462" width="142" height="26" fill="#f3c2c1" rx="3"/>
-<text x="391" y="481" font-size="10" fill="#111827" text-anchor="middle">1.1e-06</text>
+<text x="391" y="481" font-size="10" fill="#111827" text-anchor="middle">1.4e-06</text>
 <rect x="468" y="462" width="142" height="26" fill="#eff3ed" rx="3"/>
-<text x="539" y="481" font-size="10" fill="#111827" text-anchor="middle">4.4e-09</text>
+<text x="539" y="481" font-size="10" fill="#111827" text-anchor="middle">5.7e-09</text>
 <text x="164" y="511" font-size="11" fill="#d97706" text-anchor="end">POWER_3V3_BUS</text>
 <rect x="172" y="492" width="142" height="26" fill="#fb656e" rx="3"/>
-<text x="243" y="511" font-size="10" fill="#111827" text-anchor="middle">3.6e-02</text>
+<text x="243" y="511" font-size="10" fill="#111827" text-anchor="middle">4.7e-02</text>
 <rect x="320" y="492" width="142" height="26" fill="#f4bab9" rx="3"/>
-<text x="391" y="511" font-size="10" fill="#111827" text-anchor="middle">2.8e-06</text>
+<text x="391" y="511" font-size="10" fill="#111827" text-anchor="middle">3.6e-06</text>
 <rect x="468" y="492" width="142" height="26" fill="#f1dcd8" rx="3"/>
-<text x="539" y="511" font-size="10" fill="#111827" text-anchor="middle">6.0e-08</text>
-<text x="164" y="541" font-size="11" fill="#8C7AA9" text-anchor="end">I2C_SCL</text>
+<text x="539" y="511" font-size="10" fill="#111827" text-anchor="middle">7.8e-08</text>
+<text x="164" y="541" font-size="11" fill="#7c3aed" text-anchor="end">I2C_SCL</text>
 <rect x="172" y="522" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="243" y="541" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="320" y="522" width="142" height="26" fill="#f3f4f6" rx="3"/>
 <text x="391" y="541" font-size="10" fill="#111827" text-anchor="middle">-</text>
 <rect x="468" y="522" width="142" height="26" fill="#f3c8c6" rx="3"/>
-<text x="539" y="541" font-size="10" fill="#111827" text-anchor="middle">5.6e-07</text>
+<text x="539" y="541" font-size="10" fill="#111827" text-anchor="middle">7.2e-07</text>
 </svg>

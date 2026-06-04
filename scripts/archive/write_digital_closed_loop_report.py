@@ -163,7 +163,6 @@ def write_module_schematic_svgs() -> None:
             '<path d="M405 233 L555 233" class="bus"/>',
             port(610, 143, "GPIO_TTL_INPUT"),
             port(610, 233, "GPIO_CMOS_INPUT"),
-            '<text x="80" y="325" class="note">外部离散输入经连接器分到 TTL/CMOS 两类输入缓冲端口。</text>',
         ],
         "spi_bus": [
             '<text x="35" y="34" class="title">SPI 片选、时钟与数据线建模示意</text>',
@@ -178,7 +177,6 @@ def write_module_schematic_svgs() -> None:
             port(410, 175, "SPI_SCK"),
             port(310, 205, "SPI_MOSI"),
             port(410, 235, "SPI_MISO"),
-            '<text x="80" y="325" class="note">四条线均作为独立观测端口，避免用 MOSI 代理 MISO。</text>',
         ],
         "i2c_bus": [
             '<text x="35" y="34" class="title">I2C 开漏总线建模示意</text>',
@@ -189,9 +187,8 @@ def write_module_schematic_svgs() -> None:
             '<path d="M195 215 L565 215" class="bus"/><text x="360" y="207" class="label">SCL</text>',
             '<path d="M310 88 L310 165" class="weak"/><path d="M450 88 L450 215" class="weak"/>',
             '<text x="296" y="108" class="note">pull-up</text><text x="436" y="108" class="note">pull-up</text>',
-            port(360, 165, "I2C_SDA"),
-            port(450, 215, "I2C_SCL"),
-            '<text x="80" y="325" class="note">SDA/SCL 空闲为高，电磁扰动的主要风险是误拉低形成起始、停止或错误位。</text>',
+            '<circle cx="300" cy="165" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="300" y="143" text-anchor="middle" class="note">I2C_SDA</text>',
+            '<circle cx="470" cy="215" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="470" y="249" text-anchor="middle" class="note">I2C_SCL</text>',
         ],
         "reset_watchdog": [
             '<text x="35" y="34" class="title">RESET / Watchdog 建模示意</text>',
@@ -203,7 +200,6 @@ def write_module_schematic_svgs() -> None:
             '<path d="M405 189 L555 189" class="bus"/>',
             '<path d="M345 88 L345 145" class="weak"/>',
             port(235, 189, "RESET_IN"),
-            '<text x="80" y="325" class="note">复位线按 active-low 逻辑判读，只把负向拉低计入错误方向风险。</text>',
         ],
         "enable_actuator": [
             '<text x="35" y="34" class="title">Enable / Actuator 驱动链建模示意</text>',
@@ -217,7 +213,6 @@ def write_module_schematic_svgs() -> None:
             '<path d="M490 189 L610 189" class="bus"/>',
             port(360, 189, "ENABLE_LATCH_IN"),
             port(550, 189, "ACTUATOR_OUT"),
-            '<text x="80" y="325" class="note">执行机构输出的绝对耦合较强，但是否误动作需按正向错误方向判断。</text>',
         ],
         "bus_protection": [
             '<text x="35" y="34" class="title">Bus Protection 保护链路建模示意</text>',
@@ -229,9 +224,8 @@ def write_module_schematic_svgs() -> None:
             '<path d="M165 190 L235 190" class="trace"/>',
             '<path d="M315 190 L390 190" class="trace"/>',
             '<path d="M470 190 L555 190" class="bus"/>',
-            port(275, 190, "BUS_RAW_1/2"),
-            port(610, 190, "BUS_PROTECTED_1/2"),
-            '<text x="80" y="325" class="note">*当前闭环 CST 中 TVS/滤波未作为集总非线性器件求解，端口值主要反映位置耦合。</text>',
+            '<circle cx="205" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="205" y="246" text-anchor="middle" class="note">BUS_RAW_1/2</text>',
+            '<circle cx="515" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="515" y="246" text-anchor="middle" class="note">BUS_PROTECTED_1/2</text>',
         ],
     }
     for key, body in diagrams.items():

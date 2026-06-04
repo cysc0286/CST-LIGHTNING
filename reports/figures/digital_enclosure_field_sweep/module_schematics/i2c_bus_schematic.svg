@@ -14,7 +14,6 @@
 <path d="M195 215 L565 215" class="bus"/><text x="360" y="207" class="label">SCL</text>
 <path d="M310 88 L310 165" class="weak"/><path d="M450 88 L450 215" class="weak"/>
 <text x="296" y="108" class="note">pull-up</text><text x="436" y="108" class="note">pull-up</text>
-<circle cx="360" cy="165" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="360" y="199" text-anchor="middle" class="note">I2C_SDA</text>
-<circle cx="450" cy="215" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="450" y="249" text-anchor="middle" class="note">I2C_SCL</text>
-<text x="80" y="325" class="note">SDA/SCL 空闲为高，电磁扰动的主要风险是误拉低形成起始、停止或错误位。</text>
+<circle cx="300" cy="165" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="300" y="143" text-anchor="middle" class="note">I2C_SDA</text>
+<circle cx="470" cy="215" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="470" y="249" text-anchor="middle" class="note">I2C_SCL</text>
 </svg>

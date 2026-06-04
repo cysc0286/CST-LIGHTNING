@@ -1,52 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="600" viewBox="0 0 880 600">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="28" y="30" font-size="20" font-weight="bold">线源双指数端口响应排序</text>
+<text x="28" y="52" font-size="13" fill="#374151">激励：780 kA 双指数雷电流，400 Ω 线源端口 | 只按错误方向计算</text>
 <text x="28" y="96" font-size="12">I2C_SDA</text>
-<rect x="160" y="80" width="370.0" height="24" fill="#6F86A6"/>
-<text x="538.0" y="96" font-size="12">0.03791 V</text>
-<text x="630.0" y="96" font-size="11" fill="#6b7280">风险比 0.01641</text>
+<rect x="160" y="80" width="370.0" height="24" fill="#2563eb"/>
+<text x="538.0" y="96" font-size="12">0.1263 V</text>
+<text x="630.0" y="96" font-size="11" fill="#6b7280">风险比 0.05466</text>
 <text x="28" y="132" font-size="12">I2C_SCL</text>
-<rect x="160" y="116" width="114.3" height="24" fill="#6F86A6"/>
-<text x="282.3" y="132" font-size="12">0.01171 V</text>
-<text x="630.0" y="132" font-size="11" fill="#6b7280">风险比 0.005071</text>
+<rect x="160" y="116" width="180.1" height="24" fill="#2563eb"/>
+<text x="348.1" y="132" font-size="12">0.06146 V</text>
+<text x="630.0" y="132" font-size="11" fill="#6b7280">风险比 0.02661</text>
 <text x="28" y="168" font-size="12">SPI_CS</text>
-<rect x="160" y="152" width="102.5" height="24" fill="#6F86A6"/>
-<text x="270.5" y="168" font-size="12">0.0105 V</text>
-<text x="630.0" y="168" font-size="11" fill="#6b7280">风险比 0.004547</text>
-<text x="28" y="204" font-size="12">SPI_MOSI</text>
-<rect x="160" y="188" width="65.7" height="24" fill="#6F86A6"/>
-<text x="233.7" y="204" font-size="12">0.006733 V</text>
-<text x="630.0" y="204" font-size="11" fill="#6b7280">风险比 0.002915</text>
-<text x="28" y="240" font-size="12">SPI_SCK</text>
-<rect x="160" y="224" width="53.1" height="24" fill="#6F86A6"/>
-<text x="221.1" y="240" font-size="12">0.00544 V</text>
-<text x="630.0" y="240" font-size="11" fill="#6b7280">风险比 0.002355</text>
-<text x="28" y="276" font-size="12">SPI_MISO</text>
-<rect x="160" y="260" width="19.0" height="24" fill="#6F86A6"/>
-<text x="187.0" y="276" font-size="12">0.00195 V</text>
-<text x="630.0" y="276" font-size="11" fill="#6b7280">风险比 0.0008441</text>
+<rect x="160" y="152" width="82.0" height="24" fill="#2563eb"/>
+<text x="250.0" y="168" font-size="12">0.02799 V</text>
+<text x="630.0" y="168" font-size="11" fill="#6b7280">风险比 0.01212</text>
+<text x="28" y="204" font-size="12">SPI_MISO</text>
+<rect x="160" y="188" width="21.8" height="24" fill="#2563eb"/>
+<text x="189.8" y="204" font-size="12">0.007439 V</text>
+<text x="630.0" y="204" font-size="11" fill="#6b7280">风险比 0.00322</text>
+<text x="28" y="240" font-size="12">SPI_MOSI</text>
+<rect x="160" y="224" width="21.8" height="24" fill="#2563eb"/>
+<text x="189.8" y="240" font-size="12">0.007438 V</text>
+<text x="630.0" y="240" font-size="11" fill="#6b7280">风险比 0.00322</text>
+<text x="28" y="276" font-size="12">SPI_SCK</text>
+<rect x="160" y="260" width="21.8" height="24" fill="#2563eb"/>
+<text x="189.8" y="276" font-size="12">0.007438 V</text>
+<text x="630.0" y="276" font-size="11" fill="#6b7280">风险比 0.00322</text>
 <text x="28" y="312" font-size="12">POWER_3V3_BUS</text>
-<rect x="160" y="296" width="1.5" height="24" fill="#6F86A6"/>
-<text x="169.5" y="312" font-size="12">0.000158 V</text>
-<text x="630.0" y="312" font-size="11" fill="#6b7280">风险比 0.0005267</text>
+<rect x="160" y="296" width="1.9" height="24" fill="#2563eb"/>
+<text x="169.9" y="312" font-size="12">0.0006615 V</text>
+<text x="630.0" y="312" font-size="11" fill="#6b7280">风险比 0.002205</text>
 <text x="28" y="348" font-size="12">RESET_IN</text>
-<rect x="160" y="332" width="9.9" height="24" fill="#6F86A6"/>
-<text x="177.9" y="348" font-size="12">0.001011 V</text>
-<text x="630.0" y="348" font-size="11" fill="#6b7280">风险比 0.0004378</text>
+<rect x="160" y="332" width="10.9" height="24" fill="#2563eb"/>
+<text x="178.9" y="348" font-size="12">0.003704 V</text>
+<text x="630.0" y="348" font-size="11" fill="#6b7280">风险比 0.001604</text>
 <text x="28" y="384" font-size="12">ACTUATOR_OUT</text>
-<rect x="160" y="368" width="8.8" height="24" fill="#6F86A6"/>
-<text x="176.8" y="384" font-size="12">0.000903 V</text>
-<text x="630.0" y="384" font-size="11" fill="#6b7280">风险比 0.0003909</text>
-<text x="28" y="420" font-size="12">BUS_PROTECTED_2</text>
-<rect x="160" y="404" width="3.8" height="24" fill="#6F86A6"/>
-<text x="171.8" y="420" font-size="12">0.0003878 V</text>
-<text x="630.0" y="420" font-size="11" fill="#6b7280">风险比 0.0001679</text>
-<text x="28" y="456" font-size="12">BUS_PROTECTED_1</text>
-<rect x="160" y="440" width="3.8" height="24" fill="#6F86A6"/>
-<text x="171.8" y="456" font-size="12">0.0003858 V</text>
-<text x="630.0" y="456" font-size="11" fill="#6b7280">风险比 0.000167</text>
-<text x="28" y="492" font-size="12">BUS_RAW_1</text>
-<rect x="160" y="476" width="2.7" height="24" fill="#6F86A6"/>
-<text x="170.7" y="492" font-size="12">0.0002767 V</text>
-<text x="630.0" y="492" font-size="11" fill="#6b7280">风险比 0.0001198</text>
+<rect x="160" y="368" width="9.6" height="24" fill="#2563eb"/>
+<text x="177.6" y="384" font-size="12">0.003278 V</text>
+<text x="630.0" y="384" font-size="11" fill="#6b7280">风险比 0.001419</text>
+<text x="28" y="420" font-size="12">BUS_RAW_1</text>
+<rect x="160" y="404" width="3.8" height="24" fill="#2563eb"/>
+<text x="171.8" y="420" font-size="12">0.001282 V</text>
+<text x="630.0" y="420" font-size="11" fill="#6b7280">风险比 0.0005549</text>
+<text x="28" y="456" font-size="12">GPIO_CMOS_INPUT</text>
+<rect x="160" y="440" width="1.6" height="24" fill="#2563eb"/>
+<text x="169.6" y="456" font-size="12">0.00055 V</text>
+<text x="630.0" y="456" font-size="11" fill="#6b7280">风险比 0.0002381</text>
+<text x="28" y="492" font-size="12">BUS_PROTECTED_1</text>
+<rect x="160" y="476" width="0.9" height="24" fill="#2563eb"/>
+<text x="168.9" y="492" font-size="12">0.0003111 V</text>
+<text x="630.0" y="492" font-size="11" fill="#6b7280">风险比 0.0001347</text>
 </svg>

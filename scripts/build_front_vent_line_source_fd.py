@@ -4,8 +4,8 @@ This is a source-model upgrade for Q4/Q5. It keeps the existing enclosure,
 digital PCB, ports 1..16, frequency-domain solver settings, and FFT
 convolution pipeline. Only the external source geometry changes:
 
-    small 2 mm port-17 dipole -> 10 mm radius copper cylinder + localized
-    port-17 feed at the bottom of the cylinder.
+    small 2 mm port-17 dipole -> 10 mm radius, 360 mm long copper cylinder
+    + localized port-17 feed at the bottom of the cylinder.
 
 The feed is intentionally kept as port 17 so the result remains an S(i,17)
 transfer-function solve and can be reused by the existing convolution scripts.
@@ -69,7 +69,7 @@ def line_source_history(source_impedance_ohm: float) -> str:
     x = 107.5
     y = 0.0
     z0 = -10.0
-    z1 = 80.0
+    z1 = 350.0
     radius = 10.0
 
     line = cylinder(
@@ -128,7 +128,7 @@ def make_line_source_history(args: argparse.Namespace) -> list[tuple[str, str]]:
         ("Python: create full digital PCB inside enclosure", base.digital_board.geometry_history(params)),
         ("Python: add conductive pads for board ports", base.port_pad_history(params)),
         ("Python: define digital PCB face ports", base.board_port_history(params)),
-        ("Python: define 10 mm radius copper line source at front vent", line_source_history(args.source_impedance_ohm)),
+        ("Python: define 10 mm radius, 360 mm long copper line source at front vent", line_source_history(args.source_impedance_ohm)),
         ("Python: set frequency-domain solver", base.solver_history(args.freq_min_ghz, args.freq_max_ghz, args.tet_order)),
     ]
 
@@ -142,7 +142,7 @@ def append_log(status: str, error: str = "") -> None:
 - Input parameter file: `config/pycubed_digital_modules.json`
 - Output CST project path: `cst_projects/digital_enclosure_field_sweep/digital_enclosure_front_vent_line_source.cst`
 - Output result path: `results/digital_enclosure_field_sweep/`
-- Major changes: prepared the frequency-domain front_vent line-source variant by replacing the 2 mm source dipole with a 10 mm radius copper cylinder and a localized bottom feed kept as port 17.
+- Major changes: prepared the frequency-domain front_vent line-source variant by replacing the 2 mm source dipole with a 10 mm radius, 360 mm long copper cylinder and a localized bottom feed kept as port 17.
 - Success/failure: {status}
 - Exported summary: `results/digital_enclosure_field_sweep/line_source_coupling_summary.csv`
 - Known limitations or warnings: this entry does not by itself prove a solved S(i,17) result unless the CST frequency-domain solver is run and exported successfully.{(' Error: ' + error) if error else ''}

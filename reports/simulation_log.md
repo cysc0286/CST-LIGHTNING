@@ -1457,3 +1457,374 @@ ERROR: Could not compute matrix factorization.
 ERROR: 2 errors and 4 warnings occurred.
 
 
+
+## 2026-06-03 15:57:57 - [Design Studio] 瞬态交叉验证准备与自动化尝试
+- 做了什么：审计 17 端口 Touchstone，生成 624 kA 双指数 400 ohm 源表，并尝试创建 Design Studio 验证工程外壳。
+- 成功/失败：DS 工程外壳创建未成功；原理图自动放置和瞬态求解尚未完成。
+- 输出文件路径：`results/design_studio/transient_validation/`，`reports/design_studio_transient_validation_attempt.md`，`cst_projects/design_studio/front_vent_transient_validation.cst`
+- 发现的问题：Touchstone 选项为 `# GHz S RI R 50`；需要在 DS 中统一 50 ohm S 参数参考端接与报告中 400 ohm 源阻抗。CST DS 元件对象进一步自省曾出现远程调用超时，本轮不声称已有 DS V(t) 波形。
+
+## 2026-06-03 16:02:43 - [Design Studio] 瞬态交叉验证准备与自动化尝试
+- 做了什么：审计 17 端口 Touchstone，生成 624 kA 双指数 400 ohm 源表，并尝试创建 Design Studio 验证工程外壳。
+- 成功/失败：成功创建 DS 工程外壳；原理图自动放置和瞬态求解尚未完成。
+- 输出文件路径：`results/design_studio/transient_validation/`，`reports/design_studio_transient_validation_attempt.md`，`cst_projects/design_studio/front_vent_transient_validation.cst`
+- 发现的问题：Touchstone 选项为 `# GHz S RI R 50`；需要在 DS 中统一 50 ohm S 参数参考端接与报告中 400 ohm 源阻抗。CST DS 元件对象进一步自省曾出现远程调用超时，本轮不声称已有 DS V(t) 波形。
+
+## 2026-06-03 - [建模脚本] SPI 线束与端口坐标修正
+- 做了什么：检查 PyCubed 数字板 SPI 模块坐标，发现旧模型中 SPI 线束 y 坐标为 31/27/23/19 mm，而 SPI 连接器 5 个焊盘位于 25/27/29/31/33 mm，两个 SPI 芯片封装的 y 范围约为 22.5-35.5 mm；因此 MISO 线和部分端口没有与芯片/连接器焊盘对齐。
+- 修改内容：将 SPI_CS/SPI_SCK/SPI_MOSI/SPI_MISO 的线束和观测端口改为 33/31/29/27 mm，并将 SPI TVS 阵列位置从 y=15 mm 调整到 y=23 mm，使其靠近 SPI 线束。
+- 进一步检查：独立数字板模型的 port_history 中仍保留旧 SPI 端口坐标且缺少 SPI_MOSI/SPI_MISO，已同步修正；I2C 模块中 SDA/SCL 上拉支路原先从 y=35 mm 开始，未与 y=32/28 mm 的主线直接相连，已补充两段短连接线。
+- 复核修正：用户截图显示旧 active 工程中 SPI 底部线仍未对齐。再次审计后，将 SPI 芯片封装 y 尺寸调整为 12 mm，使 6 个引脚中心为 24/26/28/30/32/34 mm；SPI_CS/SPI_SCK/SPI_MOSI/SPI_MISO 统一改为 34/32/30/28 mm，连接器中心改为 y=30 mm，使连接器焊盘、IC 引脚、走线和端口四者共线。
+- 影响范围：修改了 CST 生成脚本和端口定义脚本；未重新生成 active CST 工程，未重新运行频域求解，现有 S 参数和报告数值仍对应修正前的已求解模型。
+- 后续要求：若以修正后的 SPI 几何作为最终工程，需要重新生成 CST 项目并完成 front_vent、left_side、top_side 对应频域求解后，再更新 S 参数结果和报告图表。
+
+## 2026-06-04 01:26:01 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+
+## 2026-06-04 01:27:11 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+
+## 2026-06-04 01:28:32 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+
+## 2026-06-04 11:41:50 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+
+## 2026-06-04 11:44:01 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases, 11 SVG figures, 11 PNG previews, and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+
+## 2026-06-04 12:29:10 - 第五问防护措施对照分析
+- Script: `scripts/run_q5_protection_analysis.py`
+- Input: `results/digital_enclosure_field_sweep/lightning_waveforms/front_vent_*_lightning.csv`
+- Output: `results/protection_q5/`, `reports/figures/protection_q5/`, `reports/核心报告2.md`
+- Major changes: generated 9 front/Port17 protection comparison cases, 11 SVG figures, 11 PNG previews, and a new core report.
+- Known limitation: protection cases are equivalent post-processing models unless later CST/Design Studio verification is added.
+## 2026-06-04 12:45:16 - run_q5_cst_protection_variants.py
+
+- Variant: `local_shield_mesh` (局部接地屏蔽网)
+- Output CST project path: `cst_projects\protection_q5\q5_local_shield_mesh_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:45:16 - run_q5_cst_protection_variants.py
+
+- Variant: `guard_via_fence` (接地护线和过孔围栏)
+- Output CST project path: `cst_projects\protection_q5\q5_guard_via_fence_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:45:16 - run_q5_cst_protection_variants.py
+
+- Variant: `local_shield_can` (局部接地屏蔽罩)
+- Output CST project path: `cst_projects\protection_q5\q5_local_shield_can_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:45:16 - run_q5_cst_protection_variants.py
+
+- Variant: `mesh_plus_fence` (局部屏蔽网加过孔围栏)
+- Output CST project path: `cst_projects\protection_q5\q5_mesh_plus_fence_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:47:40 - run_q5_cst_protection_variants.py
+
+- Variant: `local_shield_mesh` (局部接地屏蔽网)
+- Output CST project path: `cst_projects\protection_q5\q5_local_shield_mesh_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: solved
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:49:45 - run_q5_cst_protection_variants.py
+
+- Variant: `guard_via_fence` (接地护线和过孔围栏)
+- Output CST project path: `cst_projects\protection_q5\q5_guard_via_fence_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: solved
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:51:39 - run_q5_cst_protection_variants.py
+
+- Variant: `local_shield_can` (局部接地屏蔽罩)
+- Output CST project path: `cst_projects\protection_q5\q5_local_shield_can_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: failed
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. Error: An error occurred while trying to execute run_solver: Terminated on unknown error  Reported error messages: ERROR: Mesh verification failed: An exterior mesh face was found without any boundary condition set. Click here to show the positions. If that face is not exterior (neither on the boundary, nor next to solid PEC or lossy metal), this usually indicates a mesh generation or refinement error. ERROR: 1 error and 4 warnings occurred. Traceback (most recent call last):   File "D:\ADProjects\cst_
+
+## 2026-06-04 12:54:01 - run_q5_cst_protection_variants.py
+
+- Variant: `mesh_plus_fence` (局部屏蔽网加过孔围栏)
+- Output CST project path: `cst_projects\protection_q5\q5_mesh_plus_fence_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: solved
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:54:53 - run_q5_cst_protection_variants.py
+
+- Variant: `internal_absorber_sheet` (机箱内部损耗吸收片)
+- Output CST project path: `cst_projects\protection_q5\q5_internal_absorber_sheet_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:54:53 - run_q5_cst_protection_variants.py
+
+- Variant: `internal_grounded_baffle` (机箱内部接地挡板)
+- Output CST project path: `cst_projects\protection_q5\q5_internal_grounded_baffle_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: history_only
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:55:59 - run_q5_cst_protection_variants.py
+
+- Variant: `internal_absorber_sheet` (机箱内部损耗吸收片)
+- Output CST project path: `cst_projects\protection_q5\q5_internal_absorber_sheet_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: solved
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 12:57:32 - run_q5_cst_protection_variants.py
+
+- Variant: `internal_grounded_baffle` (机箱内部接地挡板)
+- Output CST project path: `cst_projects\protection_q5\q5_internal_grounded_baffle_front_vent.cst`
+- Output result path: `results\protection_q5_cst`
+- Status: solved
+- Known limitations or warnings: this is a real CST geometry variant. It does not model nonlinear TVS clamp behavior. 
+
+## 2026-06-04 16:38:03 - build_plane_wave_critical_field_model.py
+
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects/plane_wave_critical_field/digital_enclosure_plane_wave_front_normal_z_pol.cst`
+- Output result path: `results/plane_wave_critical_field/`
+- Major changes: built plane-wave critical-field model with Ez probes at digital port locations and frequency-domain field monitors.
+- Solver setup: 0.001-0.5 GHz, tetrahedral order `First`, plane-wave amplitude 1 V/m.
+- Probe setup: max probe ports `all`, reduced monitors `False`, no monitors `True`.
+- Success/failure: history_only
+- Known limitations or warnings: field-monitor PNG export requires opening the solved CST project through the CST GUI automation interface after the solve.
+
+## 2026-06-04 16:42:30 - build_plane_wave_critical_field_model.py
+
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects/plane_wave_critical_field/digital_enclosure_plane_wave_front_normal_z_pol.cst`
+- Output result path: `results/plane_wave_critical_field/`
+- Major changes: built plane-wave critical-field model with Ez probes at digital port locations and frequency-domain field monitors.
+- Solver setup: 0.001-0.5 GHz, tetrahedral order `First`, plane-wave amplitude 1 V/m.
+- Probe setup: max probe ports `all`, reduced monitors `False`, no monitors `True`.
+- Success/failure: solved
+- Known limitations or warnings: field-monitor PNG export requires opening the solved CST project through the CST GUI automation interface after the solve.
+
+## 2026-06-04 16:48:54 - analyze_front_plane_wave_05ghz.py
+
+- Input CST project path: `cst_projects/plane_wave_critical_field/digital_enclosure_plane_wave_front_normal_z_pol_feasibility05_16probe_nomonitor.cst`
+- Output result path: `results/plane_wave_front_0p5/`
+- Output figures: `reports/figures/digital_enclosure_plane_wave/three_source_front_frequency_ranking.svg`
+- Major changes: exported 16 complex Ez probe curves from the solved 0.001-0.5 GHz front plane-wave model and compared their frequency-domain ranking with point-source and line-source front models.
+- Solver/result status: solved CST project inspected through `cst.results`; 16 probe tree items found.
+- Known limitations or warnings: plane-wave data are Ez probes normalized to 1 V/m, not S(i,17); no field monitors were included in this 0.5 GHz run, so CST field PNGs at 0.5 GHz remain unavailable.
+
+## 2026-06-04 17:25:15 - analyze_front_plane_wave_05ghz.py
+
+- Input CST project path: `cst_projects/plane_wave_critical_field/digital_enclosure_plane_wave_front_normal_z_pol_feasibility05_16probe_nomonitor.cst`
+- Output result path: `results/plane_wave_front_0p5/`
+- Output figures: `reports/figures/digital_enclosure_plane_wave/three_source_front_frequency_ranking.svg`
+- Major changes: exported 16 complex Ez probe curves from the solved 0.001-0.5 GHz front plane-wave model and compared their frequency-domain ranking with point-source and line-source front models.
+- Solver/result status: solved CST project inspected through `cst.results`; 16 probe tree items found.
+- Known limitations or warnings: plane-wave data are Ez probes normalized to 1 V/m, not S(i,17); no field monitors were included in this 0.5 GHz run, so CST field PNGs at 0.5 GHz remain unavailable.
+
+## 2026-06-04 23:20:54 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 90 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_90mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: history_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:20:54 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 180 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_180mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: history_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:20:54 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 360 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_360mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: history_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:22:15 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 90 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_90mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: solver_run_completed
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:23:33 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 180 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_180mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: solver_run_completed
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:24:44 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 360 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_360mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: solver_run_completed
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:25:00 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 90 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_90mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:25:00 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 180 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_180mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:25:00 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 360 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_360mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:26:14 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 720 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_720mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: solver_run_completed
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:26:37 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 90 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_90mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:26:37 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 180 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_180mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:26:38 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 360 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_360mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:26:38 - sweep_front_vent_line_source_length.py
+
+- Line-source length: 720 mm
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects\line_source_length_sweep\digital_enclosure_front_vent_line_len_720mm.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: swept the front_vent local copper line-source length while keeping radius 10 mm and bottom port 17 feed unchanged.
+- Success/failure: export_only
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_length_sweep_summary.csv`
+- Known limitations or warnings: changing length does not reproduce a full lightning channel; it tests local line-source sensitivity under the same S(i,17) frequency-domain framework.
+
+## 2026-06-04 23:35:05 - build_front_vent_line_source_fd.py
+
+- Input parameter file: `config/pycubed_digital_modules.json`
+- Output CST project path: `cst_projects/digital_enclosure_field_sweep/digital_enclosure_front_vent_line_source.cst`
+- Output result path: `results/digital_enclosure_field_sweep/`
+- Major changes: prepared the frequency-domain front_vent line-source variant by replacing the 2 mm source dipole with a 10 mm radius, 360 mm long copper cylinder and a localized bottom feed kept as port 17.
+- Success/failure: solver_run_completed
+- Exported summary: `results/digital_enclosure_field_sweep/line_source_coupling_summary.csv`
+- Known limitations or warnings: this entry does not by itself prove a solved S(i,17) result unless the CST frequency-domain solver is run and exported successfully.
+
+## 2026-06-04 23:41:38 - analyze_front_plane_wave_05ghz.py
+
+- Input CST project path: `cst_projects/plane_wave_critical_field/digital_enclosure_plane_wave_front_normal_z_pol_feasibility05_16probe_nomonitor.cst`
+- Output result path: `results/plane_wave_front_0p5/`
+- Output figures: `reports/figures/digital_enclosure_plane_wave/three_source_front_frequency_ranking.svg`
+- Major changes: exported 16 complex Ez probe curves from the solved 0.001-0.5 GHz front plane-wave model and compared their frequency-domain ranking with point-source and line-source front models.
+- Solver/result status: solved CST project inspected through `cst.results`; 16 probe tree items found.
+- Known limitations or warnings: plane-wave data are Ez probes normalized to 1 V/m, not S(i,17); no field monitors were included in this 0.5 GHz run, so CST field PNGs at 0.5 GHz remain unavailable.
+

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="430" viewBox="0 0 1050 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="30" font-family="Arial" font-size="20" fill="#111827">Frequency metric changes for SPI_MOSI</text>
+<text x="28" y="52" font-family="Arial" font-size="12" fill="#4b5563">端口：SPI_MOSI。绿色表示下降，红色表示上升；雷电加权指标更接近后续时域卷积。</text>
+<text x="305.0" y="60" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">max abs(S)</text>
+<text x="455.0" y="60" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">1MHz abs(S)</text>
+<text x="605.0" y="60" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">1-5MHz mean</text>
+<text x="755.0" y="60" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">lightning weighted</text>
+<text x="28" y="98" font-family="Arial" font-size="12" fill="#374151">局部接地屏蔽网</text>
+<rect x="230" y="72" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="305.0" y="97" text-anchor="middle" font-family="Arial" font-size="12" fill="white">1408.7%</text>
+<rect x="380" y="72" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="455.0" y="97" text-anchor="middle" font-family="Arial" font-size="12" fill="white">324.9%</text>
+<rect x="530" y="72" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="605.0" y="97" text-anchor="middle" font-family="Arial" font-size="12" fill="white">957.8%</text>
+<rect x="680" y="72" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="755.0" y="97" text-anchor="middle" font-family="Arial" font-size="12" fill="white">898.8%</text>
+<text x="28" y="140" font-family="Arial" font-size="12" fill="#374151">接地护线和过孔围栏</text>
+<rect x="230" y="114" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="305.0" y="139" text-anchor="middle" font-family="Arial" font-size="12" fill="white">526.2%</text>
+<rect x="380" y="114" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="455.0" y="139" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">83.9%</text>
+<rect x="530" y="114" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="605.0" y="139" text-anchor="middle" font-family="Arial" font-size="12" fill="white">399.6%</text>
+<rect x="680" y="114" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="755.0" y="139" text-anchor="middle" font-family="Arial" font-size="12" fill="white">326.9%</text>
+<text x="28" y="182" font-family="Arial" font-size="12" fill="#374151">屏蔽网+过孔围栏组合</text>
+<rect x="230" y="156" width="146" height="38" rx="3" fill="#49796b" opacity="0.9"/>
+<text x="305.0" y="181" text-anchor="middle" font-family="Arial" font-size="12" fill="white">-98.8%</text>
+<rect x="380" y="156" width="146" height="38" rx="3" fill="#49796b" opacity="0.9"/>
+<text x="455.0" y="181" text-anchor="middle" font-family="Arial" font-size="12" fill="white">-100.0%</text>
+<rect x="530" y="156" width="146" height="38" rx="3" fill="#49796b" opacity="0.9"/>
+<text x="605.0" y="181" text-anchor="middle" font-family="Arial" font-size="12" fill="white">-100.0%</text>
+<rect x="680" y="156" width="146" height="38" rx="3" fill="#49796b" opacity="0.9"/>
+<text x="755.0" y="181" text-anchor="middle" font-family="Arial" font-size="12" fill="white">-99.9%</text>
+<text x="28" y="224" font-family="Arial" font-size="12" fill="#374151">机箱内部损耗吸收片</text>
+<rect x="230" y="198" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="305.0" y="223" text-anchor="middle" font-family="Arial" font-size="12" fill="white">111.1%</text>
+<rect x="380" y="198" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="455.0" y="223" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">44.2%</text>
+<rect x="530" y="198" width="146" height="38" rx="3" fill="#b91c1c" opacity="0.9"/>
+<text x="605.0" y="223" text-anchor="middle" font-family="Arial" font-size="12" fill="white">102.8%</text>
+<rect x="680" y="198" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="755.0" y="223" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">60.7%</text>
+<text x="28" y="266" font-family="Arial" font-size="12" fill="#374151">机箱内部接地挡板</text>
+<rect x="230" y="240" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="305.0" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">51.5%</text>
+<rect x="380" y="240" width="146" height="38" rx="3" fill="#7da494" opacity="0.9"/>
+<text x="455.0" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">-48.8%</text>
+<rect x="530" y="240" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="605.0" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">18.4%</text>
+<rect x="680" y="240" width="146" height="38" rx="3" fill="#d8b26e" opacity="0.9"/>
+<text x="755.0" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#111827">6.2%</text>
+</svg>

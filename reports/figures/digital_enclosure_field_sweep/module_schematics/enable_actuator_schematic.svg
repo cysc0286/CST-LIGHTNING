@@ -17,5 +17,4 @@
 <path d="M490 189 L610 189" class="bus"/>
 <circle cx="360" cy="189" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="360" y="223" text-anchor="middle" class="note">ENABLE_LATCH_IN</text>
 <circle cx="550" cy="189" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="550" y="223" text-anchor="middle" class="note">ACTUATOR_OUT</text>
-<text x="80" y="325" class="note">执行机构输出的绝对耦合较强，但是否误动作需按正向错误方向判断。</text>
 </svg>

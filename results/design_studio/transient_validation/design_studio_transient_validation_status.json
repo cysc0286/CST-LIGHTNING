@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-06-03T16:02:43",
+  "touchstone": {
+    "path": "D:\\ADProjects\\cst_codex_project\\results\\design_studio\\enclosure_17port.s17p",
+    "exists": true,
+    "size_bytes": 11174156,
+    "ports_from_suffix": 17,
+    "option_line": "# GHz S RI R 50",
+    "data_rows": 1001,
+    "header_lines": [
+      "! CST front_vent 17-port enclosure field-sweep export",
+      "! Source project: D:\\ADProjects\\cst_codex_project\\cst_projects\\digital_enclosure_field_sweep\\digital_enclosure_front_vent.cst",
+      "! Generated: 2026-05-28 22:40:12",
+      "# GHz S RI R 50"
+    ]
+  },
+  "source": {
+    "path": "D:\\ADProjects\\cst_codex_project\\results\\design_studio\\transient_validation\\double_exponential_624kA_400ohm_source.csv",
+    "samples": 5001,
+    "dt_s": 1e-08,
+    "t_stop_s": 5e-05,
+    "i_peak_a": 624000.0,
+    "source_resistance_ohm": 400.0,
+    "v_peak_v": 249600000.0,
+    "k_a": 769017.5433294888,
+    "t_peak_s": 3.1534023932147274e-06,
+    "peak_factor": 0.8114249218533687
+  },
+  "design_studio": {
+    "attempted": true,
+    "project_path": "D:\\ADProjects\\cst_codex_project\\cst_projects\\design_studio\\front_vent_transient_validation.cst",
+    "created": true,
+    "error": "new(options=['--m']): TimeoutError: Could not connect to DE with PID: 20800",
+    "mode": "new()"
+  },
+  "selected_ports": [
+    {
+      "port": 5,
+      "label": "I2C_SDA",
+      "reason": "唯一越阈端口，用于检查负向拉低结论"
+    },
+    {
+      "port": 13,
+      "label": "SPI_MOSI",
+      "reason": "接近阈值端口，用于检查高风险非越阈结论"
+    },
+    {
+      "port": 4,
+      "label": "SPI_SCK",
+      "reason": "典型时钟端口，用于检查普通正向尖峰响应"
+    }
+  ]
+}

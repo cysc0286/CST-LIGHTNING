@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="416" viewBox="0 0 860 416">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="34" font-size="20" font-weight="bold">三种front源模型敏感端口一致性矩阵</text>
+<text x="28" y="58" font-size="13" fill="#374151">数字为各源模型内部排名，颜色越深表示越靠前；用于判断敏感端口是否随源模型改变。</text>
+<text x="274" y="76" font-size="13" font-weight="bold" text-anchor="middle">点源</text>
+<text x="414" y="76" font-size="13" font-weight="bold" text-anchor="middle">线源</text>
+<text x="554" y="76" font-size="13" font-weight="bold" text-anchor="middle">面源</text>
+<text x="28" y="100" font-size="12">ACTUATOR_OUT</text>
+<rect x="230" y="82" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="291" y="100" font-size="12" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="370" y="82" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="431" y="100" font-size="12" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="510" y="82" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="571" y="100" font-size="12" text-anchor="middle" fill="#1f2937">2</text>
+<text x="660" y="100" font-size="12" fill="#374151">跨度2</text>
+<text x="28" y="138" font-size="12">I2C_SDA</text>
+<rect x="230" y="120" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="291" y="138" font-size="12" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="370" y="120" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="431" y="138" font-size="12" text-anchor="middle" fill="#1f2937">2</text>
+<rect x="510" y="120" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="571" y="138" font-size="12" text-anchor="middle" fill="#1f2937">5</text>
+<text x="660" y="138" font-size="12" fill="#374151">跨度3</text>
+<text x="28" y="176" font-size="12">I2C_SCL</text>
+<rect x="230" y="158" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="291" y="176" font-size="12" text-anchor="middle" fill="#1f2937">3</text>
+<rect x="370" y="158" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="431" y="176" font-size="12" text-anchor="middle" fill="#1f2937">1</text>
+<rect x="510" y="158" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="571" y="176" font-size="12" text-anchor="middle" fill="#1f2937">3</text>
+<text x="660" y="176" font-size="12" fill="#374151">跨度2</text>
+<text x="28" y="214" font-size="12">SPI_MISO</text>
+<rect x="230" y="196" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="291" y="214" font-size="12" text-anchor="middle" fill="#1f2937">4</text>
+<rect x="370" y="196" width="122" height="26" rx="3" fill="#d7c7a7"/>
+<text x="431" y="214" font-size="12" text-anchor="middle" fill="#1f2937">7</text>
+<rect x="510" y="196" width="122" height="26" rx="3" fill="#6f8f8a"/>
+<text x="571" y="214" font-size="12" text-anchor="middle" fill="#1f2937">1</text>
+<text x="660" y="214" font-size="12" fill="#374151">跨度6</text>
+<text x="28" y="252" font-size="12">SPI_MOSI</text>
+<rect x="230" y="234" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="291" y="252" font-size="12" text-anchor="middle" fill="#1f2937">6</text>
+<rect x="370" y="234" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="431" y="252" font-size="12" text-anchor="middle" fill="#1f2937">6</text>
+<rect x="510" y="234" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="571" y="252" font-size="12" text-anchor="middle" fill="#1f2937">4</text>
+<text x="660" y="252" font-size="12" fill="#374151">跨度2</text>
+<text x="28" y="290" font-size="12">SPI_SCK</text>
+<rect x="230" y="272" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="291" y="290" font-size="12" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="370" y="272" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="431" y="290" font-size="12" text-anchor="middle" fill="#1f2937">5</text>
+<rect x="510" y="272" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="571" y="290" font-size="12" text-anchor="middle" fill="#1f2937">6</text>
+<text x="660" y="290" font-size="12" fill="#374151">跨度1</text>
+<text x="28" y="328" font-size="12">SPI_CS</text>
+<rect x="230" y="310" width="122" height="26" rx="3" fill="#d7c7a7"/>
+<text x="291" y="328" font-size="12" text-anchor="middle" fill="#1f2937">7</text>
+<rect x="370" y="310" width="122" height="26" rx="3" fill="#a8b9a3"/>
+<text x="431" y="328" font-size="12" text-anchor="middle" fill="#1f2937">4</text>
+<rect x="510" y="310" width="122" height="26" rx="3" fill="#d7c7a7"/>
+<text x="571" y="328" font-size="12" text-anchor="middle" fill="#1f2937">10</text>
+<text x="660" y="328" font-size="12" fill="#374151">跨度6</text>
+<text x="28" y="366" font-size="12">POWER_3V3_BUS</text>
+<rect x="230" y="348" width="122" height="26" rx="3" fill="#eee7dc"/>
+<text x="291" y="366" font-size="12" text-anchor="middle" fill="#1f2937">11</text>
+<rect x="370" y="348" width="122" height="26" rx="3" fill="#eee7dc"/>
+<text x="431" y="366" font-size="12" text-anchor="middle" fill="#1f2937">11</text>
+<rect x="510" y="348" width="122" height="26" rx="3" fill="#d7c7a7"/>
+<text x="571" y="366" font-size="12" text-anchor="middle" fill="#1f2937">7</text>
+<text x="660" y="366" font-size="12" fill="#374151">跨度4</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="34" font-size="20" font-weight="bold">front面源0.5GHz探针多指标排序</text>
+<text x="28" y="58" font-size="13" fill="#374151">三列分别按本指标归一化，帮助区分高频峰值、低频点和雷电脉冲频谱加权结果。</text>
+<text x="220" y="82" font-size="13" font-weight="bold">max|Ez|</text>
+<text x="510" y="82" font-size="13" font-weight="bold">1MHz Ez</text>
+<text x="800" y="82" font-size="13" font-weight="bold">雷电加权Ez</text>
+<text x="28" y="120" font-size="12">SPI_MISO</text>
+<rect x="220" y="104" width="180.0" height="18" fill="#6f8f8a"/>
+<text x="406.0" y="118" font-size="11">1.57e-04</text>
+<rect x="510" y="104" width="180.0" height="18" fill="#b79f7b"/>
+<text x="696.0" y="118" font-size="11">8.11e-08</text>
+<rect x="800" y="104" width="180.0" height="18" fill="#8f7f9f"/>
+<text x="986.0" y="118" font-size="11">9.85e-07</text>
+<text x="28" y="158" font-size="12">ACTUATOR_OUT</text>
+<rect x="220" y="142" width="117.8" height="18" fill="#6f8f8a"/>
+<text x="343.8" y="156" font-size="11">1.03e-04</text>
+<rect x="510" y="142" width="131.3" height="18" fill="#b79f7b"/>
+<text x="647.3" y="156" font-size="11">5.91e-08</text>
+<rect x="800" y="142" width="121.2" height="18" fill="#8f7f9f"/>
+<text x="927.2" y="156" font-size="11">6.63e-07</text>
+<text x="28" y="196" font-size="12">I2C_SCL</text>
+<rect x="220" y="180" width="107.4" height="18" fill="#6f8f8a"/>
+<text x="333.4" y="194" font-size="11">9.40e-05</text>
+<rect x="510" y="180" width="50.1" height="18" fill="#b79f7b"/>
+<text x="566.1" y="194" font-size="11">2.25e-08</text>
+<rect x="800" y="180" width="100.6" height="18" fill="#8f7f9f"/>
+<text x="906.6" y="194" font-size="11">5.50e-07</text>
+<text x="28" y="234" font-size="12">SPI_MOSI</text>
+<rect x="220" y="218" width="92.2" height="18" fill="#6f8f8a"/>
+<text x="318.2" y="232" font-size="11">8.07e-05</text>
+<rect x="510" y="218" width="80.7" height="18" fill="#b79f7b"/>
+<text x="596.7" y="232" font-size="11">3.64e-08</text>
+<rect x="800" y="218" width="90.2" height="18" fill="#8f7f9f"/>
+<text x="896.2" y="232" font-size="11">4.93e-07</text>
+<text x="28" y="272" font-size="12">I2C_SDA</text>
+<rect x="220" y="256" width="52.8" height="18" fill="#6f8f8a"/>
+<text x="278.8" y="270" font-size="11">4.62e-05</text>
+<rect x="510" y="256" width="78.9" height="18" fill="#b79f7b"/>
+<text x="594.9" y="270" font-size="11">3.55e-08</text>
+<rect x="800" y="256" width="59.3" height="18" fill="#8f7f9f"/>
+<text x="865.3" y="270" font-size="11">3.25e-07</text>
+<text x="28" y="310" font-size="12">SPI_SCK</text>
+<rect x="220" y="294" width="25.2" height="18" fill="#6f8f8a"/>
+<text x="251.2" y="308" font-size="11">2.21e-05</text>
+<rect x="510" y="294" width="10.0" height="18" fill="#b79f7b"/>
+<text x="526.0" y="308" font-size="11">4.48e-09</text>
+<rect x="800" y="294" width="22.3" height="18" fill="#8f7f9f"/>
+<text x="828.3" y="308" font-size="11">1.22e-07</text>
+<text x="28" y="348" font-size="12">POWER_3V3_BUS</text>
+<rect x="220" y="332" width="23.0" height="18" fill="#6f8f8a"/>
+<text x="249.0" y="346" font-size="11">2.01e-05</text>
+<rect x="510" y="332" width="84.9" height="18" fill="#b79f7b"/>
+<text x="600.9" y="346" font-size="11">3.83e-08</text>
+<rect x="800" y="332" width="25.5" height="18" fill="#8f7f9f"/>
+<text x="831.5" y="346" font-size="11">1.39e-07</text>
+<text x="28" y="386" font-size="12">BUS_PROTECTED_2</text>
+<rect x="220" y="370" width="11.6" height="18" fill="#6f8f8a"/>
+<text x="237.6" y="384" font-size="11">1.01e-05</text>
+<rect x="510" y="370" width="2.6" height="18" fill="#b79f7b"/>
+<text x="518.6" y="384" font-size="11">1.18e-09</text>
+<rect x="800" y="370" width="9.3" height="18" fill="#8f7f9f"/>
+<text x="815.3" y="384" font-size="11">5.07e-08</text>
+</svg>

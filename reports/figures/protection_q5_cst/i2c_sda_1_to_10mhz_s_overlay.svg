@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470">
+<rect width="100%" height="100%" fill="white"/>
+<text x="76" y="28" font-family="Arial" font-size="20" fill="#111827">Real CST low-frequency abs(S) overlay: I2C_SDA</text>
+<line x1="76" y1="389" x2="876" y2="389" stroke="#374151"/>
+<line x1="76" y1="54" x2="76" y2="389" stroke="#374151"/>
+<text x="444.0" y="430" font-family="Arial" font-size="13" fill="#374151">frequency/MHz</text>
+<text x="18" y="84" font-family="Arial" font-size="13" fill="#374151">abs(S)</text>
+<line x1="76.00" y1="389" x2="76.00" y2="393" stroke="#374151"/>
+<text x="76.00" y="409" text-anchor="middle" font-family="Arial" font-size="11" fill="#374151">1</text>
+<line x1="164.89" y1="389" x2="164.89" y2="393" stroke="#374151"/>
+<line x1="253.78" y1="389" x2="253.78" y2="393" stroke="#374151"/>
+<line x1="342.67" y1="389" x2="342.67" y2="393" stroke="#374151"/>
+<line x1="431.56" y1="389" x2="431.56" y2="393" stroke="#374151"/>
+<text x="431.56" y="409" text-anchor="middle" font-family="Arial" font-size="11" fill="#374151">5</text>
+<line x1="520.44" y1="389" x2="520.44" y2="393" stroke="#374151"/>
+<line x1="609.33" y1="389" x2="609.33" y2="393" stroke="#374151"/>
+<line x1="698.22" y1="389" x2="698.22" y2="393" stroke="#374151"/>
+<line x1="787.11" y1="389" x2="787.11" y2="393" stroke="#374151"/>
+<line x1="876.00" y1="389" x2="876.00" y2="393" stroke="#374151"/>
+<text x="876.00" y="409" text-anchor="middle" font-family="Arial" font-size="11" fill="#374151">10</text>
+<path d="M 76.00 363.93 L 120.36 361.73 L 164.71 359.46 L 209.07 357.15 L 253.42 354.80 L 297.78 352.42 L 342.13 350.02 L 386.49 347.60 L 430.84 345.16 L 475.20 342.71 L 519.56 340.24 L 563.91 337.77 L 608.27 335.29 L 652.62 332.80 L 696.98 330.30 L 741.33 327.80 L 785.69 325.29 L 830.04 322.78 L 874.40 320.27" fill="none" stroke="#111827" stroke-width="1.8"/>
+<line x1="900" y1="74" x2="930" y2="74" stroke="#111827" stroke-width="2"/>
+<text x="938" y="78" font-family="Arial" font-size="12" fill="#111827">第四问无防护基准</text>
+<path d="M 76.00 388.99 L 120.36 388.98 L 164.71 388.98 L 209.07 388.97 L 253.42 388.97 L 297.78 388.97 L 342.13 388.96 L 386.49 388.96 L 430.84 388.96 L 475.20 388.95 L 519.56 388.95 L 563.91 388.94 L 608.27 388.94 L 652.62 388.94 L 696.98 388.93 L 741.33 388.93 L 785.69 388.93 L 830.04 388.92 L 874.40 388.92" fill="none" stroke="#49796b" stroke-width="1.8"/>
+<line x1="900" y1="98" x2="930" y2="98" stroke="#49796b" stroke-width="2"/>
+<text x="938" y="102" font-family="Arial" font-size="12" fill="#111827">屏蔽网+过孔围栏组合</text>
+<path d="M 76.00 311.13 L 120.36 306.46 L 164.71 301.55 L 209.07 296.44 L 253.42 291.15 L 297.78 285.71 L 342.13 280.14 L 386.49 274.46 L 430.84 268.69 L 475.20 262.83 L 519.56 256.89 L 563.91 250.89 L 608.27 244.83 L 652.62 238.72 L 696.98 232.56 L 741.33 226.36 L 785.69 220.12 L 830.04 213.84 L 874.40 207.53" fill="none" stroke="#8c7aa9" stroke-width="1.8"/>
+<line x1="900" y1="122" x2="930" y2="122" stroke="#8c7aa9" stroke-width="2"/>
+<text x="938" y="126" font-family="Arial" font-size="12" fill="#111827">机箱内部损耗吸收片</text>
+<path d="M 76.00 362.20 L 120.36 359.35 L 164.71 356.39 L 209.07 353.36 L 253.42 350.26 L 297.78 347.13 L 342.13 343.95 L 386.49 340.75 L 430.84 337.52 L 475.20 334.27 L 519.56 331.01 L 563.91 327.73 L 608.27 324.44 L 652.62 321.15 L 696.98 317.84 L 741.33 314.52 L 785.69 311.20 L 830.04 307.88 L 874.40 304.55" fill="none" stroke="#b08a5a" stroke-width="1.8"/>
+<line x1="900" y1="146" x2="930" y2="146" stroke="#b08a5a" stroke-width="2"/>
+<text x="938" y="150" font-family="Arial" font-size="12" fill="#111827">机箱内部接地挡板</text>
+<path d="M 76.00 340.29 L 120.36 326.71 L 164.71 312.83 L 209.07 298.75 L 253.42 284.52 L 297.78 270.16 L 342.13 255.72 L 386.49 241.19 L 430.84 226.61 L 475.20 211.96 L 519.56 197.28 L 563.91 182.56 L 608.27 167.80 L 652.62 153.02 L 696.98 138.22 L 741.33 123.39 L 785.69 108.55 L 830.04 93.69 L 874.40 78.81" fill="none" stroke="#6f86a6" stroke-width="1.8"/>
+<line x1="900" y1="170" x2="930" y2="170" stroke="#6f86a6" stroke-width="2"/>
+<text x="938" y="174" font-family="Arial" font-size="12" fill="#111827">接地护线和过孔围栏</text>
+</svg>

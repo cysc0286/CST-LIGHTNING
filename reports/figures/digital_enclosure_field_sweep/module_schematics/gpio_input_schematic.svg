@@ -17,5 +17,4 @@
 <path d="M405 233 L555 233" class="bus"/>
 <circle cx="610" cy="143" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="610" y="177" text-anchor="middle" class="note">GPIO_TTL_INPUT</text>
 <circle cx="610" cy="233" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="610" y="267" text-anchor="middle" class="note">GPIO_CMOS_INPUT</text>
-<text x="80" y="325" class="note">外部离散输入经连接器分到 TTL/CMOS 两类输入缓冲端口。</text>
 </svg>

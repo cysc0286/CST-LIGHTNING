@@ -1,0 +1,29 @@
+1D Results\Convergence\S-Parameters\All S-Parameters
+1D Results\Materials\Connector_plastic\Dispersive\Eps TangD
+1D Results\Materials\Connector_plastic\Dispersive\Eps'
+1D Results\Materials\Connector_plastic\Dispersive\Eps''
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps TangD
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps'
+1D Results\Materials\Epoxy_IC_black\Dispersive\Eps''
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps TangD
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps'
+1D Results\Materials\FR4_woven_epoxy\Dispersive\Eps''
+1D Results\Materials\Ferrite_body\Dispersive\Eps TangD
+1D Results\Materials\Ferrite_body\Dispersive\Eps'
+1D Results\Materials\Ferrite_body\Dispersive\Eps''
+1D Results\Materials\LED_lens\Dispersive\Eps TangD
+1D Results\Materials\LED_lens\Dispersive\Eps'
+1D Results\Materials\LED_lens\Dispersive\Eps''
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps TangD
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps'
+1D Results\Materials\MLCC_ceramic\Dispersive\Eps''
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps TangD
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps'
+1D Results\Materials\SMD_alumina_body\Dispersive\Eps''
+1D Results\Materials\Silicon_die\Dispersive\Eps TangD
+1D Results\Materials\Silicon_die\Dispersive\Eps'
+1D Results\Materials\Silicon_die\Dispersive\Eps''
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps TangD
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps'
+1D Results\Materials\TVS_mold_compound\Dispersive\Eps''
+Excitation Signals\default

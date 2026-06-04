@@ -277,19 +277,20 @@ def gpio_module(params: dict, z0: float, z1: float) -> str:
 
 def spi_module(params: dict, z0: float, z1: float) -> str:
     tw = params["board"]["trace_width_mm"]
-    ys = [31, 27, 23, 19]
+    # Align the traces to both 6-pin IC package pin centers and connector pads.
+    ys = [34, 32, 30, 28]
     names = ["cs", "sck", "mosi", "miso"]
     chunks = [
-        ic_package("spi_mcu_side", (-7, 29), (10, 13), z1, 6, 6),
-        ic_package("spi_payload_side", (26, 29), (10, 13), z1, 6, 6),
-        connector("spi_payload_conn", 46, 29, 5, z0, z1),
+        ic_package("spi_mcu_side", (-7, 29), (10, 12), z1, 6, 6),
+        ic_package("spi_payload_side", (26, 29), (10, 12), z1, 6, 6),
+        connector("spi_payload_conn", 46, 30, 5, z0, z1),
     ]
     for i, (name, y) in enumerate(zip(names, ys), start=1):
         chunks.append(smd_two_terminal(f"spi_{name}_series_r", (7, y), "h", "SMD_alumina_body", z1))
         chunks.append(trace(f"spi_{name}_mcu", (-2, y), (5, y), tw, z0, z1))
         chunks.append(trace(f"spi_{name}_payload", (9, y), (21, y), tw, z0, z1))
         chunks.append(trace(f"spi_{name}_to_conn", (31, y), (46, y), tw, z0, z1))
-    chunks.append(smd_two_terminal("spi_tvs_array", (14, 15), "h", "TVS_mold_compound", z1, 6.0, 2.0, 0.9))
+    chunks.append(smd_two_terminal("spi_tvs_array", (14, 24), "h", "TVS_mold_compound", z1, 6.0, 2.0, 0.9))
     return "\n\n".join(chunks)
 
 
@@ -303,6 +304,8 @@ def i2c_module(params: dict, z0: float, z1: float) -> str:
         smd_two_terminal("i2c_bus_tvs", (63, 20), "h", "TVS_mold_compound", z1),
         trace("i2c_sda", (47, 32), (65, 32), tw, z0, z1),
         trace("i2c_scl", (47, 28), (65, 28), tw, z0, z1),
+        trace("i2c_sda_to_pullup", (55, 32), (55, 35), tw, z0, z1),
+        trace("i2c_scl_to_pullup", (60, 28), (60, 35), tw, z0, z1),
         trace("i2c_sda_pull", (55, 35), (55, 42), tw, z0, z1),
         trace("i2c_scl_pull", (60, 35), (60, 42), tw, z0, z1),
     ]
@@ -373,8 +376,10 @@ def port_history(params: dict) -> str:
     ports = [
         (1, "GPIO_TTL_INPUT", (-72, 30), 1000),
         (2, "GPIO_CMOS_INPUT", (-72, 26), 1000),
-        (3, "SPI_CS", (46, 31), 1000),
-        (4, "SPI_SCK", (46, 27), 1000),
+        (3, "SPI_CS", (46, 34), 1000),
+        (4, "SPI_SCK", (46, 32), 1000),
+        (13, "SPI_MOSI", (46, 30), 1000),
+        (14, "SPI_MISO", (46, 28), 1000),
         (5, "I2C_SDA", (65, 32), 1000),
         (6, "I2C_SCL", (65, 28), 1000),
         (7, "RESET_IN", (-72, -17), 1000),

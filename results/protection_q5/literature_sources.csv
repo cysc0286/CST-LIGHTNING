@@ -1,0 +1,6 @@
+﻿id,url,takeaway,used_for
+NASA EMI/EMC,https://www.nasa.gov/reference/jsc-emi-emc/,航天电子设备需要从系统层面做EMI/EMC设计与验证，不能只看单个器件耐压。,支撑第五问采用系统级防护和对照试验，而不是只列器件参数。
+NASA spacecraft grounding handbook,https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19980218875.pdf,航天器接地架构是系统级决策，应尽早确定并与各级接地设计保持一致。,支撑接地护线、过孔围栏和局部屏蔽必须可靠接地。
+TI ESD Protection Layout Guide,https://www.ti.com/lit/an/slva680a/slva680a.pdf,TVS应靠近干扰入口，降低到地路径阻抗，并避免TVS与受保护线之间的长支路。,支撑低电容TVS、TVS布局和接口入口保护。
+TI EMI Reduction Strategies,https://www.ti.com/lit/pdf/snaa408,良好电源滤波、接地过孔和屏蔽过孔有助于降低PCB上的EMI耦合。,支撑电源去耦、过孔围栏、局部屏蔽网和走线结构优化。
+Smiths Interconnect EMI/EMP filter,https://www.smithsinterconnect.com/products/connectors/contact-technologies/emi-emp-filter/,工程上可用低通滤波连接器、陶瓷电容阵列和感性材料抑制EMI/EMP/雷电类瞬态。,支撑磁珠/共模扼流圈、滤波连接器和总线入口滤波思路。

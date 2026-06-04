@@ -15,7 +15,6 @@
 <path d="M165 190 L235 190" class="trace"/>
 <path d="M315 190 L390 190" class="trace"/>
 <path d="M470 190 L555 190" class="bus"/>
-<circle cx="275" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="275" y="224" text-anchor="middle" class="note">BUS_RAW_1/2</text>
-<circle cx="610" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="610" y="224" text-anchor="middle" class="note">BUS_PROTECTED_1/2</text>
-<text x="80" y="325" class="note">*当前闭环 CST 中 TVS/滤波未作为集总非线性器件求解，端口值主要反映位置耦合。</text>
+<circle cx="205" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="205" y="246" text-anchor="middle" class="note">BUS_RAW_1/2</text>
+<circle cx="515" cy="190" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="515" y="246" text-anchor="middle" class="note">BUS_PROTECTED_1/2</text>
 </svg>

@@ -25,11 +25,14 @@ CONFIG = ROOT / "config" / "pycubed_digital_modules.json"
 RESULT_DIR = ROOT / "results" / "digital_enclosure_field_sweep"
 SUMMARY = RESULT_DIR / "source_position_coupling_summary.csv"
 OUT_SUMMARY = RESULT_DIR / "lightning_time_domain_summary.csv"
+OUT_SUMMARY_SCALE1P3 = RESULT_DIR / "lightning_time_domain_summary_scale1p3.csv"
 WAVEFORM_DIR = RESULT_DIR / "lightning_waveforms"
+WAVEFORM_DIR_SCALE1P3 = RESULT_DIR / "lightning_waveforms_scale1p3"
 FIG_DIR = ROOT / "reports" / "figures" / "digital_enclosure_field_sweep"
 REPORT = ROOT / "reports" / "digital_enclosure_lightning_time_domain_report.md"
 SOURCE_PORT = 17
 SOURCE_IMPEDANCE_OHM = 400.0
+SOURCE_SCALE_FOR_FIGURES = 1.3
 N_SAMPLES = 8192
 DT_SECONDS = 10e-9
 
@@ -191,25 +194,34 @@ def fmt(value: float, digits: int = 3) -> str:
     return f"{value:.{digits}g}"
 
 
+def fmt_plain(value: float) -> str:
+    if abs(value) >= 1:
+        return f"{value:.2f}".rstrip("0").rstrip(".")
+    if abs(value) >= 0.01:
+        return f"{value:.3f}".rstrip("0").rstrip(".")
+    return f"{value:.4f}".rstrip("0").rstrip(".")
+
+
 def svg_bar(path: Path, rows: list[dict[str, str]]) -> None:
+    rows = [row for row in rows if row.get("case") == "front_vent"]
     top = sorted(rows, key=lambda row: float(row["risk_ratio"]), reverse=True)[:12]
     width = 1100
-    height = 92 + 40 * len(top)
+    height = 70 + 40 * len(top)
     max_value = max(float(row["error_direction_peak_v"]) for row in top) or 1.0
     body = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d">' % (width, height, width, height),
         '<rect width="100%" height="100%" fill="#ffffff"/>',
-        '<text x="28" y="28" font-size="20" font-weight="bold">双指数端口源卷积后的端口峰值</text>',
     ]
     for idx, row in enumerate(top):
-        y = 78 + idx * 40
+        y = 38 + idx * 40
         value = float(row["error_direction_peak_v"])
+        ratio = float(row["risk_ratio"])
         bar = 430 * value / max_value
-        label = f"{row['case']} / {row['port_label']}"
+        label = row["port_label"]
         body.append(f'<text x="28" y="{y + 16}" font-size="12">{label}</text>')
         body.append(f'<rect x="260" y="{y}" width="{bar:.1f}" height="22" fill="#A65F5B"/>')
-        body.append(f'<text x="{270 + bar:.1f}" y="{y + 16}" font-size="12">{value:.3e} V</text>')
-        body.append(f'<text x="880" y="{y + 16}" font-size="12" fill="#374151">ratio {float(row["risk_ratio"]):.3e}</text>')
+        body.append(f'<text x="{270 + bar:.1f}" y="{y + 16}" font-size="12">{fmt_plain(value)} V</text>')
+        body.append(f'<text x="880" y="{y + 16}" font-size="12" fill="#374151">风险比 {fmt_plain(ratio)}</text>')
     body.append("</svg>")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(body), encoding="utf-8")
@@ -269,15 +281,16 @@ CST 曲线最低频点为 1 MHz，而双指数雷电脉冲的大量能量低于 
     REPORT.write_text(text, encoding="utf-8-sig")
 
 
-def main() -> None:
-    params = load_lightning_params()
-    times = [idx * DT_SECONDS for idx in range(N_SAMPLES)]
-    current = [lightning_current(t, params["coefficient_a"], params["alpha"], params["beta"]) for t in times]
-    source_v = [i * SOURCE_IMPEDANCE_OHM for i in current]
-    source_peak_v = max(abs(v) for v in source_v)
-    rows = read_summary_rows()
+def calculate_time_domain_rows(
+    rows: list[dict[str, str]],
+    times: list[float],
+    source_v: list[float],
+    source_peak_v: float,
+    waveform_dir: Path,
+    waveform_tag: str,
+) -> list[dict[str, str]]:
     out_rows: list[dict[str, str]] = []
-    WAVEFORM_DIR.mkdir(parents=True, exist_ok=True)
+    waveform_dir.mkdir(parents=True, exist_ok=True)
     for row in rows:
         transfer = read_transfer(row["case"], row["port_number"], row["port_label"])
         response = apply_transfer(source_v, transfer, DT_SECONDS)
@@ -288,8 +301,8 @@ def main() -> None:
         peak_error = directional_peak(response, polarity)
         threshold = float(row["source_voltage_for_threshold_v"]) * float(row["max_abs_s"])
         duration = crossing_duration(times, response, threshold, polarity)
-        waveform_name = f"{row['case']}_S{row['port_number']}_{SOURCE_PORT}_{row['port_label']}_lightning.csv"
-        write_waveform(WAVEFORM_DIR / waveform_name, times, source_v, response)
+        waveform_name = f"{row['case']}_S{row['port_number']}_{SOURCE_PORT}_{row['port_label']}_{waveform_tag}.csv"
+        write_waveform(waveform_dir / waveform_name, times, source_v, response)
         out_rows.append(
             {
                 "case": row["case"],
@@ -304,9 +317,13 @@ def main() -> None:
                 "risk_ratio": f"{(peak_error / threshold if threshold > 0 else math.inf):.12g}",
                 "crossing_duration_s": f"{duration:.12g}",
                 "source_peak_v": f"{source_peak_v:.12g}",
-                "waveform_csv": str((WAVEFORM_DIR / waveform_name).relative_to(ROOT)),
+                "waveform_csv": str((waveform_dir / waveform_name).relative_to(ROOT)),
             }
         )
+    return out_rows
+
+
+def write_time_domain_summary(path: Path, out_rows: list[dict[str, str]]) -> None:
     fields = [
         "case",
         "port_number",
@@ -322,13 +339,38 @@ def main() -> None:
         "source_peak_v",
         "waveform_csv",
     ]
-    with OUT_SUMMARY.open("w", encoding="utf-8-sig", newline="") as f:
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(out_rows)
-    svg_bar(FIG_DIR / "lightning_time_domain_peak_rank.svg", out_rows)
-    write_report(out_rows, params, source_peak_v)
+
+
+def main() -> None:
+    params = load_lightning_params()
+    times = [idx * DT_SECONDS for idx in range(N_SAMPLES)]
+    current = [lightning_current(t, params["coefficient_a"], params["alpha"], params["beta"]) for t in times]
+    source_v = [i * SOURCE_IMPEDANCE_OHM for i in current]
+    source_peak_v = max(abs(v) for v in source_v)
+    rows = read_summary_rows()
+
+    base_rows = calculate_time_domain_rows(rows, times, source_v, source_peak_v, WAVEFORM_DIR, "lightning")
+    write_time_domain_summary(OUT_SUMMARY, base_rows)
+    write_report(base_rows, params, source_peak_v)
+
+    scaled_source_v = [v * SOURCE_SCALE_FOR_FIGURES for v in source_v]
+    scaled_source_peak_v = source_peak_v * SOURCE_SCALE_FOR_FIGURES
+    scaled_rows = calculate_time_domain_rows(
+        rows,
+        times,
+        scaled_source_v,
+        scaled_source_peak_v,
+        WAVEFORM_DIR_SCALE1P3,
+        "lightning_scale1p3",
+    )
+    write_time_domain_summary(OUT_SUMMARY_SCALE1P3, scaled_rows)
+    svg_bar(FIG_DIR / "lightning_time_domain_peak_rank.svg", scaled_rows)
     print(f"Wrote lightning convolution summary: {OUT_SUMMARY}")
+    print(f"Wrote 1.3x lightning convolution summary: {OUT_SUMMARY_SCALE1P3}")
     print(f"Wrote lightning convolution report: {REPORT}")
 
 

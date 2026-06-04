@@ -15,5 +15,4 @@
 <path d="M405 189 L555 189" class="bus"/>
 <path d="M345 88 L345 145" class="weak"/>
 <circle cx="235" cy="189" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="235" y="223" text-anchor="middle" class="note">RESET_IN</text>
-<text x="80" y="325" class="note">复位线按 active-low 逻辑判读，只把负向拉低计入错误方向风险。</text>
 </svg>

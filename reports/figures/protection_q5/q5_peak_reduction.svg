@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="404" viewBox="0 0 980 404">
+<rect width="100%" height="100%" fill="white"/>
+<text x="34" y="30" font-family="Arial" font-size="20" fill="#111827">Question 5 protection: peak reduction by controlled experiment</text>
+<text x="34" y="73" font-family="Arial" font-size="12" fill="#374151">I2C低电容TVS钳位 / I2C_SDA</text>
+<rect x="360" y="58" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="58" width="32.30" height="16" fill="#b45309" opacity="0.85"/>
+<text x="835" y="71" font-family="Arial" font-size="12" fill="#111827">7.0%</text>
+<text x="34" y="109" font-family="Arial" font-size="12" fill="#374151">I2C串联电阻和小电容滤波 / I2C_SDA</text>
+<rect x="360" y="94" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="94" width="26.53" height="16" fill="#b45309" opacity="0.85"/>
+<text x="835" y="107" font-family="Arial" font-size="12" fill="#111827">5.8%</text>
+<text x="34" y="145" font-family="Arial" font-size="12" fill="#374151">SPI串联阻尼电阻 / SPI_MOSI</text>
+<rect x="360" y="130" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="130" width="115.06" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="143" font-family="Arial" font-size="12" fill="#111827">25.0%</text>
+<text x="34" y="181" font-family="Arial" font-size="12" fill="#374151">RESET复位线RC延时滤波 / RESET_IN</text>
+<rect x="360" y="166" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="166" width="344.61" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="179" font-family="Arial" font-size="12" fill="#111827">74.9%</text>
+<text x="34" y="217" font-family="Arial" font-size="12" fill="#374151">I2C/SPI入口磁珠或共模抑制 / I2C_SDA</text>
+<rect x="360" y="202" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="202" width="13.11" height="16" fill="#b45309" opacity="0.85"/>
+<text x="835" y="215" font-family="Arial" font-size="12" fill="#111827">2.9%</text>
+<text x="34" y="253" font-family="Arial" font-size="12" fill="#374151">局部接地屏蔽网 / I2C_SDA</text>
+<rect x="360" y="238" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="238" width="276.00" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="251" font-family="Arial" font-size="12" fill="#111827">60.0%</text>
+<text x="34" y="289" font-family="Arial" font-size="12" fill="#374151">接地护线和过孔围栏 / SPI_MOSI</text>
+<rect x="360" y="274" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="274" width="230.00" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="287" font-family="Arial" font-size="12" fill="#111827">50.0%</text>
+<text x="34" y="325" font-family="Arial" font-size="12" fill="#374151">3.3V母线去耦和TVS / POWER_3V3_BUS</text>
+<rect x="360" y="310" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="310" width="36.24" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="323" font-family="Arial" font-size="12" fill="#111827">7.9%</text>
+<text x="34" y="361" font-family="Arial" font-size="12" fill="#374151">I2C组合防护 / I2C_SDA</text>
+<rect x="360" y="346" width="460" height="16" fill="#e5e7eb"/>
+<rect x="360" y="346" width="286.61" height="16" fill="#047857" opacity="0.85"/>
+<text x="835" y="359" font-family="Arial" font-size="12" fill="#111827">62.3%</text>
+</svg>

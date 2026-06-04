@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="116.0,90.0 718.0,178.0 574.0,430.0 8.0,342.0" fill="#eef1ec" stroke="#c9d0c8" stroke-width="1.0" opacity="0.42"/>
+<polygon points="180.0,135.0 660.0,205.0 550.0,390.0 70.0,320.0" fill="#dfe8dd" stroke="#91a092" stroke-width="1.8" opacity="1.0"/>
+<polygon points="70.0,320.0 550.0,390.0 550.0,420.0 70.0,350.0" fill="#b8c7bb" stroke="#91a092" stroke-width="1.4" opacity="1.0"/>
+<polygon points="550.0,390.0 660.0,205.0 660.0,235.0 550.0,420.0" fill="#c9d6cc" stroke="#91a092" stroke-width="1.4" opacity="1.0"/>
+<polygon points="280.0,214.0 378.0,228.0 356.0,278.0 258.0,264.0" fill="#c9d0c8" stroke="#7a8580" stroke-width="1.3" opacity="1.0"/>
+<polygon points="96.0,236.0 148.0,244.0 132.0,292.0 80.0,284.0" fill="#d3c4a2" stroke="#8d7d5e" stroke-width="1.2" opacity="1.0"/>
+<polygon points="486.0,300.0 584.0,314.0 566.0,356.0 468.0,342.0" fill="#d3c4a2" stroke="#8d7d5e" stroke-width="1.2" opacity="1.0"/>
+<line x1="148.0" y1="252.0" x2="262.0" y2="238.0" stroke="#5f8f7b" stroke-width="4.2" stroke-linecap="round" opacity="1.0"/>
+<line x1="146.0" y1="268.0" x2="260.0" y2="252.0" stroke="#5f8f7b" stroke-width="4.2" stroke-linecap="round" opacity="1.0"/>
+<line x1="376.0" y1="226.0" x2="524.0" y2="246.0" stroke="#66768a" stroke-width="3.8" stroke-linecap="round" opacity="1.0"/>
+<line x1="372.0" y1="240.0" x2="520.0" y2="262.0" stroke="#66768a" stroke-width="3.8" stroke-linecap="round" opacity="1.0"/>
+<line x1="368.0" y1="254.0" x2="516.0" y2="278.0" stroke="#66768a" stroke-width="3.8" stroke-linecap="round" opacity="1.0"/>
+<line x1="358.0" y1="276.0" x2="492.0" y2="330.0" stroke="#9f7f5f" stroke-width="5.2" stroke-linecap="round" opacity="1.0"/>
+<circle cx="148.0" cy="252.0" r="4.2" fill="#5f8f7b" stroke="#3d514b" stroke-width="1"/>
+<circle cx="146.0" cy="268.0" r="4.2" fill="#5f8f7b" stroke="#3d514b" stroke-width="1"/>
+<circle cx="524.0" cy="246.0" r="4.0" fill="#66768a" stroke="#3d514b" stroke-width="1"/>
+<circle cx="520.0" cy="262.0" r="4.0" fill="#66768a" stroke="#3d514b" stroke-width="1"/>
+<circle cx="516.0" cy="278.0" r="4.0" fill="#66768a" stroke="#3d514b" stroke-width="1"/>
+<circle cx="492.0" cy="330.0" r="4.6" fill="#9f7f5f" stroke="#3d514b" stroke-width="1"/>
+<line x1="28.0" y1="396.0" x2="210.0" y2="344.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="28.0" y="386.0" width="72.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="38.0" y="402.0" font-family="Arial" font-size="12" fill="#374151">PCB</text>
+<line x1="28.0" y1="188.0" x2="180.0" y2="258.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="28.0" y="178.0" width="96.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="38.0" y="194.0" font-family="Arial" font-size="12" fill="#374151">I2C trace</text>
+<line x1="28.0" y1="140.0" x2="500.0" y2="260.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="28.0" y="130.0" width="96.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="38.0" y="146.0" font-family="Arial" font-size="12" fill="#374151">SPI trace</text>
+<line x1="28.0" y1="444.0" x2="492.0" y2="330.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="28.0" y="434.0" width="96.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="38.0" y="450.0" font-family="Arial" font-size="12" fill="#374151">3.3V bus</text>
+<line x1="110.0" y1="118.0" x2="690.0" y2="204.0" stroke="#b08a5a" stroke-width="4.0" stroke-linecap="round" opacity="0.9"/>
+<polygon points="120.0,240.0 188.0,250.0 172.0,286.0 104.0,276.0" fill="#c8b99b" stroke="#8d7d5e" stroke-width="1.4" opacity="1.0"/>
+<polygon points="242.0,258.0 300.0,267.0 286.0,300.0 228.0,290.0" fill="#8fb2a5" stroke="#5b786f" stroke-width="1.4" opacity="1.0"/>
+<polygon points="358.0,274.0 414.0,282.0 402.0,306.0 346.0,298.0" fill="#d7c7a7" stroke="#8d7d5e" stroke-width="1.4" opacity="1.0"/>
+<line x1="188.0" y1="268.0" x2="242.0" y2="276.0" stroke="#4b5563" stroke-width="4" stroke-linecap="round" opacity="1.0"/>
+<line x1="300.0" y1="284.0" x2="358.0" y2="292.0" stroke="#4b5563" stroke-width="4" stroke-linecap="round" opacity="1.0"/>
+<line x1="414.0" y1="294.0" x2="510.0" y2="308.0" stroke="#4b5563" stroke-width="4" stroke-linecap="round" opacity="1.0"/>
+<line x1="268.0" y1="300.0" x2="250.0" y2="340.0" stroke="#5b786f" stroke-width="3" stroke-linecap="round" opacity="1.0"/>
+<line x1="682.0" y1="166.0" x2="154.0" y2="260.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="682.0" y="156.0" width="100.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="692.0" y="172.0" font-family="Arial" font-size="12" fill="#374151">connector</text>
+<line x1="682.0" y1="238.0" x2="270.0" y2="278.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="682.0" y="228.0" width="110.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="692.0" y="244.0" font-family="Arial" font-size="12" fill="#374151">TVS clamp</text>
+<line x1="682.0" y1="310.0" x2="386.0" y2="290.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="682.0" y="300.0" width="116.0" height="24" rx="5" fill="#ffffff" stroke="#c9d0c8" opacity="0.96"/>
+<text x="692.0" y="316.0" font-family="Arial" font-size="12" fill="#374151">series filter</text>
+</svg>

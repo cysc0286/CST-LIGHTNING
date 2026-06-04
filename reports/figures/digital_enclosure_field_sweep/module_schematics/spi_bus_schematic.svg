@@ -18,5 +18,4 @@
 <circle cx="410" cy="175" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="410" y="209" text-anchor="middle" class="note">SPI_SCK</text>
 <circle cx="310" cy="205" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="310" y="239" text-anchor="middle" class="note">SPI_MOSI</text>
 <circle cx="410" cy="235" r="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="410" y="269" text-anchor="middle" class="note">SPI_MISO</text>
-<text x="80" y="325" class="note">四条线均作为独立观测端口，避免用 MOSI 代理 MISO。</text>
 </svg>

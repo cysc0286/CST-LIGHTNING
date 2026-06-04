@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="588" viewBox="0 0 1060 588">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="30" font-family="Arial" font-size="20" fill="#111827">All-port time-domain risk after mesh plus via fence</text>
+<text x="28" y="52" font-family="Arial" font-size="12" fill="#4b5563">风险比均小于1表示该组合方案没有在其它端口引入新的逻辑越阈。</text>
+<text x="28" y="88" font-family="Arial" font-size="12" fill="#374151">I2C_SDA</text>
+<rect x="250" y="72" width="0.07" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="85" font-family="Arial" font-size="12" fill="#111827">0.000113</text>
+<text x="28" y="118" font-family="Arial" font-size="12" fill="#374151">ENABLE_LATCH_IN</text>
+<rect x="250" y="102" width="0.06" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="115" font-family="Arial" font-size="12" fill="#111827">0.000102</text>
+<text x="28" y="148" font-family="Arial" font-size="12" fill="#374151">SPI_MISO</text>
+<rect x="250" y="132" width="0.05" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="145" font-family="Arial" font-size="12" fill="#111827">8.33e-05</text>
+<text x="28" y="178" font-family="Arial" font-size="12" fill="#374151">SPI_MOSI</text>
+<rect x="250" y="162" width="0.04" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="175" font-family="Arial" font-size="12" fill="#111827">6.53e-05</text>
+<text x="28" y="208" font-family="Arial" font-size="12" fill="#374151">SPI_SCK</text>
+<rect x="250" y="192" width="0.04" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="205" font-family="Arial" font-size="12" fill="#111827">6.48e-05</text>
+<text x="28" y="238" font-family="Arial" font-size="12" fill="#374151">I2C_SCL</text>
+<rect x="250" y="222" width="0.03" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="235" font-family="Arial" font-size="12" fill="#111827">5.62e-05</text>
+<text x="28" y="268" font-family="Arial" font-size="12" fill="#374151">SPI_CS</text>
+<rect x="250" y="252" width="0.03" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="265" font-family="Arial" font-size="12" fill="#111827">5.25e-05</text>
+<text x="28" y="298" font-family="Arial" font-size="12" fill="#374151">ACTUATOR_OUT</text>
+<rect x="250" y="282" width="0.03" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="295" font-family="Arial" font-size="12" fill="#111827">5.12e-05</text>
+<text x="28" y="328" font-family="Arial" font-size="12" fill="#374151">BUS_PROTECTED_2</text>
+<rect x="250" y="312" width="0.03" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="325" font-family="Arial" font-size="12" fill="#111827">4.42e-05</text>
+<text x="28" y="358" font-family="Arial" font-size="12" fill="#374151">BUS_PROTECTED_1</text>
+<rect x="250" y="342" width="0.01" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="355" font-family="Arial" font-size="12" fill="#111827">2.06e-05</text>
+<text x="28" y="388" font-family="Arial" font-size="12" fill="#374151">BUS_RAW_1</text>
+<rect x="250" y="372" width="0.01" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="385" font-family="Arial" font-size="12" fill="#111827">1.36e-05</text>
+<text x="28" y="418" font-family="Arial" font-size="12" fill="#374151">POWER_3V3_BUS</text>
+<rect x="250" y="402" width="0.01" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="415" font-family="Arial" font-size="12" fill="#111827">1.24e-05</text>
+<text x="28" y="448" font-family="Arial" font-size="12" fill="#374151">GPIO_CMOS_INPUT</text>
+<rect x="250" y="432" width="0.01" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="445" font-family="Arial" font-size="12" fill="#111827">1.06e-05</text>
+<text x="28" y="478" font-family="Arial" font-size="12" fill="#374151">GPIO_TTL_INPUT</text>
+<rect x="250" y="462" width="0.00" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="475" font-family="Arial" font-size="12" fill="#111827">7.64e-06</text>
+<text x="28" y="508" font-family="Arial" font-size="12" fill="#374151">BUS_RAW_2</text>
+<rect x="250" y="492" width="0.00" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="505" font-family="Arial" font-size="12" fill="#111827">3.34e-06</text>
+<text x="28" y="538" font-family="Arial" font-size="12" fill="#374151">RESET_IN</text>
+<rect x="250" y="522" width="0.00" height="16" fill="#5f8f7b" opacity="0.86"/>
+<text x="884" y="535" font-family="Arial" font-size="12" fill="#111827">1.64e-06</text>
+</svg>
